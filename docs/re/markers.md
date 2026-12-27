@@ -88,7 +88,7 @@ A message may take more boxes than the Japanese: after its `#K` + CRLF insert `#
   unused yet. Item descriptions are reached by the item's own pointer at its name + 0x38.
 - The element tag has to grow to 9 cells (full words such as Thunder).
 - In 16-letter fields narrow letters share a cell (`fitter.SHARED`): draw those pairs in ASCII slots English never uses.
-- Add `gfx.edits()` and `staffroll.edits()` to `build.edits()`. The first staff roll build takes about 45 s, then it is cached.
+- Add `gfx.edits()`, `staffroll.edits()` and `opening.edits()` to `build.edits()`, one after the other (memory). The first staff roll build takes about 45 s, then it is cached.
 
 Physical space can be tighter than the display budget. The phase 5 encoder works in place for program strings.
 Flag short literals and names for engine work before shortening any English. The final build still needs its

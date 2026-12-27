@@ -209,6 +209,16 @@ def replace_luma(blocks, Y, changed, q, w, h, drop=0):
     return out
 
 
+def replace_chroma(blocks, Cb, Cr, changed, q, w, h, drop=0):
+    """The same for colour: both 8x8 chroma blocks of the macroblocks marked in changed[row, column]."""
+    out = list(blocks)
+    for k, (mx, my) in enumerate(order(w, h)):
+        if changed[my, mx]:
+            for n, plane in enumerate((Cr, Cb)):
+                out[k * 6 + n] = quantise(plane[my * 8:my * 8 + 8, mx * 8:mx * 8 + 8], q, drop)
+    return out
+
+
 def rgb(planes):
     Y, Cb, Cr = planes
     cb, cr = Cb.repeat(2, 0).repeat(2, 1), Cr.repeat(2, 0).repeat(2, 1)

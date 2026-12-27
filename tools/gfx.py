@@ -5,7 +5,8 @@
                                                       or a file whose size or TIM headers changed
 
 edits() returns {disc path: bytes} for build.pack(). Everything is drawn into the original files with their own
-palettes, from open-licence fonts in fonts/ (docs/fonts.md). The staff roll movie (G11) is tools/staffroll.py.
+palettes, from open-licence fonts in fonts/ (docs/fonts.md). The movies are
+tools/staffroll.py (G11) and tools/opening.py (G12).
 """
 import argparse
 import struct

@@ -2,11 +2,12 @@
 
     python -X utf8 tools/check_translation.py
 
-Five parts, run side by side:
+Five parts, run side by side (the two movies one after the other: each uses six processes, both at once ran out of memory):
 - script:    every entry has English that passes the lint (batches.py lint)
 - story:     the chapter files hold the current script, and each has a current ok/fixed verdict (qa_gate.py check)
 - graphics:  gfx.py draws G1-G10 with no problem
-- movie:     staffroll.py draws G11, changing only the frames that hold text
+- movies:    staffroll.py draws G11 and opening.py G12, changing only the frames that hold text; the finished opening
+             is read back: no Japanese line left in the still title or the flight, the English one there
 - survey:    every G row of docs/re/graphics.md says "redrawn" or "kept Japanese"
 """
 import re
@@ -42,6 +43,11 @@ def story():
     return run(Path(SKILL) / "scripts/qa_gate.py", "check", STORY / "manifest.tsv", STORY / "verdicts")
 
 
+def movies():
+    results = [run(f"tools/{name}.py", "--check") for name in ("staffroll", "opening")]
+    return all(ok for ok, _ in results), "; ".join(said for _, said in results)
+
+
 def survey():
     text = (ROOT / "docs/re/graphics.md").read_text(encoding="utf-8")
     rows = [line for line in text.splitlines() if re.match(r"\| G\d+ \|", line)]
@@ -54,7 +60,7 @@ def main():
         "script": lambda: run("tools/batches.py", "lint"),
         "story": story,
         "graphics": lambda: run("tools/gfx.py", "--check"),
-        "movie": lambda: run("tools/staffroll.py", "--check"),
+        "movies": movies,
         "survey": survey,
     }
     with ThreadPoolExecutor(len(parts)) as pool:

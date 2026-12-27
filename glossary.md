@@ -95,6 +95,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ラゲール | Laguerre | | | |
 | 神のくさび | God's Wedge | | | |
 | 地底書庫 | Buried Library | | | |
+| ガネス島地底書庫 | Buried Library, Ganes Island | | battle list and mission cards | |
 | イーダ聖教会 / イーダ聖協会 | Ida Cathedral | | | |
 | 真聖教会 | True Holy Church | | | |
 
@@ -131,6 +132,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 大司教 | Archbishop / archbishop / Madronus | | the battle unit is just "Madronus" (16 cells) | |
 | 聖騎士 | Paladin / paladin | | | |
 | 破戒神 | Fallen God / Fallen Gods | | | |
+| 魔戦士 | Spellblade / Retake Alicia | | class and unit names; the second form is the mission line only | magic warrior |
 | 第一破戒神 | First Fallen God / Stop Fallen God | | the second form is the mission line only | |
 | 邪神 | Evil God / evil god | | | |
 | 聖魔神 | Holy Demon God / Holy Demon / Seal Belga | | battle unit: "Holy Demon Belga"; the last form is the mission line only | |

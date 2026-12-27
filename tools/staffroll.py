@@ -115,7 +115,7 @@ def build(rows):
     data = bytearray(MOVIE.read_bytes())
     frames, previews, problems = mdec.frames(data), [], []
     raws = [{n: mdec.frame_data(data, frames[n]) for n in range(row[0], row[3] + 1)} for row in rows]
-    with ProcessPoolExecutor(8) as pool:
+    with ProcessPoolExecutor(6) as pool:
         for row, (new, preview, miss, bad) in zip(rows, pool.map(card, rows, raws)):
             for n, raw in new.items():
                 mdec.put_frame(data, frames[n], raw)

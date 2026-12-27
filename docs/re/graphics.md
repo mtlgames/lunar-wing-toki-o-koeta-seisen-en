@@ -1,10 +1,11 @@
 # Japanese drawn as graphics
 
 Source of the survey: `python -X utf8 tools/tim.py sweep` (every TIM on the disc, sheets in `work/sweep/`) and one
-frame every 2 s of the three movies. Not yet confirmed by a tour of the English build (phase 8 must add what it finds).
+frame every 2 s of the staff roll, 1.5 to 2 frames a second of the other two movies. Not yet confirmed by a tour of the
+English build (phase 8 must add what it finds).
 
-`tools/gfx.py` draws G1-G10 from `gfx/text.tsv`, `tools/staffroll.py` draws G11 from `gfx/staffroll.tsv`. Both have
-`edits()` for `build.pack()` and write original | English sheets to `build/gfx/`. State: **redrawn** = English drawn and
+`tools/gfx.py` draws G1-G10 from `gfx/text.tsv`, `tools/staffroll.py` draws G11 from `gfx/staffroll.tsv`,
+`tools/opening.py` draws G12 with the subtitle from `gfx/text.tsv`. All three have `edits()` for `build.pack()` and write original | English sheets to `build/gfx/`. State: **redrawn** = English drawn and
 seen on its sheet, not yet in game.
 
 | ID | File : entry | What | State | Notes |
@@ -20,6 +21,7 @@ seen on its sheet, not yet in game.
 | G9 | `DATA/TIM/WORLD/W_PARTS.TIM` | world map: menu, 28 place names, 目的地まで N日 | redrawn | the 日 after the number is blanked: "Days to arrival" |
 | G10 | `DATA/TIM/SHIPBG/S_PARTS.TIM` | airship: room-name buttons, 目的地まで, two ship name cards | redrawn | |
 | G11 | `XA/STAFFEND.STR` | staff roll burned into the movie | redrawn | 37 cards; "LUNAR WING STAFF" and "Makiko Yayoi Chie Tama" were English already |
+| G12 | `XA/LUNA_OP.STR` frames 71-191 | the title logo in the opening movie, the same two Japanese lines as G3 | redrawn | as G3: subtitle in English, the kana reading removed; bubbles before it and the flight after it too |
 
 Already English: `b_end.tim`, `menu.tim`, `T_NEW/T_CONT.TIM`, `MC01/MC02/MCALL.TIM` (LOAD/SAVE), `EPISOD1-5.TIM`,
 `start.tim`, BGALL slot 135 ("fin").
@@ -36,3 +38,9 @@ colour block p (16 words wide). `title.tim`: 32 x 30 tiles = 512x480; `se_logo.t
 224x80, 15 fps, 4,811 frames, bitstream version 3, qscale 1, 8 or 9 video sectors per frame. White text on black, blended in
 a straight ramp with a sepia picture before and after; the text never moves, the picture slides in. So the English
 frame = frame + weight * (English card - Japanese card). Only luma blocks under text are encoded again.
+
+## Title in the opening movie (verified: ffmpeg decodes the new frames to the same picture as `tools/mdec.py`)
+320x240, 15 fps, 1,478 frames, bitstream version 3, qscale 1-10, 8 or 9 video sectors per frame. The logo is light on black: frames
+71-78 bubbles and stars in front of it, 79-184 it stands still (fading in until 109), 185-191 it flies at the viewer
+with light trails. `tools/opening.py` has the ring, the subtitle and the upper line measured for each flight frame.
+Frames of the still picture have little room: the smallest detail of the changed blocks is dropped where they don't fit.

@@ -16,7 +16,7 @@ form.0	ステータス	Status
 form.1	サーチ	Search
 form.2	加える	Add
 form.3	外す	Remove
-form.4	情報	Info
+form.4	情報	Details
 form.5	終了	Finish
 form.6	編成終了	Finish Setup
 form.7	敵を殲滅せよ！	Destroy the enemy!
@@ -30,7 +30,7 @@ card.03	テオドール平原/王女シルファーナを/救出せよ！	Theodo
 card.04	リュッツオーの森/飛銃士チロルを/守れ！	Lutzow Forest/Protect Tirol,/the sky gunner!
 card.05	アリスト神殿/闇の天球を壊せ！	Arist Temple/Destroy the/Dark Sphere!
 card.07	貿易都市クレイゾン/魔物を壊滅せよ！	Crazon, City of Trade/Crush the/monsters!
-card.08	カターユ監獄/魔戦士アリシアを/奪還せよ！	Cataille Prison/Take back Alicia,/the magic warrior!
+card.08	カターユ監獄/魔戦士アリシアを/奪還せよ！	Cataille Prison/Rescue Spellblade/Alicia!
 card.09	クラハ教会/教会警護隊を/粉砕せよ！	Kraha Church/Smash the/Church Guard!
 card.10	クラハ教会/大司教マドロヌスの/首級をあげよ！	Kraha Church/Take Archbishop/Madronus's head!
 card.11	ルードガルド遺跡/魔物を撲滅せよ！	Rudgard Ruins/Wipe out the/monsters!
@@ -39,8 +39,8 @@ card.13	ククル神殿/狂信者集団を/一掃せよ！	Kukul Temple/Sweep aw
 card.14	ククル神殿/敵を駆除せよ！	Kukul Temple/Exterminate/the enemy!
 card.15	ゼルトサークル/魔物を撃退せよ！	Zelt Circle/Repel the/monsters!
 card.16	ゼルトサークル/モンスターの群を/地獄へ落とせ！	Zelt Circle/Send the monster/horde to hell!
-card.17	ガネス島地底書庫/魔物を駆逐せよ！	Ganes Buried Library/Drive out the/monsters!
-card.18	ガネス島地底書庫/魔物を根絶せよ！	Ganes Buried Library/Eradicate the/monsters!
+card.17	ガネス島地底書庫/魔物を駆逐せよ！	Buried Library, Ganes Island/Drive out the/monsters!
+card.18	ガネス島地底書庫/魔物を根絶せよ！	Buried Library, Ganes Island/Eradicate the/monsters!
 card.19	イーダ聖教会/教会警護隊を/排除せよ！	Ida Cathedral/Eliminate the/Church Guard!
 card.20	イーダ聖教会/枢機卿ウベニケスの/息の根を止めろ！	Ida Cathedral/End the life of/Cardinal Ubenikes!
 card.21	真聖教会礼拝堂/教会警護隊を/捻り潰せ！	True Holy Church Chapel/Crush the/Church Guard!

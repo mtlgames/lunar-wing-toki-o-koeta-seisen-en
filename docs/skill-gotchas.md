@@ -18,3 +18,5 @@ One line each: the reference file it belongs in, then the fact.
 - scripts/qa_gate.py verdict: a story chapter goes stale after any text fix, so apply a round's Minor findings together with the Important ones and re-review once.
 - assets/batches.py: `chapters` reads any `## heading` with a `scripts:` line; `FILE@57-62` picks scene numbers, which keeps a chapter small enough for one reviewer.
 - hooks/guard_bash.py: a Python heredoc is refused as soon as it holds a write to a file or an escape; write scratch scripts with the Write tool from the start.
+- references/graphics.md §Survey: list every movie frame range with text as its own survey row, the title logo too: the opening movie here was noted as "with the logo" in the disc notes, got no row, and the phase check passed without it.
+- references/graphics.md §Edit: a movie logo on black that zooms with light trails can be cleaned frame by frame: black, plus what lies behind the letters taken from the cleaned still frame and scaled (`tools/opening.py`).

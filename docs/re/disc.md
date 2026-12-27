@@ -40,7 +40,8 @@ fields: +0x1ae flow step (u16), +0x198 money (u32). `tools/debug/save.py` edits 
 game font file. `WORLD`, `SHIP`, `TITLE*` draw text as images only.
 
 ## Movies and voice
-- `XA/LUNA_OP.STR`: opening song with the logo; no other text. `XA/SOUNYUU.STR`: airship CG, no text.
+- `XA/LUNA_OP.STR`: opening song; frames 71-191 show the logo with its two Japanese lines (graphics.md G12), no other
+  text. `XA/SOUNYUU.STR`: airship CG, no text. (Both viewed at 1.5 to 2 frames a second.)
 - `XA/STAFFEND.STR`: staff roll with Japanese names burned into the video (see graphics.md).
 - STR sectors are 2336 bytes: `$SKILL/scripts/str2352.py` before `ffmpeg -f psxstr`.
 - `BIN/XAALL.XA`, `DATA/PACKAGE/1MOVEFF.XA`: voice and effects audio.
