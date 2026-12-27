@@ -16,7 +16,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Original disc: `rom/Lunar Wing - Toki o Koeta Seisen (Japan).cue` + `.bin` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Unpacked tree: `work/disc/tree`, layout `work/disc/layout.xml` (`tools/build.py` makes both).
 - Emulator: this repo's own copy in `tools/pcsx/` (PCSX-Redux QA fork qa-3, https://github.com/mtlgames/pcsx-redux/releases/tag/qa-3), BIOS `tools/bios/scph5500.bin`. Other tools: mkpsxiso v2.30, armips v0.11.0, xdelta3 v3.1.0. All gitignored; restore with `python -X utf8 "$(python tools/skill.py)/scripts/fetch_emu.py" pcsx|psx-bios|mkpsxiso|armips|xdelta3 [--version V]`, then copy `tools/emu-config/pcsx.json` to `tools/pcsx/`.
 - Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/` (from phase 4). Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Images: `python -X utf8 tools/tim.py sweep` -> `work/sweep/`. Text: `script/` (from phase 4). Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

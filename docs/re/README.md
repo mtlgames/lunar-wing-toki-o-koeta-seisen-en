@@ -1,15 +1,17 @@
 # Reverse-engineering notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+One file per subsystem. Every finding says how far it is proven, so a later session doesn't build on a guess:
 
 - **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
-  passing roundtrip test. Name the test or savestate.
-- **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
-  before code depends on it.
+  passing test. Name the test or savestate.
+- **static** - read from the file or the disassembly, not yet seen at run time. Promote to verified before code
+  depends on it.
+- **guess** - and why it seems likely.
 
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
+Addresses are for the dump in `rom.sha1` unless a note says otherwise. Proof: `tests/test_recon.py`.
 
-| File | Covers | State |
-|---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| File | Covers |
+|---|---|
+| [disc.md](disc.md) | disc layout, programs, archives, earlier translations, fonts, movies |
+| [text.md](text.md) | encoding, script format, control codes, scene table, renderer, battle and menu text, free space |
+| [graphics.md](graphics.md) | every piece of Japanese drawn as graphics |

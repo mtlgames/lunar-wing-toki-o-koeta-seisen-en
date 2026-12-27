@@ -1,0 +1,7 @@
+# Cold boot, skip the opening movie, choose NEW GAME.
+1300 -
+6 start
+500 -
+6 start
+500 -
+6 circle
