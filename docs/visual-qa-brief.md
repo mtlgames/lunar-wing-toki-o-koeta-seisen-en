@@ -24,11 +24,25 @@ Standing non-bugs, `ok`:
   under each letter; 12 letters in the battle font share a cell where a name is long ("ll", "li", "ni");
 - a story sentence that goes on in the next tile: a line of dialogue may take two or three boxes;
 - "...", stretched words ("tiiime", "okaaay") and dialect ("ya", "'em"): the characters speak so;
+- casual grammar in dialogue: "there's two ...", a comma between two short clauses ("It's no use, I don't know."), a
+  dropped "if I" ("Stay cooped up much longer, and I'll ..."). It is how they talk. Real slips stay issues;
+- a thought in brackets that runs over two boxes: each box closes its bracket, the first ends on a comma;
+- the wrong name plate on three lines, the original's own mistake: "Lulu" over Resion's thoughts "(We moved the ship, just
+  as Lulu-chan told us to.)" and "(Lulu-chan started her check right away. ...)", "Patty" over his "Huh? Is there
+  something you want to talk about?";
+- Philenes calls Zelaza "he" and "him", as in the original (he does not know better); "Belgans", Resion's joke word for a new
+  people of Belga; "Belga worshippers", said with contempt; "the spheres for this system", the plain word 球体, not the name 天球;
 - single quotes for quoted words and terms ('Death', 'that star'): the project's style;
 - speech in brackets "( )": thoughts;
 - the art behind a story box shining through it, a portrait cut by the crop, a small red or yellow arrow at the right
   end of a box, portraits cross-fading behind the box;
 - the point value in "Alicia's affection: 3 P" is drawn in the console's own thinner digits, as in the original;
+- Nelly's list of girls ("Silfa: Love & PB" down to "PB"): a girl who has not joined leaves her row blank, so early in the
+  game only "PB" at the bottom shows, as in the original;
+- World map and airship lists: a place or room that is closed at this point of the story is black, with its name black or
+  gone, even under the cursor, and "Days to arrival" has no number until a place is chosen (checked side by side with the
+  original); the names are judged on the sheets where they are lit;
+- the hand cursor resting on the first letters of the heading "Equipment": the original's heading and cursor;
 - a blank box right after an ending or before a narration: the original has it too (only blank rows in the script);
 - English the original already had: LUNAR WING, NEW GAME, CONTINUE, SAVE, LOAD, SYSTEM, MOVE, ATTACK, FIELD, MISSION,
   ENEMYTYPE, GUEST, MAP ELEMENT, Regist, Enchant, Mentality, Weapon, Price, Own, Episode I, fin;

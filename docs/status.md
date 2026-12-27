@@ -2,35 +2,36 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: next. Phases 0-7 passed 2026-12-28.
+- **Phase:** 9. Release: next. Phases 0-8 passed 2026-12-28.
 - **Build:** `tools/build.py` makes the English disc (`tools/english.py` for text, then `gfx.py`, `staffroll.py`,
   `opening.py`). `tools/check_build.py` (phase 7) runs tests and lint, builds, compares the disc with the dump and
   runs `tools/tour.py` (smoke plus nine cold-boot routes into `work/qa/tour/`). Notes: [engine](re/markers.md).
   The comparison is exact (one `romdiff` write per field, every reader of a moved string via `tools/readers.py`, story
   lines, redrawn pictures, `jp_left.py` with reasons in `tools/jp_known/`). A new write in the build or a new leftover
   run fails it until it is listed there. Movies must equal the redraw with their headers unchanged, and after the
-  tour `boxes.py` gates the final English (`work/qa/tour/text.tsv`, shots from the tour). The Critical and Important
-  findings of both phase 7 reviews are fixed (2026-12-28).
+  tour `boxes.py` gates the final English (`work/qa/tour/text.tsv`, shots from the tour).
+- **QA (phase 8):** `tools/check_qa.py`. `tools/qa_story.py` plays all 573 scene runs and compares each of the 5,280 boxes
+  on screen with the script, letter by letter; `tools/qa_battle.py` does the same for 840 item, unit, class, objective,
+  menu and Memory Card texts, and walks the menus, maps, ships, shop, saves, a won and a lost battle, both movies and
+  the staff roll. Both replay only what changed. Texts no player sees: `docs/text_unshown.tsv`, with reasons.
+- **After a text or picture change:** build; run both tours with `--sheets`; then
+  `qa_gate.py init work/qa/manifest.tsv work/qa/sheets/story work/qa/sheets/battle --glob "*.png" --build build/lunar_wing_en.bin`,
+  `qa_gate.py todo work/qa/manifest.tsv work/qa/verdicts --out-dir work/qa/chunks`,
+  `vqa.py codex work/qa/chunks/*.txt --verdicts work/qa/verdicts --brief docs/visual-qa-brief.md --glossary glossary.md`;
+  end with `tools/check_qa.py`. Don't build while a tour runs, or start a second copy of a tour (same folders).
+- **What the tours do not cover:** battles other than the first are entered, not played to the end; magic and skill
+  animations of late units; the console's own card screen (it shows the save title "LUNAR WING", read back from the saved
+  card only). The agent playtest of phase 9 should look there.
 - **Phase 7 review, Minor, open:** `jp_left.py` in the check scans the three translated overlays, SC.ALL and SLPM, not
   INIT.EXE or the other overlays, and not short kanji-only runs (`--kanji-runs --min 2`; the reviewer found only old
   copies of moved strings and the debug-only FNTOUT, no live line).
-- **Cosmetic, open:** the Memory Card noun is padded to 12, so messages show a double space around it ("the  Memory
-  Card ."). Fits its window; phase 8 may reword.
-- **Seen in the game (tour shots, looked at once):** story box, choices, affection box, shop, save screens, equip
-  and item panels, mission card, system menu. **Not yet seen:** any redrawn graphic, either redrawn movie, an extra
-  page from the real script, a shared-cell name, an element tag other than `[None]`, most moved strings.
-- **Next (phase 8):** QA tour over every changed scene with the debug tool, visual-QA verdicts through
-  `$SKILL/scripts/vqa.py` or `review_agent.py` (codex), every graphics row in a zoomed cold-boot shot, stress saves,
-  `textcover.py`. Write the tour manifest to `work/qa/manifest.tsv` (the phase check names it).
-  `tools/marker.py`'s HUD substitutions are off in `tour.py`.
 - **Text fixes:** `batches.py fix FILE`, then `batches.py chapters`, `qa_gate.py init`, `tools/review.py story`
   (`tools/check_translation.py` fails until the changed chapters have a verdict again). Reviews and verdicts are in
   `work/`, which is not in git. 13 Minor notes of the last story round are kept (`docs/decisions.md` D17).
-- **Debug tool, not covered yet:** `view.py` draws story messages only (16x3 box); for the English pass
+- **Debug tool:** `view.py` draws story messages only (16x3 box); for the English pass
   `--rom build/lunar_wing_en.cue --script-file work/disc/patched/lunar_wing_en/BIN/SC.ALL` and `#SS_xx:n` ids (file
-  offsets differ). `BATTLE`/`MCARD`/`VISUAL` menu and affection strings are reached by scene, not by id. Battle
-  submenus are opened for one battle (step 0x0E). Lose-battle flow is not forced (battle steps 0x52, 0x89 and 0xA6
-  end on GAME OVER by themselves).
+  offsets differ). Battle and Memory Card texts: `tools/qa_battle.py` with the viewer names it prints in `--help`.
+  `tools/debug/stress.lua` fills the purse and the party.
 - **Open bugs:** none known. PCSX-Redux crashes at the opening movie without the `8Megs` setting (an emulator bug,
   worked around: `docs/skill-gotchas.md`). That setting also gives 8 MB of RAM, so a bug from writing above 2 MB
   would not show.

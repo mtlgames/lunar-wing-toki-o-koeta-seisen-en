@@ -29,3 +29,7 @@ id	reason (text qa_story.py need not show)
 14:0573f	#SM_R306 is not in the scene table
 14:057db	#SM_R306 is not in the scene table
 name:05:12307	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:038ba	#SS_89PA: no key wait in the original either, so the next message replaces it in the same moment
+14:03e96	Nelly's list in #SI_NE08: rows show only for girls who have joined; qa_battle.py menu_nelly shows all of them
+battle:6bf98	never drawn: the mission window has a ＋ of its own (bytes as in the original)
+battle:6bfa0	never drawn: the mission window has a － of its own (bytes as in the original)

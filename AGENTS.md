@@ -7,6 +7,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py`        -> build/lunar_wing_en.cue + .bin (checks the dump against `rom.sha1` first; `--identity` must reproduce the dump)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Disc:     `python -X utf8 tools/check_build.py`  (phase 7: check, build, compare with the dump, `tools/tour.py`)
+- QA:       `python -X utf8 tools/check_qa.py`  (phase 8: `tools/qa_story.py` and `tools/qa_battle.py` replay what changed and compare every letter on screen; review sheets with `--sheets`, then `qa_gate.py init`, `vqa.py`: `docs/status.md`)
 - Text and graphics: `python -X utf8 tools/check_translation.py` (phase 6 check); redraw with `tools/gfx.py`, `tools/staffroll.py`, `tools/opening.py` (texts in `gfx/*.tsv`); text fixes `tools/batches.py fix FILE`, reviews `tools/review.py`
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase 0 check, boots the original disc)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/lunar_wing_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`

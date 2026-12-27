@@ -149,6 +149,13 @@ def late():
     return {shot.parent.name for shot, _ in differing(shown)}
 
 
+@functools.cache
+def waived():
+    """{id: reason} of the texts accepted as not shown."""
+    path = ROOT / "docs/text_unshown.tsv"
+    return dict(line.split("\t")[:2] for line in path.read_text(encoding="utf-8").splitlines()[1:] if "\t" in line)
+
+
 def groups(names, size):
     """Runs shared out over boots, about size boxes to a boot, long runs first."""
     sc = (BUILT / "BIN/SC.ALL").read_bytes()
@@ -196,6 +203,9 @@ def resolve(lines, block, at):
             found = next((f for b in (block, ARRIVAL) if (f := at.get((b, int(part[2], 16)))) and f[2] == part[1]), None)
             if found:
                 part[2] = f"{found[0]}/{found[1]}"
+            elif part[1] == "C" and any((f := at.get((block, int(part[2], 16) - 22 * n))) and f[2] == "C"
+                                        for n in range(1, 8)):
+                part[0] = "ROW"     # Nelly's list draws each row by itself, blank for a girl who has not joined
             elif blank(block, int(part[2], 16)):
                 part[0] = "BLANK"
             else:
@@ -284,7 +294,7 @@ def check_one(item):
 def differing(shown):
     """[(shot, (id, page, what differs))]"""
     text = {(i, p, k): rows for i, p, k, _, _, rows in script()[0]}
-    todo = [(shot, i, p, k, text[i, p, k]) for (i, p, k), shot in shown.items() if k in BOX]
+    todo = [(shot, i, p, k, text[i, p, k]) for (i, p, k), shot in shown.items() if k in BOX and i not in waived()]
     with ProcessPoolExecutor(min(8, (os.cpu_count() or 2) // 2)) as ex:
         return [r for r in ex.map(check_one, todo, chunksize=40) if r[1][2]]
 
@@ -318,12 +328,8 @@ def read_runs():
 
 def report():
     items, shown, stray, visual = read_runs()
-    waived = {}
-    waive = ROOT / "docs/text_unshown.tsv"
-    if waive.is_file():
-        waived = dict(line.split("\t")[:2] for line in waive.read_text(encoding="utf-8").splitlines() if "\t" in line)
     want = {(i, p, k): rows for i, p, k, _, _, rows in items}
-    missing = [k for k in want if k not in shown and k[0] not in waived]
+    missing = [k for k in want if k not in shown and k[0] not in waived()]
     bad = [(*said, f"{shot.parent.name}/{shot.name}") for shot, said in differing(shown)]
     boxes = sum(k[2] in BOX for k in shown)
     RAW.mkdir(parents=True, exist_ok=True)

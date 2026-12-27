@@ -75,11 +75,17 @@ MENUS = {
                  "8 left;100 -;8 circle;300 -", 5800, 25),
     "shop_menu": ("shop_list", SHOP + ";700 -;8 start;400 -;8 down;250 -;8 down;250 -;8 circle;400 -", 6000, 50),
     "shop_rich": ("shop_list", SHOP + ";500 -;8 circle;200 -" + ";8 right;30 -" * 20, 5400, 50,
-                  "--script", "tools/debug/stress.lua", "--var", "MONEY=9999999"),
+                  "--script", "tools/debug/stress.lua", "--var", "MONEY=9999999", "--var", "PARTY=999"),
+    # Nelly's "Love & PB" page with every girl on it; a bar grows beside each name.
+    "nelly": ("v_446", "500 -" + ";8 circle;200 -" * 4 + ";800 -", 2700, 50, "--script", "tools/debug/stress.lua",
+              "--var", "PARTY=999"),
+    "remove": ("s_a6", "900 -;8 circle;250 -;8 down;100 -;8 square;250 -;8 circle;250 -", 2600, 50),
     "system": ("battle_command", FIGHT + ";1500 -;8 start;200 -;8 circle;150 -;8 circle;150 -;8 down;150 -;8 circle;300 -;"
                "8 right;150 -", 6200, 50),
     "item": ("battle_item", None, 5400, 50),
-    "win": ("s_e", FIGHT + ";1500 -;8 start;200 -;8 circle;200 -;8 cross;11000 -", 15000, 100),  # Full Attack plays it
+    # Full Attack plays the first battle to its end: bonus money, trophies, back into the story.
+    "win": ("s_e", FIGHT + ";1500 -;8 start;200 -;8 right;150 -;8 down;100 -;8 down;100 -;8 circle;11000 -"
+            + ";8 circle;300 -" * 4, 18000, 100),
     "gameover": ("s_52", FIGHT + ";6000 -", 9000, 100),
 }
 
@@ -182,10 +188,12 @@ def key(case):
     if case.startswith(("cards", "menu_load", "menu_save")):
         paths += [BUILT / "BIN/MCARD.EXE"]
     elif case.startswith(("menu_world", "menu_rooms", "menu_ship", "menu_opening", "menu_prologue", "menu_epilogue",
-                          "menu_staff")):
+                          "menu_staff", "menu_nelly")):
         paths += [BUILT / "BIN/VISUAL.EXE", BUILT / "BIN/SC.ALL"]
     else:
         paths += [BUILT / "BIN/BATTLE.EXE", BUILT / "DATA/PACKAGE/FIELD.PAC", BUILT / "DATA/PACKAGE/COMMON.PAC"]
+    if "tools/debug/stress.lua" in extra:
+        paths += [ROOT / "tools/debug/stress.lua"]
     # The pictures and movies drawn anew: any of them may be on a route.
     if case.startswith("menu_"):
         paths += [BUILT / p for p in ("BIN/BGALL.TIM", "BIN/BG_128.TIM", "BIN/BG_129.TIM", "BIN/BG_134.TIM",
@@ -299,6 +307,9 @@ def uncovered(shown):
     seen |= {e["id"] for n, e in enumerate(tag_records(), 1) if (RAW / f"tags/tag_{n:04d}.png").is_file()}
     seen |= {e["id"] for n, pair in enumerate(card_records(), 1) for e in pair
              if (RAW / f"cards/card_{n:04d}.png").is_file()}
+    card = RAW / "menu_save_new/memcard1.mcd"  # the console, not the game, shows the save's title
+    saved = card.read_bytes() if card.is_file() else b""
+    seen |= {e["id"] for _, e in english.entries() if e["box"] == "mctitle" and english.encode(e).strip(b"\0") in saved}
     out = []
     for path, e in english.entries():
         if path not in ("BIN/BATTLE.EXE", "BIN/MCARD.EXE") or e["id"] in seen or not e["en"].strip():

@@ -11,6 +11,7 @@ Side by side (a tour replays only runs whose text or code changed since, so this
 - centred: the labels the game centres have the same margin left and right (inkbox.py)
 - sheets:  the manifest holds the sheets of the current runs
 """
+import argparse
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -21,8 +22,22 @@ from skill import SKILL
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS = Path(SKILL) / "scripts"
 QA = ROOT / "work/qa"
-# Shot, ink colour, and the inside of each box whose label the game centres.
-CENTRED = []
+# Shot under work/qa/battle_tour/, ink, allowed difference, and the inside of each box whose label is centred. A button's
+# last 2 pixels go to the label's shadow. The Memory Card program centres in full-width cells, so an odd letter count or
+# a last narrow letter leaves up to 12.
+WHITE = ("--ink", "255,255,255", "--diff", "40", "--tol", "2")
+CARD = ("--ink", "230,230,230", "--diff", "1", "--tol", "12")
+
+
+def buttons(top, first, last):
+    return [f"326,{top + 28 * i},138,20" for i in range(first, last)]
+
+
+CENTRED = [("menu_world_86/f001600", WHITE, buttons(89, 0, 7)), ("menu_world_86/f001850", WHITE, buttons(89, 0, 7)),
+           ("menu_world_86/f002050", WHITE, buttons(89, 0, 7)), ("menu_world_86/f002250", WHITE, buttons(89, 0, 4)),
+           ("menu_world_9e/f002250", WHITE, buttons(89, 4, 6)),
+           ("menu_ship_first/f002700", WHITE, buttons(126, 0, 7)), ("menu_ship_first/f002750", WHITE, buttons(126, 0, 7)),
+           *((f"cards/card_{n:04d}", CARD, ["0,88,320,14", "0,104,320,14", "0,120,320,14"]) for n in range(1, 18))]
 
 
 def run(*args):
@@ -38,9 +53,9 @@ def smoke():
 
 
 def centred():
-    said = [run(SCRIPTS / "inkbox.py", QA / shot, *rects, "--tol", tol, *ink) for shot, ink, tol, rects in CENTRED]
-    bad = [text for ok, text in said if not ok]
-    return bool(said) and not bad, "\n    ".join(bad) or f"{sum(len(c[3]) for c in CENTRED)} labels"
+    said = [run(SCRIPTS / "inkbox.py", QA / f"battle_tour/{shot}.png", *rects, *ink) for shot, ink, rects in CENTRED]
+    bad = [f"{c[0]}: {text}" for c, (ok, text) in zip(CENTRED, said) if not ok]
+    return not bad, "\n    ".join(bad) or f"{sum(len(c[2]) for c in CENTRED)} labels"
 
 
 def sheets():
@@ -60,6 +75,7 @@ def sheets():
 
 
 def main():
+    argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter).parse_args()
     parts = {
         "smoke": smoke,
         "story": lambda: run("tools/qa_story.py"),

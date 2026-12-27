@@ -1,11 +1,15 @@
+0x0009b2 moved mcard:009b0: old copy, nothing reads its address
 0x0009e6 moved mcard:009e4: old copy, nothing reads its address
 0x0009fa moved mcard:009f8: old copy, nothing reads its address
 0x000a08 moved mcard:00a08: old copy, nothing reads its address
+0x000a2a moved mcard:00a28: old copy, nothing reads its address
 0x000a4a moved mcard:00a48: old copy, nothing reads its address
+0x000a68 moved mcard:00a60: old copy, nothing reads its address
 0x000a80 moved mcard:00a78: old copy, nothing reads its address
 0x000aac moved mcard:00aac: old copy, nothing reads its address
 0x000aea moved mcard:00ae8: old copy, nothing reads its address
 0x000b12 moved mcard:00b10: old copy, nothing reads its address
+0x000b3e moved mcard:00b3c: old copy, nothing reads its address
 0x024657 data: a ramp of 16-bit numbers (step 15) that decodes as kana by chance, not text
 0x02466b data: the same ramp
 0x024c67 data: a second copy of the ramp

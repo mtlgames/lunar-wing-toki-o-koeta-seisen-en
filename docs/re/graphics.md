@@ -1,12 +1,13 @@
 # Japanese drawn as graphics
 
 Source of the survey: `python -X utf8 tools/tim.py sweep` (every TIM on the disc, sheets in `work/sweep/`) and one
-frame every 2 s of the staff roll, 1.5 to 2 frames a second of the other two movies. Not yet confirmed by a tour of the
-English build (phase 8 must add what it finds).
+frame every 2 s of the staff roll, 1.5 to 2 frames a second of the other two movies. The tours of the English build
+(phase 8) found no row missing here.
 
 `tools/gfx.py` draws G1-G10 from `gfx/text.tsv`, `tools/staffroll.py` draws G11 from `gfx/staffroll.tsv`,
-`tools/opening.py` draws G12 with the subtitle from `gfx/text.tsv`. All three have `edits()` for `build.pack()` and write original | English sheets to `build/gfx/`. State: **redrawn** = English drawn and
-seen on its sheet, not yet in game.
+`tools/opening.py` draws G12 with the subtitle from `gfx/text.tsv`. All three have `edits()` for `build.pack()` and write original | English sheets to `build/gfx/`.
+State: **redrawn** = English; every row was also seen in a cold boot of the English build (`tools/qa_battle.py`,
+`work/qa/sheets/battle/`). `tools/check_translation.py` reads this column.
 
 | ID | File : entry | What | State | Notes |
 |---|---|---|---|---|
@@ -14,12 +15,12 @@ seen on its sheet, not yet in game.
 | G2 | `BIN/BGALL.TIM` slots 130-133 | epilogue narration screens | redrawn | 131 = 132 = 133 |
 | G3 | `BIN/BG_134.TIM` | title logo: small ルナ・ウイング and 時を越えた聖戦 around English LUNAR WING | redrawn | subtitle in English, the kana reading removed (D9) |
 | G4 | `DATA/PACKAGE/EVENT.PAC` : `title.tim`, `se_logo.tim` | title screen (same logo) and publisher logos | redrawn | `se_logo.tim` holds 株式会社タカラ; format below |
-| G5 | `DATA/PACKAGE/COMMON.PAC` : `common.tim` | character name labels in the battle status window (レシオン ...) | redrawn | rest of the atlas is English |
+| G5 | `DATA/PACKAGE/COMMON.PAC` : `common.tim` | character name labels in the shop's lower right panel, who can use the item (レシオン ...) | redrawn | rest of the atlas is English |
 | G6 | `COMMON.PAC` : `fm_parts.tim` | formation screen: button help and 敵を殲滅せよ！ | redrawn | the game shows the help as one block 64 px wide: x 17-63 is free for a label |
 | G7 | `COMMON.PAC` : `units.tim` | button help アイテム一覧, ユニット選択, 終了 | redrawn | |
 | G8 | `DATA/PACKAGE/FIELD.PAC` : `title00.tim` .. `title26.tim` | 26 mission cards: place name and objective (144x48 each) | redrawn | there is no title06 |
 | G9 | `DATA/TIM/WORLD/W_PARTS.TIM` | world map: menu, 28 place names, 目的地まで N日 | redrawn | the 日 after the number is blanked: "Days to arrival" |
-| G10 | `DATA/TIM/SHIPBG/S_PARTS.TIM` | airship: room-name buttons, 目的地まで, two ship name cards | redrawn | |
+| G10 | `DATA/TIM/SHIPBG/S_PARTS.TIM` | airship: room-name buttons, 目的地まで, two ship name cards | redrawn | entries 5 and 6 (空き部屋, ヒースクリフの部屋) are redrawn but never visible: `SHIP.EXE` draws them at fixed places (100,100 and 140,140) behind the background, at all four steps logged |
 | G11 | `XA/STAFFEND.STR` | staff roll burned into the movie | redrawn | 37 cards; "LUNAR WING STAFF" and "Makiko Yayoi Chie Tama" were English already |
 | G12 | `XA/LUNA_OP.STR` frames 71-191 | the title logo in the opening movie, the same two Japanese lines as G3 | redrawn | as G3: subtitle in English, the kana reading removed; bubbles before it and the flight after it too |
 

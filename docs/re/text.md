@@ -66,6 +66,12 @@ routine replaced (narrow or proportional glyphs). The screen is 512x480 and the 
   objective and terrain names (pointer table around 0x80021C00), item and skill descriptions (inside fixed records,
   stride 0x4D0, `\n` line breaks), unit names (16-byte fixed fields, stride 0x20 / 0x2F0, around file 0x4BECC, with
   pointers), class names (12-byte fields at 0x1E00). `~c888` / `~c444` set colours. All static.
+- `BATTLE.EXE` draws small text through a glyph cache in VRAM: 441 cells, their codes as halfwords at 0x800B5F38, the
+  next cell to overwrite at gp+0x490, filled round robin. A letter pair takes one cell. When other text pushes a pair
+  out while a panel still shows it, the panel flickers with a wrong letter until it is drawn again. The English uses
+  720 different pairs, the Japanese 1,030 characters, so this is the original's behaviour and rarer now; in play it
+  showed in none of 409 item texts after 40 frames. A viewer that cycles texts fast must empty the cache between them
+  (`tools/debug/panel.lua`).
 - `MCARD.EXE` (about 270): save/load messages with `%1`, `%s` placeholders.
 - `VISUAL.EXE` (about 150 outside SC.ALL): affection-change messages built from parts, names of the heroines, one
   embedded `#L`/`#N` scene line.
