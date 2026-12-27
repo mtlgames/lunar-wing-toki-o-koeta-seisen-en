@@ -1958,7 +1958,7 @@
    "scene": "#SS_03",
    "speaker": "レシオン",
    "jp": "よし！　いくぞっ！　俺の指示に\nしたがって……って、聞くわけない\nか……くそっ！",
-   "en": "Right! Let's go! Follow my orders and... yeah, like they'd listen. Dang it!",
+   "en": "Right! Let's go! Follow my orders and... yeah, like they'd listen. Argh!",
    "layout": [
     [
      1,
@@ -2158,7 +2158,7 @@
    "scene": "#SS_04",
    "speaker": "レシオン",
    "jp": "クソッ！",
-   "en": "Dang it!",
+   "en": "Aaargh!",
    "layout": [
     [
      1,
@@ -6433,7 +6433,7 @@
    "scene": "#SS_13",
    "speaker": "ベルガード兵２",
    "jp": "お前たちは偽情報でカノセパーロ\nに向かったはずだったのに。",
-   "en": "You were supposed to head for Canosepalo! We fed you false information!",
+   "en": "That false report should've sent you to Canosepalo!",
    "layout": [
     [
      1,
@@ -8729,7 +8729,7 @@
    "scene": "#SS_17",
    "speaker": "シルファーナ",
    "jp": "あ……有り難うございますっ！",
-   "en": "Ah... thank you so much!",
+   "en": "Ah... I am most grateful!",
    "layout": [
     [
      1,

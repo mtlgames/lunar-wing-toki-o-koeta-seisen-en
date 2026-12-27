@@ -741,7 +741,7 @@
    "box": "objective",
    "off": 9912,
    "jp": "敵集団の全滅",
-   "en": "Defeat the Enemy Group",
+   "en": "Defeat All Foes",
    "layout": [
     [
      0,
@@ -1266,7 +1266,7 @@
    "box": "objective",
    "off": 10588,
    "jp": "王女シルファーナの救出　敵の全滅",
-   "en": "Save Silfana; Defeat All Foes",
+   "en": "Rescue Silfana; Defeat All Foes",
    "layout": [
     [
      0,
@@ -1892,7 +1892,7 @@
    "box": "desc",
    "off": 12676,
    "jp": "戦場を巨大な結界で包む事に\nより、味方全体の防御力に加護\nを得る。",
-   "en": "Wraps the battlefield in a vast barrier that blesses all allies' defense.",
+   "en": "Wraps the battlefield in a vast barrier, raising all allies' defense.",
    "layout": [
     [
      1,
@@ -1915,7 +1915,7 @@
    "box": "desc",
    "off": 12764,
    "jp": "みかづち。深い信仰心を持つ\n者の祈りに神が答え、敵全体を\n雷撃が攻撃する。",
-   "en": "Mikazuchi, divine thunder. God answers a devout prayer and lightning hits all foes.",
+   "en": "Divine Thunder (Mikazuchi). God hears prayer and sends lightning on all foes.",
    "layout": [
     [
      1,
@@ -3088,7 +3088,7 @@
    "box": "desc",
    "off": 17252,
    "jp": "大破局を戦った大地母神セラ\nの化身が身につけていた使用者\nの精神集中を助ける指輪。",
-   "en": "Ring of earth mother Cera's avatar, who fought the Great Catastrophe. Aids focus.",
+   "en": "Earth mother Cera's avatar wore this ring in the Great Catastrophe. Aids focus.",
    "layout": [
     [
      1,
@@ -3180,7 +3180,7 @@
    "box": "desc",
    "off": 17604,
    "jp": "魔力を持つ水晶製のチェスの\n駒。所持者の身を睡魔から守る\n力を持つ。",
-   "en": "Magic chess piece of crystal. Protects its owner from drowsiness.",
+   "en": "Magic chess piece of crystal. Protects its owner from sleep.",
    "layout": [
     [
      1,
@@ -4491,7 +4491,7 @@
    "box": "desc",
    "off": 22620,
    "jp": "淘汰されない為に進化した、\n猛毒を分泌する牙。哀れな獲物\nを捕らえる無慈悲な凶器。",
-   "en": "Venomous fangs evolved to survive selection. Pitiless weapons for wretched prey.",
+   "en": "Fangs with venom, evolved to survive. Merciless weapons that doom helpless prey.",
    "layout": [
     [
      1,
@@ -5641,7 +5641,7 @@
    "box": "desc",
    "off": 27020,
    "jp": "使用者の動きを妨げずに攻撃\n力を上昇させる事が出来る、銅\n製の格闘用武器。",
-   "en": "Copper fighting weapon that raises attack power without hindering movement.",
+   "en": "Metal knuckles that raise attack power without hindering movement.",
    "layout": [
     [
      1,
@@ -14677,7 +14677,7 @@
    "box": "menu",
    "off": 442292,
    "jp": "%s×%d",
-   "en": "%sx%d",
+   "en": "%s x%d",
    "layout": [
     [
      0,

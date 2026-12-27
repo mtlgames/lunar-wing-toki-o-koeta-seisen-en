@@ -220,7 +220,9 @@ def run(tool, *args):
     subprocess.run([sys.executable, "-X", "utf8", Path(SCRIPTS) / tool, *args], cwd=ROOT, check=True)
 
 
-def tour():
+def tour(image=IMAGE, root=OUT, stress=True, extra=()):
+    """Cold boot the grid scenes of image into root. stress: the marker disc (test strings in the HUD, and each
+    scene must have drawn its markers). extra: more --script files."""
     story = "500 -;8 circle;150 -;8 circle;150 -;8 circle;150 -;8 circle;500 -;8 circle;300 -;8 circle"
     enter = "900 -" + ";8 circle;200 -" * 9
     shop = enter + ";500 -;8 circle;400 -;8 circle;400 -;8 cross;400 -;8 cross;400 -;8 start"
@@ -242,13 +244,16 @@ def tour():
     glyphs = "".join(map(chr, range(32, 127))) + " "
     second = "Odd  spaces!  1234  abc  XYZ".ljust(32) + "Ma Mi Mw WY gy pq I'LL".ljust(32) + "Odd"
     data = glyphs + second.ljust(96)
-    torture = OUT / "glyphs.dat"
+    root.mkdir(parents=True, exist_ok=True)
+    torture = root / "glyphs.dat"
     torture.write_bytes(b"".join(pair(data[i:i+32])+b"\r\n" for i in range(0, 192, 32)))
     cases.append(("ascii", "v_2", "", "", ["VIEW 1 ", "VIEW 2 "]))
     for name, scene, shots, keys, probes in cases:
-        folder = OUT / name
+        folder = root / name
         args = ["--debugger", "--script", "tools/debug/warp.lua", "--script", "tools/debug/text.lua",
-                "--var", f"SCENE='{scene}'", "--var", "STRESS=true"]
+                "--var", f"SCENE='{scene}'", "--var", f"STRESS={'true' if stress else 'false'}"]
+        for script in extra:
+            args += ["--script", script]
         if keys:
             args += ["--var", f"WKEYS='{keys}'"]
         if shots:
@@ -260,9 +265,9 @@ def tour():
             expected = [folder / f"view_{i:05d}.png" for i in (1, 2)]
         for p in expected:
             p.unlink(missing_ok=True)
-        run("emu.py", IMAGE.with_suffix(".cue"), "--out", folder, *args)
+        run("emu.py", image.with_suffix(".cue"), "--out", folder, *args)
         log = (folder / "log.txt").read_text(encoding="utf8")
-        for probe in ["SCENE_OK", *probes]:
+        for probe in ["SCENE_OK", *(probes if stress else [])]:
             if probe not in log:
                 sys.exit(f"{name}: missing {probe} in {folder}/log.txt")
         for p in expected:

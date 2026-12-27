@@ -38,10 +38,26 @@ def broad(row):
     return ink | ((ink >> 1) & ~(ink << 1))
 
 
+# Two narrow letters in one cell (fitter.SHARED), drawn in ASCII slots English never uses (tests/test_english.py).
+# 16-byte unit and item names longer than 16 letters use them.
+SLOTS = dict(zip("@^_`{|", ("ll", "li", "il", "ni", "l ", "ri")))
+LIGATURES = {
+    "ll": "0a0a0a0a0a0a0a",
+    "li": "0a080a0a0a0a0a",
+    "il": "0a020a0a0a0a0a",
+    "ni": "01001915151515",
+    "l ": "10101010101010",
+    "ri": "02001a12121212",
+}
+
+
 def font(small):
     assert len(ROWS) == 95
     data = bytearray()
-    for glyph in ROWS:
+    rows_by_slot = list(ROWS)
+    for slot, pair in SLOTS.items():
+        rows_by_slot[ord(slot) - 32] = LIGATURES[pair]
+    for glyph in rows_by_slot:
         rows = bytes.fromhex(glyph).ljust(9, b"\0")
         assert max(rows) < 32 and len(rows) == 9
         if small:
@@ -52,7 +68,14 @@ def font(small):
     return data
 
 
-def install(files):
+# Strings that no longer fit their place in a program live here, after the code and fonts (docs/re/markers.md).
+STRINGS = 0x8001d000
+STRINGS_END = 0x8001e800
+
+
+def install(files, strings=b""):
+    """Add the pair hooks and fonts to the programs in files. strings: moved text, loaded at STRINGS."""
+    assert len(strings) <= STRINGS_END - STRINGS
     root = textmap.ROOT
     subprocess.run([root / "tools/armips/armips.exe", "tools/asm/pairs.asm", "-erroronwarning"],
                    cwd=root, check=True)
@@ -62,9 +85,10 @@ def install(files):
     path = textmap.program_path("SLPM")
     data = bytearray((textmap.TREE / path).read_bytes())
     assert len(data) == 0x9000
-    data.extend(bytes(0x3800))
+    data.extend(bytes((STRINGS_END if strings else STRINGS) - 0x80019800))
     struct.pack_into("<I", data, 0x1c, len(data) - 0x800)
-    for addr, blob in [(0x1c000, code), (0x1c200, font(False)), (0x1c800, font(True))]:
+    for addr, blob in [(0x1c000, code), (0x1c200, font(False)), (0x1c800, font(True)),
+                       (STRINGS & 0xfffff, strings)]:
         off = addr - 0x10800
         data[off:off+len(blob)] = blob
     files[path] = data

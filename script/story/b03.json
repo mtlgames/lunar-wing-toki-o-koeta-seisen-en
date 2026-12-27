@@ -308,7 +308,7 @@
    "scene": "#SS_63",
    "speaker": "セシル",
    "jp": "さっき昔に飛ばされたもう一人の\nルルルちゃんだったのね。",
-   "en": "was the other one, the Lululu-chan who just got sent into the past.",
+   "en": "was Lululu-chan, the one who just got sent back in time.",
    "layout": [
     [
      1,
@@ -2783,7 +2783,7 @@
    "scene": "#SS_66",
    "speaker": "レシオン",
    "jp": "（しいては親父を憎むことで世間か\nらの重圧を跳ね返してきた）",
-   "en": "(and by extension, my old man. That was how I'd stood up to the way the world treated me.)",
+   "en": "(and my old man along with it. That was how I fought back when the world pushed me around.)",
    "layout": [
     [
      0,
@@ -4083,7 +4083,7 @@
    "scene": "#SS_68",
    "speaker": "レシオン",
    "jp": "そもそも、公国の建国の段階で、\n歴史を偽ってるんだものな。",
-   "en": "And the Principality was faking history right from its founding, after all.",
+   "en": "Right. History was already being rewritten when the Principality was founded.",
    "layout": [
     [
      1,
@@ -6804,7 +6804,7 @@
    "scene": "#SS_75",
    "speaker": "レシオン",
    "jp": "奴の回りは教会警護隊がびっしり\n固めてるだろう。",
-   "en": "He'll have the Church Guard packed in tight around him.",
+   "en": "Philenes will have the Church Guard packed in tight around him.",
    "layout": [
     [
      1,
@@ -8279,7 +8279,7 @@
    "scene": "#SS_77",
    "speaker": "セシル",
    "jp": "良く分からないけど…ようするに\nあんた、もう半ば人間じゃ無いって\nことね。",
-   "en": "I don't get all that, but... you're only half human now, right?",
+   "en": "I don't get all that, but... there's not much human left in you, is there?",
    "layout": [
     [
      1,
@@ -9654,7 +9654,7 @@
    "scene": "#SS_80AR",
    "speaker": "レシオン",
    "jp": "いや……、丁度話し相手が欲し\nかったんだ。",
-   "en": "No, it's... Actually, I was just wishing I had someone to talk to.",
+   "en": "Actually... I was just wishing I had someone to talk to, too.",
    "layout": [
     [
      1,
@@ -13954,7 +13954,7 @@
    "scene": "#SS_80SI",
    "speaker": "シルファーナ",
    "jp": "ううん、違うわ。カーサ教は、\nあなたに半分流れる血を差別する\nための宗教なのよ。",
-   "en": "No, that's not it. The Carsa faith teaches people to despise half the blood in your veins.",
+   "en": "No. The Carsa faith exists to make people despise half the blood in your veins.",
    "layout": [
     [
      1,
@@ -15054,7 +15054,7 @@
    "scene": "#SS_80TI",
    "speaker": "レシオン",
    "jp": "だったら結局、今まで通り公国が\n認める嘘の歴史の元で、",
-   "en": "So we stick to the false history of the Principality...",
+   "en": "So we go on living by the false history the Principality endorses...",
    "layout": [
     [
      1,
@@ -15554,7 +15554,7 @@
    "scene": "#SS_80TI",
    "speaker": "チロル",
    "jp": "明るい未来のためじゃなくてい\nい、せめて、あたしたちの英雄に\nなってよ。",
-   "en": "It doesn't have to be for a bright future. Just be our hero, at least.",
+   "en": "You don't have to do it for some bright future. Just... be our hero.",
    "layout": [
     [
      1,

@@ -1,6 +1,6 @@
 """Build the translated disc: build/lunar_wing_en.cue + .bin.
 
-    python -X utf8 tools/build.py              # marker disc until the English insertion phase
+    python -X utf8 tools/build.py              # the English disc
     python -X utf8 tools/build.py --identity   # no edits: exit 1 unless the image equals the dump byte for byte
 
 Checks the dump against rom.sha1, unpacks it to work/disc/ if that is missing, then packs it again with mkpsxiso.
@@ -88,10 +88,21 @@ def differences(image):
 
 
 def edits():
-    """The current playable engine spike. Phase 7 will supply the translated records."""
-    import marker
-    files, _ = marker.marked()
-    print("Marker build (diagnostic text, not the translation)")
+    """{disc path: bytes}: the English text, then the redrawn graphics and movies (one after the other: memory)."""
+    import english
+    import gfx
+    import opening
+    import staffroll
+    unpack()
+    files, moved = english.insert()
+    print(f"text: {len(files)} files, {len(moved.ids)} strings moved", flush=True)
+    for name, module in (("graphics", gfx), ("staff roll", staffroll), ("opening movie", opening)):
+        new = module.edits()
+        both = files.keys() & new.keys()
+        assert not both, f"{name} and the text both change {sorted(both)}"
+        files.update(new)
+        print(f"{name}: {len(new)} files", flush=True)
+    assert not gfx.problems, gfx.problems
     return files
 
 

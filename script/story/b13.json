@@ -83,7 +83,7 @@
    "scene": "#SI_SI01",
    "speaker": "シルファーナ",
    "jp": "やっぱり、年齢って同じくらいの\nほうが釣り合いがいいのかしら？",
-   "en": "I wonder if a couple is better matched when they're about the same age after all?",
+   "en": "Maybe it's best to be about the same age after all. Who would you prefer?",
    "layout": [
     [
      1,
@@ -2883,7 +2883,7 @@
    "scene": "#SI_SI11",
    "speaker": "シルファーナ",
    "jp": "だって私、みんなに二度も命を助\nけられているのに、私はみんなのた\nめに何かをしちゃいけないの？",
-   "en": "But everyone has saved my life, twice now. Am I not allowed to do anything for them in return?",
+   "en": "But you all saved my life. Can't I do something for you in return?",
    "layout": [
     [
      1,
@@ -4683,7 +4683,7 @@
    "scene": "#SI_SI16",
    "speaker": "レシオン",
    "jp": "うん、喜んで。シルファが入れる\nコーヒーはおいしいからね。",
-   "en": "Sure, I'd love some. The coffee you make is always good, Silfa.",
+   "en": "Sure, I'd love some. You make great coffee, Silfa.",
    "layout": [
     [
      1,
@@ -7308,7 +7308,7 @@
    "scene": "#SI_SI34",
    "speaker": "シルファーナ",
    "jp": "行きましょう。このままだと私、\n不安で……",
-   "en": "Let us go. If we stay here, I'm so afraid I might...",
+   "en": "Let us go. The longer I stay here, the more uneasy I feel...",
    "layout": [
     [
      1,

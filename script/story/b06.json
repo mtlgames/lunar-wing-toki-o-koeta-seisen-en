@@ -3808,7 +3808,7 @@
    "scene": "#SI_AR11",
    "speaker": "アリシア",
    "jp": "ありがとう……でも慣れないお世\n辞は言わなくてもいいわよ。",
-   "en": "Thank you... But you needn't force yourself to pay compliments you're not used to.",
+   "en": "Thank you... But there's no need to flatter me. It doesn't come naturally to you.",
    "layout": [
     [
      1,
@@ -4058,7 +4058,7 @@
    "scene": "#SI_AR12",
    "speaker": "アリシア",
    "jp": "そうじゃなくて、奥さんには先立\nたれたんだって知って……少しほっ\nとしたの。",
-   "en": "Then I learned that it wasn't so, that he'd lost his wife... and I was a little relieved.",
+   "en": "Then I learned his wife had already died when he ran off... I was a little relieved.",
    "layout": [
     [
      1,
@@ -5879,7 +5879,7 @@
    "scene": "#SI_AR16",
    "speaker": "レシオン",
    "jp": "まさか、ダイエットしてるってこ\nとは……ないか。",
-   "en": "Don't tell me you're on a diet... Nah, can't be.",
+   "en": "Don't tell me you're trying to lose weight... Nah, can't be.",
    "layout": [
     [
      1,
@@ -6129,7 +6129,7 @@
    "scene": "#SI_AR16",
    "speaker": "アリシア",
    "jp": "ダイエットのこと。",
-   "en": "About the diet.",
+   "en": "About wanting to lose weight.",
    "layout": [
     [
      1,
@@ -7979,7 +7979,7 @@
    "scene": "#SI_AR38",
    "speaker": "アリシア",
    "jp": "……あなたが相当の物好きだって\nいうなら別だけど？",
-   "en": "...Unless, of course, you have very peculiar tastes?",
+   "en": "...Unless, of course, you're odd enough to enjoy my company?",
    "layout": [
     [
      1,

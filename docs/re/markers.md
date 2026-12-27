@@ -81,15 +81,16 @@ word wrapping. Preserve all page, speaker and choice commands. Keep all program 
 A message may take more boxes than the Japanese: after its `#K` + CRLF insert `#T0000` + CRLF, the new rows and another
 `#K`. The speaker, face and window stay. `script/` marks the break as `[p]`; `tools/fitter.py` allows up to three pages.
 
-## To do in phase 7, taken for granted by the English in `script/`
+## English insertion (`tools/english.py`; `tools/check_build.py` checks the disc)
 
-- Wrap story text with `tools/fitter.py` and turn `[p]` into extra pages; other story commands stay as they are.
-- Program strings over their `cap` have to move (`fitter.needs_move`). Candidate free RAM 8001D000 to 80020000: not proven
-  unused yet. Item descriptions are reached by the item's own pointer at its name + 0x38.
-- The element tag has to grow to 9 cells (full words such as Thunder).
-- In 16-letter fields narrow letters share a cell (`fitter.SHARED`): draw those pairs in ASCII slots English never uses.
-- Add `gfx.edits()`, `staffroll.edits()` and `opening.edits()` to `build.edits()`, one after the other (memory). The first staff roll build takes about 45 s, then it is cached.
-
-Physical space can be tighter than the display budget. The phase 5 encoder works in place for program strings.
-Flag short literals and names for engine work before shortening any English. The final build still needs its
-own English insertion, lint and QA.
+- Story pages are rows of 32 letters; `[p]` becomes another box. Other commands are untouched.
+- A program string longer than its field moves to 8001D000-8001E800 (SLPM is extended to hold it; 60 strings,
+  1.4 KB of 6 KB). Its data word is rewritten, or the low half of the `addiu` (the `lui` 8002 stays). One string is
+  reached through a distant `lui` (`english.FAR`). No program refers to 8001BA60-8001FFFF, and the tour fails if the
+  game writes over the code, fonts or strings there (`tools/debug/ram.lua`; seen on its nine routes only).
+- Element tag: the brackets moved into the seven element strings, the tag became `%s`, and it starts 12 px further
+  left (`addiu a2` at BATTLE file 0x16924) so that `[Water]` ends where `【水】` did.
+- Unit and item names over 16 letters draw `ll li il ni l<space> ri` in one cell each, in the slots `@^_\`{|`
+  (`letters.SLOTS`; 17 names).
+- `+%d` and `-%d` of the map element bonus keep the original full-width bytes.
+- `SLPM_867.77` grew, so `SYSTEM.CNF` and the three movies moved by 10 sectors. The game opens movies by path.
