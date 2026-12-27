@@ -1,20 +1,20 @@
 # Lunar Wing: Toki o Koeta Seisen (PS1, SLPM-86777) English translation
 
-Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `<SKILL_DIR>/SKILL.md`; `$SKILL` = the directory holding its SKILL.md, printed by `python tools/skill.py`). Read it before ROM, text or QA work.
+Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `<SKILL_DIR>/SKILL.md`; `python tools/skill.py` prints the directory holding its SKILL.md). Read it before ROM, text or QA work.
 
 ## Commands (run from repo root)
 - Once per clone: `git config core.hooksPath tools/hooks`
 - Build:    `python -X utf8 tools/build.py`        -> build/lunar_wing_en.cue + .bin (checks the dump against `rom.sha1` first; `--identity` must reproduce the dump)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase 0 check, boots the original disc)
-- Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/lunar_wing_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     `python -X utf8 $SKILL/scripts/emu.py build/lunar_wing_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (written in phase 2; never ask the user to play to a scene)
+- Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/lunar_wing_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/lunar_wing_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (written in phase 2; never ask the user to play to a scene)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; written in phase 9; never publish without the user)
 - Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
 - Original disc: `rom/Lunar Wing - Toki o Koeta Seisen (Japan).cue` + `.bin` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Unpacked tree: `work/disc/tree`, layout `work/disc/layout.xml` (`tools/build.py` makes both).
-- Emulator: this repo's own copy in `tools/pcsx/` (PCSX-Redux QA fork qa-3, https://github.com/mtlgames/pcsx-redux/releases/tag/qa-3), BIOS `tools/bios/scph5500.bin`. Other tools: mkpsxiso v2.30, armips v0.11.0, xdelta3 v3.1.0. All gitignored; restore with `python -X utf8 "$SKILL/scripts/fetch_emu.py" pcsx|psx-bios|mkpsxiso|armips|xdelta3 [--version V]`, then copy `tools/emu-config/pcsx.json` to `tools/pcsx/`.
+- Emulator: this repo's own copy in `tools/pcsx/` (PCSX-Redux QA fork qa-3, https://github.com/mtlgames/pcsx-redux/releases/tag/qa-3), BIOS `tools/bios/scph5500.bin`. Other tools: mkpsxiso v2.30, armips v0.11.0, xdelta3 v3.1.0. All gitignored; restore with `python -X utf8 "$(python tools/skill.py)/scripts/fetch_emu.py" pcsx|psx-bios|mkpsxiso|armips|xdelta3 [--version V]`, then copy `tools/emu-config/pcsx.json` to `tools/pcsx/`.
 - Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
 - Text: `script/` (from phase 4). Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
