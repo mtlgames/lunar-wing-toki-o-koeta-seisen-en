@@ -1547,7 +1547,7 @@
    "box": "desc",
    "off": 11356,
    "jp": "冥界より死者の魂を引きずり\n出し、更に心身を回復する蘇生\n薬。　（全ステータス半回復）",
-   "en": "Revival tonic. Drags souls out of the underworld. (Restores all stats by half)",
+   "en": "Revival tonic. Drags souls out of the underworld. (Restores 50% of all stats)",
    "layout": [
     [
      1,

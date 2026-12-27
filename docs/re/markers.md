@@ -73,7 +73,8 @@ word wrapping. Preserve all page, speaker and choice commands. Keep all program 
   the tag and move the literals before fitting the translations. The temple at 6C090 belongs to FIELD.
   The purchase prompt starts at x96 and reserves two full-width digits. Colour changes take no screen space.
 - In MCARD, %1 expands to the card noun and %s can include its slot. Keep the expanded message at 32 bytes
-  or less. Yes and No start eight VRAM words apart. More than four letters of Yes run into No.
+  or less, padding included: the encoded noun "Memory Card" is 12 (`english.overflow` expands and measures).
+  The renderer is at 80025540 (rows in a1-a3), the expansion at 80025460. Yes and No start eight VRAM words apart. More than four letters of Yes run into No.
   Keep the two option lengths and the 22-letter selector budget separate from the centred prompts.
 
 ## Extra pages in a story message (verified in game, shots in `work/qa/pages/`)
@@ -84,8 +85,8 @@ A message may take more boxes than the Japanese: after its `#K` + CRLF insert `#
 ## English insertion (`tools/english.py`; `tools/check_build.py` checks the disc)
 
 - Story pages are rows of 32 letters; `[p]` becomes another box. Other commands are untouched.
-- A program string longer than its field moves to 8001D000-8001E800 (SLPM is extended to hold it; 60 strings,
-  1.4 KB of 6 KB). Its data word is rewritten, or the low half of the `addiu` (the `lui` 8002 stays). One string is
+- A program string longer than its field moves to 8001D000-8001E800 (SLPM is extended to hold it; 59 strings,
+  1.3 KB of 6 KB). Its data word is rewritten, or the low half of the `addiu` (the `lui` 8002 stays). One string is
   reached through a distant `lui` (`english.FAR`). No program refers to 8001BA60-8001FFFF, and the tour fails if the
   game writes over the code, fonts or strings there (`tools/debug/ram.lua`; seen on its nine routes only).
 - Element tag: the brackets moved into the seven element strings, the tag became `%s`, and it starts 12 px further

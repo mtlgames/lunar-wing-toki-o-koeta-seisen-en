@@ -1,0 +1,33 @@
+0x001130 moved battle:01130: old copy, nothing reads its address
+0x001218 moved battle:01218: old copy, nothing reads its address
+0x0026ac moved battle:026ac: old copy, nothing reads its address
+0x0026c8 moved battle:026c8: old copy, nothing reads its address
+0x0026e8 moved battle:026e8: old copy, nothing reads its address
+0x0026f4 moved battle:026f4: old copy, nothing reads its address
+0x002718 moved battle:02718: old copy, nothing reads its address
+0x00272c moved battle:0272c: old copy, nothing reads its address
+0x002735 moved battle:0272c: old copy, nothing reads its address
+0x002748 moved battle:02748: old copy, nothing reads its address
+0x002754 moved battle:02754: old copy, nothing reads its address
+0x00275e moved battle:02754: old copy, nothing reads its address
+0x002770 moved battle:02770: old copy, nothing reads its address
+0x00277c moved battle:0277c: old copy, nothing reads its address
+0x00279c moved battle:0279c: old copy, nothing reads its address
+0x0027a8 moved battle:027a8: old copy, nothing reads its address
+0x0027e8 moved battle:027e8: old copy, nothing reads its address
+0x002820 moved battle:02820: old copy, nothing reads its address
+0x002858 moved battle:02858: old copy, nothing reads its address
+0x002868 moved battle:02864: old copy, nothing reads its address
+0x00288c moved battle:0288c: old copy, nothing reads its address
+0x0028b8 moved battle:028b8: old copy, nothing reads its address
+0x0028f4 moved battle:028f4: old copy, nothing reads its address
+0x002908 moved battle:02908: old copy, nothing reads its address
+0x002990 moved battle:02990: old copy, nothing reads its address
+0x007698 moved battle:07694: old copy, nothing reads its address
+0x00793c moved battle:0793c: old copy, nothing reads its address
+0x007950 moved battle:07950: old copy, nothing reads its address
+0x007964 moved battle:07964: old copy, nothing reads its address
+0x06b5af data: a ramp of 16-bit numbers (step 15) that decodes as kana by chance, not text
+0x06b5c3 data: the same ramp
+0x06bbbf data: a second copy of the ramp
+0x06bbd3 data: a second copy of the ramp

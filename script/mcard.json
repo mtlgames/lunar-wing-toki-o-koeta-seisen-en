@@ -366,7 +366,7 @@
    "box": "mcard",
    "off": 2792,
    "jp": "%1は未初期化です。",
-   "en": "The %1 isn't formatted.",
+   "en": "%1 isn't formatted.",
    "layout": [
     [
      0,
@@ -426,7 +426,7 @@
    "box": "mcard",
    "off": 2876,
    "jp": "%1が認識できません。",
-   "en": "Can't recognize the %1.",
+   "en": "Can't detect the %1.",
    "layout": [
     [
      0,

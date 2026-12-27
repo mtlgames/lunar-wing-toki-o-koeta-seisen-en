@@ -1,0 +1,4 @@
+0x02cccb data: a ramp of 16-bit numbers (step 15) that decodes as kana by chance, not text
+0x02ccdf data: the same ramp
+0x02d2db data: a second copy of the ramp
+0x02d2ef data: a second copy of the ramp

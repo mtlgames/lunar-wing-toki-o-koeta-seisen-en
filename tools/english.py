@@ -7,6 +7,7 @@ insert() returns {disc path: bytes} for build.pack(), made from the original dis
 - a program string that no longer fits its place moves to resident RAM (letters.STRINGS) and its pointers follow;
 - the element tag holds the whole word: the brackets move into the seven element strings and the tag starts further left.
 """
+import functools
 import json
 import struct
 
@@ -49,6 +50,34 @@ def fixed_rows(entry, rows, width):
     return entry.get("sep", "\r\n").encode().join(marker.pair(r.ljust(width)) for r in rows)
 
 
+# Boxes encode() lays out and limits itself; overflow() measures the rest.
+OWN_LAYOUT = {"mctitle", "name", "place", "speaker_match", "unit", "item", "dlg", "choice", "affection"}
+
+
+@functools.cache
+def substitutions():
+    """[(format, bytes)]: what MCARD.EXE puts in place of %1 and %s before drawing (the longest slot name for %s)."""
+    found = {e["id"]: e for _, e in entries() if e["box"] == "mcard"}
+    noun = marker.encode(found["mcard:00938"], found["mcard:00938"]["en"])
+    slots = [marker.program(found[i]["en"]).replace(b"%1", noun)
+             for i in ("mcard:00958", "mcard:00970", "mcard:00988", "mcard:00994")]
+    return [(b"%1", noun), (b"%s", max(slots, key=len))]
+
+
+def overflow(e, raw):
+    """The rows of a program string's bytes as drawn, padding included, if they do not fit its window; else None."""
+    if e["id"] in ELEMENTS or e["box"] in OWN_LAYOUT:  # ELEMENTS are drawn in the widened tag (ELEMENT_X)
+        return None
+    if e["box"] == "mcard":
+        for code, value in substitutions():
+            raw = raw.replace(code, value)
+    drawn = raw.translate(bytes((b - 128 if b >= 160 else b) for b in range(256))).decode("ascii").split("\n")
+    width, height, _ = fitter.budget(e)
+    if len(drawn) > height or any(fitter.cells(row, e) > width for row in drawn):
+        return f"over {width} x {height} once encoded: {drawn}"
+    return None
+
+
 def encode(e):
     """The game's bytes for e["en"]."""
     box, en, ident = e["box"], e["en"], e["id"]
@@ -79,12 +108,9 @@ def encode(e):
         en = f"[{en}]"
     rows = fitter.pages(e, en)[0] if box == "desc" else en.split(fitter.NEWLINE)
     raw = marker.program("\n".join(rows))
-    width, height, _ = fitter.budget(e)
-    if ident not in ELEMENTS:
-        # A run of odd length gains a space: check what is drawn, not only what was written.
-        drawn = raw.translate(bytes((b - 128 if b >= 160 else b) for b in range(256))).decode("ascii").split("\n")
-        if len(drawn) > height or any(fitter.cells(r.rstrip(), e) > width for r in drawn):
-            raise ValueError(f"{ident}: over {width} x {height} once encoded: {drawn}")
+    # A run of odd length gains a space, and %1 and %s grow: check what is drawn, not only what was written.
+    if said := overflow(e, raw):
+        raise ValueError(f"{ident}: {said}")
     return raw
 
 

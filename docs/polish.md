@@ -174,3 +174,5 @@ Minor review findings. Ticked: applied, or ruled on in `docs/decisions.md`.
 - [x] name:00:08230 - Belgard soldier 1 - "Unit 1" sounds like a formation rather than an individual speaker. - Belgard Soldier 1
 - [x] name:00:082cc - Belgard soldier 2 - Same distinction as the preceding soldier. - Belgard Soldier 2
 - [x] battle:0333c - Zelaza's unique thundercloud attack - "Its" can read as referring to Zelaza even after the revelation in SS_83. Avoid the ambiguous pronoun. - Unique skill of the First Fallen God, Zelaza. Thunderclouds strike all foes.
+- [x] battle:02c5c - Revives the fallen and restores all stats halfway - "Restores all stats by half" is less clear than the percentage wording used throughout the recovery items - Revival tonic. Drags souls out of the underworld. (Restores 50% of all stats)
+- [x] battle:030d4 - Rain of the fifth element restores all allies' HP - The description loses the direct link to the skill name "Aether Rain" at battle:52e50 - Calls down aether, the fifth element, as rain that fully restores all allies' HP. (kept, D17: the Japanese says "fifth element", as the English does)
