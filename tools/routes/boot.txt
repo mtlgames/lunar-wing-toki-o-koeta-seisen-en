@@ -1,0 +1,8 @@
+# Cold boot, skip the opening movie, open the title menu (NEW GAME / CONTINUE) and move the cursor once.
+1000 -
+6 start
+400 -
+6 start
+400 -
+6 down
+100 -
