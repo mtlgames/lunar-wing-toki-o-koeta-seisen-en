@@ -19,13 +19,15 @@ equip_help	none	10	work/marker/equip/f001650.png	Footer after Start at x57 to x1
 empty	none	4	work/marker/equip/f001650.png	Empty slot, four bytes copied plus NUL.
 item	none	16	work/marker/equip/f001960.png	Equipment x204 to x300, also in detail header x128 before x260.
 desc	stored	28	work/marker/equip/f001960.png	3 x 168 px at x128, y186 with 12 px pitch.
-element	none	2	work/marker/equip/f001960.png	Inner cell in element tag at x272.
-element_tag	none	6	work/marker/equip/f001960.png	Brackets and element at x260 to x296.
+element	none	8	work/marker/equip/f001960.png	The element with its brackets (the Japanese is the bare kanji), drawn by element_tag.
+element_tag	none	8	work/marker/equip/f001960.png	Whole tag, 6 px a cell, screen x248 to x296 (window x232; the build moved it from 244).
 battle_item	none	16	work/marker/items/f005350.png	Item panel header x128 to x224.
 battle_desc	stored	28	work/marker/items/f005350.png	Battle detail x128 to x296, 3 rows.
 msg	none	34	work/marker/mission/f001650.png	Auto-sized deployment and confirmation prompt, 204 px plus borders.
 answer	none	14	work/marker/mission/f001650.png	Two colour runs, 48 and 36 px.
-system	none	6	work/marker/system/f004800.png	Narrowest toggle x197 to x233. Other commands have more room.
+system	none	6	work/marker/system/f004800.png	Other system menu strings.
+toggle	none	6	work/marker/system/f004800.png	On / Off at x197 to x233.
+command	none	14	work/marker/system/f004800.png	Commands beside the toggles (All-Out Attack, Retreat, Back).
 shop_item	none	16	work/marker/shop/f003800.png	Shop name at x25. Also purchase at x114 before x225.
 shop_desc	stored	28	work/marker/shop/f003800.png	3 rows x25 to x193.
 shop	none	16	work/marker/shop/f005750.png	Three centred options, longest x113 to x209.

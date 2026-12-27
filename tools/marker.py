@@ -173,6 +173,7 @@ def groups(e, fields):
         if 0x6c050 <= off <= 0x6c068:
             return ["element"]
         return [{0xbe0: "equip_help", 0x6bf74: "empty", 0x6bfa8: "guest",
+                 0x6c008: "toggle", 0x6c010: "toggle", 0x6c018: "command", 0x6c020: "command", 0x6c028: "command",
                  0x6bf98: "bonus", 0x6bfa0: "bonus", 0x6bfb4: "enemy",
                  0x6c074: "element_tag"}.get(off, "system")]
     if box == "mcard":

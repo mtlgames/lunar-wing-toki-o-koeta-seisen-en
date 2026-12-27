@@ -11,12 +11,15 @@
                 nothing in the built program still reaches the old address
 - widths:       the built strings, with %1 and %s filled in, fit their windows
 - story:        SC.ALL is the original line for line, with the English rows and each [p]'s "#K" + "#T0000"
-- pictures:     the redrawn archives hold what gfx.py draws and differ only in the listed pictures; the movies differ
-                only in the frames that hold text
+- pictures:     the redrawn archives hold what gfx.py draws and differ only in the listed pictures
+- movies:       they hold what staffroll.py and opening.py draw; only text frames differ from the dump, their headers
+                unchanged, and no Japanese title is left
 - Japanese:     jp_left.py on the story and programs; every run left has a reason in tools/jp_known/
 - polish:       docs/polish.md has no open note
 - tour.py:      the disc boots and the grid scenes are reached with the text in RAM intact
+- boxes.py:     every final English line, as drawn, fits its box in docs/boxes.tsv (work/qa/tour/text.tsv)
 """
+import re
 import struct
 import subprocess
 import sys
@@ -26,8 +29,11 @@ import english
 import iso
 import letters
 import marker
+import mdec
+import opening
 import readers
 import romdiff
+import staffroll
 import textmap
 import tim
 from skill import SKILL
@@ -42,6 +48,11 @@ SCANNED = (*PROGRAMS, "BIN/SC.ALL", SLPM)
 TEXT = set(SCANNED)
 # tools/gfx.py, staffroll.py, opening.py
 MOVIES = {"XA/STAFFEND.STR", "XA/LUNA_OP.STR"}
+# A movie sector: 8-byte subheader and 2048 data bytes (mkpsxiso makes the error correction after them again).
+SECTOR_DATA = 8 + 2048
+# What a redrawn frame keeps: subheader, chunk magic, chunk number and count, frame number, picture size, zero word.
+# Its frame size and the copy of the frame header change with the picture.
+FIXED_HEADER = ((0, 20), (24, 28), (36, 40))
 PICTURES = {"BIN/BGALL.TIM", "BIN/BG_128.TIM", "BIN/BG_129.TIM", "BIN/BG_134.TIM", "DATA/PACKAGE/COMMON.PAC",
             "DATA/PACKAGE/EVENT.PAC", "DATA/PACKAGE/FIELD.PAC", "DATA/TIM/SHIPBG/S_PARTS.TIM",
             "DATA/TIM/WORLD/W_PARTS.TIM"}
@@ -287,28 +298,105 @@ def pictures(built):
     return bad
 
 
+def movie(path, dump, built, intended, text, redrawn):
+    """Errors in one movie. dump, built, intended: its 2336-byte sectors on the original disc, on the built one, and
+    as the redraw tool writes them. text: frames that may change; redrawn: frames that must have changed."""
+    if not len(dump) == len(built) == len(intended):
+        return [f"{path}: size changed"]
+    frames = mdec.frames(dump)
+    may = {s for n in text for s in frames[n]["sectors"]}
+
+    def sector(data, i):
+        return data[i * mdec.SECTOR:(i + 1) * mdec.SECTOR]
+
+    wrong, header, stray = [], [], []
+    for i in range(len(dump) // mdec.SECTOR):
+        a, b = sector(dump, i), sector(built, i)
+        if b[:SECTOR_DATA] != sector(intended, i)[:SECTOR_DATA]:
+            wrong.append(i)
+        if i not in may:
+            if a != b:
+                stray.append(i)
+        elif any(a[lo:hi] != b[lo:hi] for lo, hi in FIXED_HEADER):
+            header.append(i)
+    same = [n for n in redrawn if all(sector(dump, i) == sector(built, i) for i in frames[n]["sectors"])]
+    return [f"{path}: {len(found)} {what}, first {found[0]}" for found, what in (
+        (wrong, "sectors are not the intended redraw"), (stray, "sectors changed outside the text frames"),
+        (header, "sectors with a changed subheader or chunk header"), (same, "text frames still hold the original"),
+    ) if found]
+
+
+def redraw(path):
+    """(intended movie, frames that may change, frames that must have changed)"""
+    frames = mdec.frames(original(path))
+    if path == staffroll.DISC_PATH:
+        cards = staffroll.cards()  # (fade in, first, last, fade out, lines): a faint fade may round to no change
+        return (staffroll.edits()[path], [n for n in frames if any(c[0] <= n <= c[3] for c in cards)],
+                [n for n in frames if any(c[1] <= n <= c[2] for c in cards)])
+    title = range(opening.FIRST, opening.LAST + 1)
+    return opening.build()[0], title, title
+
+
 def movies(old, new):
     """old, new: disc images."""
-    import mdec
-    import opening
-    import staffroll
     bad = []
     for path in sorted(MOVIES):
-        a, b = old.sectors(path), new.sectors(path)
-        frames = mdec.frames((textmap.TREE / path).read_bytes())
-        if path == staffroll.DISC_PATH:
-            numbers = [n for n in frames if any(row[0] <= n <= row[3] for row in staffroll.cards())]
-        else:
-            numbers = range(opening.FIRST, opening.LAST + 1)
-        text = {s for n in numbers for s in frames[n]["sectors"]}
-        if len(a) != len(b):
-            bad.append(f"{path}: size changed")
-            continue
-        stray = [i for i in range(len(a) // mdec.SECTOR)
-                 if i not in text and a[i * mdec.SECTOR:(i + 1) * mdec.SECTOR] != b[i * mdec.SECTOR:(i + 1) * mdec.SECTOR]]
-        if stray:
-            bad.append(f"{path}: {len(stray)} sectors changed outside the text frames, first {stray[0]}")
+        dump, built = old.sectors(path), new.sectors(path)
+        found = movie(path, dump, built, *redraw(path))
+        if not found and path == opening.DISC_PATH:
+            found = [f"{path}: {said}" for said in opening.faults(dump, built)]  # no Japanese left, English shown
+        bad += found
     return bad
+
+
+def decoded(raw):
+    """The game's text bytes as ASCII: two-byte letters have the high bit set."""
+    return raw.translate(bytes((b - 128 if b >= 160 else b) for b in range(256))).decode("ascii")
+
+
+def box_rows():
+    """(id, group, original, English) of every destination of the final script, as drawn, for boxes.py."""
+    battle = original("BIN/BATTLE.EXE")
+    fields = {struct.unpack_from("<I", battle, 0x1f6c + 40 * i)[0] - 0x8001f800 for i in range(44)}
+    entries = [e for _, e in english.entries() if e["id"] not in english.SYMBOLS]
+    # What the two %s of the battle screens can hold: the element tag an element, the enemy count a class.
+    widest = {english.ELEMENT_TAG: max((decoded(english.encode(e)) for e in entries if e["id"] in english.ELEMENTS),
+                                       key=len),
+              "battle:6bfb4": max((decoded(english.encode(e)) for e in entries if e["box"] == "class"), key=len)}
+    rows = []
+    for e in entries:
+        groups = marker.groups(e, fields)
+        if not groups:
+            continue
+        if e["box"] in ("dlg", "choice", "affection"):
+            lines = [row + " " * (len(row) % 2) for page in english.fitter.pages(e, e["en"]) for row in page]
+            if e["box"] == "affection" and e["off"] < 0x1cdc:
+                lines[0] = lines[0].rstrip() + "99  P "  # the points the game writes into the first row
+            text = "\n".join(lines)
+        else:
+            raw = english.encode(e)[len(e.get("prefix", "")):]
+            if e["box"] == "mcard":
+                for code, value in english.substitutions():
+                    raw = raw.replace(code, value)
+            text = re.sub(r"~c(?:%s|444|888)", "", decoded(raw)).replace("%d", "9999")
+            if e["id"] in widest:
+                text = text.replace("%s", widest[e["id"]])
+        if "%s" in text or "%1" in text:
+            raise ValueError(f"{e['id']}: nothing says what fills {text!r}")
+        for i, group in enumerate(groups):
+            rows.append((e["id"] + (f"#{i + 1}" if i else ""), group, marker.drawn(e, e["jp"], False),
+                         text.replace("\n", r"\n")))
+    return rows
+
+
+def boxes():
+    """The skill's width gate on the final English, with the tour's shots as the proof each box was seen."""
+    out = ROOT / "work/qa/tour"
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "text.tsv").write_text("".join("\t".join(row) + "\n" for row in box_rows()), encoding="utf-8")
+    table = (ROOT / "docs/boxes.tsv").read_text(encoding="utf-8").replace("\twork/marker/", "\twork/qa/tour/")
+    (out / "boxes.tsv").write_text(table, encoding="utf-8")
+    return run(str(Path(SKILL) / "scripts/boxes.py"), str(out / "text.tsv"), str(out / "boxes.tsv"))
 
 
 def japanese(built):
@@ -367,7 +455,7 @@ def main():
     if "- [ ]" in polish:
         bad.append(f"docs/polish.md: {polish.count('- [ ]')} open notes")
     print("disc: " + ("\n  ".join(["FAILED", *bad]) if bad else "ok"), flush=True)
-    return 0 if not bad and run("tools/tour.py") else 1
+    return 0 if not bad and run("tools/tour.py") and boxes() else 1
 
 
 if __name__ == "__main__":

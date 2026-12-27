@@ -10,7 +10,13 @@ sys.path.append(str(ROOT / "tools"))
 import build
 import check_build
 import english
+import mdec
+import opening
 import textmap
+from skill import SCRIPTS
+
+sys.path.append(str(SCRIPTS))
+import boxes
 
 
 @pytest.fixture(scope="module")
@@ -65,6 +71,50 @@ def test_reader_left_behind(files):
         struct.pack_into("<H", data, 0x1dbe8, address & 0xffff)
     bad = check_build.programs(damaged(files, "BIN/BATTLE.EXE", restore))
     assert any("old addresses" in line for line in bad)
+
+
+@pytest.fixture(scope="module")
+def title(files):
+    """(the original opening movie, the redrawn one, its title frames)"""
+    path = opening.DISC_PATH
+    intended, text, redrawn = check_build.redraw(path)
+    return check_build.original(path), intended, text, redrawn
+
+
+def test_clean_movie(title):
+    dump, intended, text, redrawn = title
+    assert check_build.movie("op", dump, intended, intended, text, redrawn) == []
+
+
+def test_japanese_title_frames(title):
+    """Part of the title put back: the movie still changes, but it is not the redraw."""
+    dump, intended, text, redrawn = title
+    built = bytearray(intended)
+    frames = mdec.frames(dump)
+    for n in range(79, 185):
+        for i in frames[n]["sectors"]:
+            built[i * mdec.SECTOR:(i + 1) * mdec.SECTOR] = dump[i * mdec.SECTOR:(i + 1) * mdec.SECTOR]
+    bad = check_build.movie("op", dump, bytes(built), intended, text, redrawn)
+    assert any("intended redraw" in line for line in bad) and any("original" in line for line in bad)
+
+
+def test_damaged_frame_header(title):
+    """The sector magic of frame 120, also when the redraw tool itself wrote it."""
+    dump, intended, text, redrawn = title
+    at = 0x2A6AC8
+    assert intended[at:at + 4] == mdec.MAGIC and at // mdec.SECTOR in mdec.frames(dump)[120]["sectors"]
+    built = intended[:at] + b"\x61" + intended[at + 1:]
+    assert check_build.movie("op", dump, built, intended, text, redrawn)
+    assert any("header" in line for line in check_build.movie("op", dump, built, built, text, redrawn))
+
+
+def test_box_widths(files):
+    """Every final English line fits its box; boxes.py also wants each box's shot, which needs the emulator."""
+    rows = check_build.box_rows()
+    table = boxes.read_tsv(ROOT / "docs/boxes.tsv", 4)
+    assert [said for said in boxes.problems(rows, table, ROOT) if "no shot file" not in said] == []
+    tag, = [en for ident, _, _, en in rows if ident == english.ELEMENT_TAG]
+    assert len(tag) == 8 and tag.startswith("[")
 
 
 def test_memory_card_width():

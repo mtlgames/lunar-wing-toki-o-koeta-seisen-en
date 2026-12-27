@@ -8,7 +8,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   runs `tools/tour.py` (smoke plus nine cold-boot routes into `work/qa/tour/`). Notes: [engine](re/markers.md).
   The comparison is exact (one `romdiff` write per field, every reader of a moved string via `tools/readers.py`, story
   lines, redrawn pictures, `jp_left.py` with reasons in `tools/jp_known/`). A new write in the build or a new leftover
-  run fails it until it is listed there. The phase 7 review findings are fixed (2026-12-28).
+  run fails it until it is listed there. Movies must equal the redraw with their headers unchanged, and after the
+  tour `boxes.py` gates the final English (`work/qa/tour/text.tsv`, shots from the tour). The Critical and Important
+  findings of both phase 7 reviews are fixed (2026-12-28).
+- **Phase 7 review, Minor, open:** `jp_left.py` in the check scans the three translated overlays, SC.ALL and SLPM, not
+  INIT.EXE or the other overlays, and not short kanji-only runs (`--kanji-runs --min 2`; the reviewer found only old
+  copies of moved strings and the debug-only FNTOUT, no live line).
 - **Cosmetic, open:** the Memory Card noun is padded to 12, so messages show a double space around it ("the  Memory
   Card ."). Fits its window; phase 8 may reword.
 - **Seen in the game (tour shots, looked at once):** story box, choices, affection box, shop, save screens, equip
