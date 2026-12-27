@@ -29,9 +29,28 @@ character plus full-width padding, so ASCII English should fit (guess until phas
 | `#A<4>` | | branch for one answer |
 | `#C #B #M #P #F #E #X #O #W #I` | | portrait, background, music, pose, fade, effect, ? |
 
-Text lines are 16 full-width characters (15472 of 15738 lines; a few are 10 or 18), padded with full-width spaces,
-3 lines per message. `/` appears 260 times (guess: a line-break or pause mark; check before extraction).
-Volume: about 126,000 characters without padding.
+Text lines are 16 full-width characters (a few are 10), padded with full-width spaces, 3 lines per message (2 in
+four messages). Volume: about 126,000 characters without padding.
+
+### Interpreter (0x80026FC4 in VISUAL.EXE; static, matches every line of SC.ALL: test_text.py)
+- `//` starts a comment: the whole line is skipped. All 130 `/` lines are comments.
+- `#T` takes its number and skips the rest of its line (`#T1369……` shows nothing extra), then draws the box from
+  the next line (after `#X` if present). `#K` ends the message (usually appended to its last row).
+- `#Qk00n`: `n` options follow, the last ending in `#K`.
+- One line is dead (`Nレシオン` without `#`, block 9 offset 0x2ae8).
+- `#N` names are compared (0x80027E54) with ten names held in VISUAL.EXE (file 0x1DAC.., 0x2DE5C..) to set a
+  character index. **Translate those with the same English as the name** (`dup` in script/visual.json).
+
+## Extracted script (`tools/textmap.py` → `script/`, proof: tests/test_text.py)
+- `story/b00-b15.json` (dialogue and choices, one file per SC.ALL block), `names.json` (speaker and place names,
+  once each with every offset), `battle.json`, `mcard.json`, `visual.json`, `fntout.json` (debug screen,
+  listed in `keep_jp.txt`).
+- `jp` has no edge padding; `layout` keeps [leading, width] per row. `cap` = bytes a program string may take in
+  place. `box` = text group for the width gate.
+- BATTLE.EXE tables (file offsets): class names 0x1DF4 (29 x 12 bytes), objectives 0x2630, descriptions 0x29F4
+  (219 x 0x58, rows split by `\n`), unit names 0x4BC90-0x4FDCC (304 x 16 bytes, records of varying size), items
+  and skills 0x4FDCC (228 x 0x3C, name 16 bytes, description pointer just before it). Menu strings sit among
+  pointers: pointer references are not mapped yet (needed only if a string has to move).
 
 ## Story renderer (static, 0x8002633C in VISUAL.EXE)
 `draw(text, cols, rows, x, y)`: for each row it draws `cols` glyphs, then skips a CRLF. Each glyph: bytes at
@@ -41,6 +60,8 @@ routine replaced (narrow or proportional glyphs). The screen is 512x480 and the 
 16 columns span about 400 screen pixels (measured by eye on a shot; measure properly in phase 5).
 
 ## Other text
+- `BATTLE.EXE` also holds a glyph table around 0x43000 (Shift-JIS code + 1bpp rows: ♯♭♪ and more; guess: used
+  before the BIOS font; check in phase 5).
 - `BATTLE.EXE` (about 10,500 kana/kanji): menus and prompts (NUL-terminated, referenced by `lui`/`addiu` pairs),
   objective and terrain names (pointer table around 0x80021C00), item and skill descriptions (inside fixed records,
   stride 0x4D0, `\n` line breaks), unit names (16-byte fixed fields, stride 0x20 / 0x2F0, around file 0x4BECC, with

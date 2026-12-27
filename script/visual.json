@@ -1,0 +1,350 @@
+{
+ "file": "BIN/VISUAL.EXE",
+ "entries": [
+  {
+   "id": "visual:00a18",
+   "box": "dlg",
+   "off": 2584,
+   "jp": "リーダー、目的地に着きました\nよー。リーダー？",
+   "en": "",
+   "cap": 98,
+   "k": true,
+   "layout": [
+    [
+     1,
+     16
+    ],
+    [
+     0,
+     16
+    ],
+    [
+     0,
+     16
+    ]
+   ],
+   "sep": ""
+  },
+  {
+   "id": "visual:00a7c",
+   "box": "place",
+   "off": 2684,
+   "jp": "操舵室",
+   "en": "",
+   "cap": 8,
+   "prefix": "#L"
+  },
+  {
+   "id": "visual:00a88",
+   "box": "name",
+   "off": 2696,
+   "jp": "ネリー",
+   "en": "",
+   "cap": 8,
+   "prefix": "#N"
+  },
+  {
+   "id": "visual:01c04",
+   "box": "affection",
+   "off": 7172,
+   "jp": "シルファーナの恋愛感情が",
+   "en": "",
+   "cap": 32,
+   "layout": [
+    [
+     1,
+     16
+    ]
+   ],
+   "sep": ""
+  },
+  {
+   "id": "visual:01c28",
+   "box": "affection",
+   "off": 7208,
+   "jp": "セシルの恋愛感情が",
+   "en": "",
+   "cap": 32,
+   "layout": [
+    [
+     1,
+     16
+    ]
+   ],
+   "sep": ""
+  },
+  {
+   "id": "visual:01c4c",
+   "box": "affection",
+   "off": 7244,
+   "jp": "パティの恋愛感情が",
+   "en": "",
+   "cap": 32,
+   "layout": [
+    [
+     1,
+     16
+    ]
+   ],
+   "sep": ""
+  },
+  {
+   "id": "visual:01c70",
+   "box": "affection",
+   "off": 7280,
+   "jp": "ルルの恋愛感情が",
+   "en": "",
+   "cap": 32,
+   "layout": [
+    [
+     1,
+     16
+    ]
+   ],
+   "sep": ""
+  },
+  {
+   "id": "visual:01c94",
+   "box": "affection",
+   "off": 7316,
+   "jp": "アリシアの恋愛感情が",
+   "en": "",
+   "cap": 32,
+   "layout": [
+    [
+     1,
+     16
+    ]
+   ],
+   "sep": ""
+  },
+  {
+   "id": "visual:01cb8",
+   "box": "affection",
+   "off": 7352,
+   "jp": "チロルの恋愛感情が",
+   "en": "",
+   "cap": 32,
+   "layout": [
+    [
+     1,
+     16
+    ]
+   ],
+   "sep": ""
+  },
+  {
+   "id": "visual:01cdc",
+   "box": "affection",
+   "off": 7388,
+   "jp": "特に印象は変わらないようだ。",
+   "en": "",
+   "cap": 96,
+   "layout": [
+    [
+     1,
+     16
+    ],
+    [
+     0,
+     16
+    ],
+    [
+     0,
+     16
+    ]
+   ],
+   "sep": ""
+  },
+  {
+   "id": "visual:01d64",
+   "box": "affection",
+   "off": 7524,
+   "jp": "アップした。",
+   "en": "",
+   "cap": 32,
+   "layout": [
+    [
+     0,
+     16
+    ]
+   ],
+   "sep": ""
+  },
+  {
+   "id": "visual:01d88",
+   "box": "affection",
+   "off": 7560,
+   "jp": "ダウンした。",
+   "en": "",
+   "cap": 32,
+   "layout": [
+    [
+     0,
+     16
+    ]
+   ],
+   "sep": ""
+  },
+  {
+   "id": "visual:01dac",
+   "box": "speaker_match",
+   "off": 7596,
+   "jp": "レシオン",
+   "en": "",
+   "layout": [
+    [
+     0,
+     4
+    ]
+   ],
+   "sep": "\n",
+   "cap": 11,
+   "dup": "name:00:00020"
+  },
+  {
+   "id": "visual:01db8",
+   "box": "speaker_match",
+   "off": 7608,
+   "jp": "シルファーナ",
+   "en": "",
+   "layout": [
+    [
+     0,
+     6
+    ]
+   ],
+   "sep": "\n",
+   "cap": 15,
+   "dup": "name:00:0a845"
+  },
+  {
+   "id": "visual:01dc8",
+   "box": "speaker_match",
+   "off": 7624,
+   "jp": "アリシア",
+   "en": "",
+   "layout": [
+    [
+     0,
+     4
+    ]
+   ],
+   "sep": "\n",
+   "cap": 11,
+   "dup": "name:00:084e4"
+  },
+  {
+   "id": "visual:01dd4",
+   "box": "speaker_match",
+   "off": 7636,
+   "jp": "ヒースクリフ",
+   "en": "",
+   "layout": [
+    [
+     0,
+     6
+    ]
+   ],
+   "sep": "\n",
+   "cap": 15,
+   "dup": "name:00:04d58"
+  },
+  {
+   "id": "visual:2de5c",
+   "box": "speaker_match",
+   "off": 187996,
+   "jp": "セシル",
+   "en": "",
+   "layout": [
+    [
+     0,
+     3
+    ]
+   ],
+   "sep": "\n",
+   "cap": 7,
+   "dup": "name:00:0315a"
+  },
+  {
+   "id": "visual:2de64",
+   "box": "speaker_match",
+   "off": 188004,
+   "jp": "パティ",
+   "en": "",
+   "layout": [
+    [
+     0,
+     3
+    ]
+   ],
+   "sep": "\n",
+   "cap": 7,
+   "dup": "name:00:04cd6"
+  },
+  {
+   "id": "visual:2de6c",
+   "box": "speaker_match",
+   "off": 188012,
+   "jp": "ルル",
+   "en": "",
+   "layout": [
+    [
+     0,
+     2
+    ]
+   ],
+   "sep": "\n",
+   "cap": 7,
+   "dup": "name:00:073b8"
+  },
+  {
+   "id": "visual:2de74",
+   "box": "speaker_match",
+   "off": 188020,
+   "jp": "ルルル",
+   "en": "",
+   "layout": [
+    [
+     0,
+     3
+    ]
+   ],
+   "sep": "\n",
+   "cap": 7,
+   "dup": "name:02:03d1e"
+  },
+  {
+   "id": "visual:2de7c",
+   "box": "speaker_match",
+   "off": 188028,
+   "jp": "チロル",
+   "en": "",
+   "layout": [
+    [
+     0,
+     3
+    ]
+   ],
+   "sep": "\n",
+   "cap": 7,
+   "dup": "name:01:05bcc"
+  },
+  {
+   "id": "visual:2de84",
+   "box": "speaker_match",
+   "off": 188036,
+   "jp": "ネリー",
+   "en": "",
+   "layout": [
+    [
+     0,
+     3
+    ]
+   ],
+   "sep": "\n",
+   "cap": 7,
+   "dup": "name:00:01458"
+  }
+ ]
+}
