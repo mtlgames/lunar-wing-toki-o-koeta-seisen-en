@@ -13,13 +13,18 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue and choices | Translated |
+| Menus, items, units, battle and Memory Card messages | Translated |
+| Title logo, menus, banners, episode cards, prologue and epilogue drawn as graphics | Translated |
+| Opening movie logo, staff roll | Translated |
+| Name entry | None in the game |
+| Voices and songs | Japanese (no subtitles for the opening song) |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Known issues: three lines show the wrong speaker name plate, as the Japanese game does. See also
+[Issues](../../issues). Tested in PCSX-Redux, not on real hardware.
+
+The Japanese dump: one `.bin` of 562,643,088 bytes, CRC32 76009965, MD5 ea91b227ef85d38ed1d25395aef8c79d, SHA-1
+7becfc789a2109089c0beb555e4748910e1fdcbf.
 
 ## What's here
 

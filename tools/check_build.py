@@ -73,7 +73,9 @@ def jal(address):
 
 HOOKS = {  # path: {RAM address: (original word, hooked word)}; RAM address - 0x8001f800 is the file offset
     "BIN/VISUAL.EXE": {0x29a98: (jal(0x2a044), jal(0x1c000)), 0x263c8: (0x00003021, 0x08000000 + 0x264c0 // 4)},
-    "BIN/MCARD.EXE": {0x230c4: (jal(0x28854), jal(0x1c020)), 0x232f4: (jal(0x28854), jal(0x1c020))},
+    "BIN/MCARD.EXE": {0x230c4: (jal(0x28854), jal(0x1c020)), 0x232f4: (jal(0x28854), jal(0x1c020)),
+                      0x23430: (0x02a09021, 0x08000000 + 0x2348c // 4),  # no bold pass, shadow one pixel: letters.py
+                      0x23348: (0x00108082, 0x00108042), 0x23404: (0x00108082, 0x00108042)},
     "BIN/BATTLE.EXE": {0x460b8: (0x2c42001f, 0x2c42007e), 0x464fc: (0x2c42001f, 0x2c42007e),
                        0x45a74: (jal(0x4572c), jal(0x1c040))},
 }

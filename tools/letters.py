@@ -108,6 +108,11 @@ def install(files, strings=b""):
     hook("VISUAL", 0x263c8, 0x00003021, 0x08000000 + 0x264c0 // 4)
     for pc in (0x230c4, 0x232f4):
         hook("MCARD", pc, jal(0x28854), jal(0x1c020))
+    # MCARD's second renderer emboldens: it draws the letter again one pixel to the right, which fills m, M and W.
+    # Skip that pass, and pull the shadow's shifted passes from two pixels to one, as its other renderer has them.
+    hook("MCARD", 0x23430, 0x02a09021, 0x08000000 + 0x2348c // 4)
+    for pc in (0x23348, 0x23404):
+        hook("MCARD", pc, 0x00108082, 0x00108042)
     for pc in (0x460b8, 0x464fc):  # draw and measure must both accept 81..fe
         hook("BATTLE", pc, 0x2c42001f, 0x2c42007e)
     hook("BATTLE", 0x45a74, jal(0x4572c), jal(0x1c040))
