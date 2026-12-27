@@ -1,0 +1,38 @@
+# group	wrap	line_max	shot	note
+# Fixed pitch. Limits are half cells, including padding. Measurements and runtime joins in docs/re/markers.md.
+dlg	stored	32	work/marker/story/f001300.png	3 x 384 px from x69, arrow at x460. Keep page count.
+narration	stored	32	work/marker/narration/f001400.png	Same 384 px without a speaker.
+name	none	14	work/marker/shop/f001300.png	8 px per letter from x50 to x162, inside x177.
+place	none	14	work/marker/shop/f001300.png	8 px per letter, centred on x420.
+choice	stored	20	work/marker/story/f002000.png	240 px from x136. One row per option, never wrap.
+points	none	32	work/marker/story/f002750.png	First row includes up to two numbers and P. Use fixed prefix lengths.
+affection	stored	32	work/marker/story/f002750.png	Second row or the stand-alone no-change message.
+charname	none	16	work/marker/equip/f001650.png	Party name at x25 in the left HUD.
+unit	none	16	work/marker/equip/f001650.png	Unit HUD, same origin as the party name.
+guest	none	16	work/marker/mission/f002900.png	GUEST x161 to x257, four possible rows.
+field	none	32	work/marker/mission/f002900.png	FIELD x65 to x257.
+objective	none	32	work/marker/mission/f002900.png	MISSION x65 to x257.
+class	none	10	work/marker/mission/f002900.png	Reserve 36 px of the 96 px ENEMYTYPE column for separator and count.
+enemy	none	16	work/marker/mission/f002900.png	Complete class and count from x65 to GUEST at x161.
+bonus	none	6	work/marker/mission/f002900.png	Sign plus two digits between adjacent element icons, 48 px stride.
+equip_help	none	10	work/marker/equip/f001650.png	Footer after Start at x57 to x117.
+empty	none	4	work/marker/equip/f001650.png	Empty slot, four bytes copied plus NUL.
+item	none	16	work/marker/equip/f001960.png	Equipment x204 to x300, also in detail header x128 before x260.
+desc	stored	28	work/marker/equip/f001960.png	3 x 168 px at x128, y186 with 12 px pitch.
+element	none	2	work/marker/equip/f001960.png	Inner cell in element tag at x272.
+element_tag	none	6	work/marker/equip/f001960.png	Brackets and element at x260 to x296.
+battle_item	none	16	work/marker/items/f005350.png	Item panel header x128 to x224.
+battle_desc	stored	28	work/marker/items/f005350.png	Battle detail x128 to x296, 3 rows.
+msg	none	34	work/marker/mission/f001650.png	Auto-sized deployment and confirmation prompt, 204 px plus borders.
+answer	none	14	work/marker/mission/f001650.png	Two colour runs, 48 and 36 px.
+system	none	6	work/marker/system/f004800.png	Narrowest toggle x197 to x233. Other commands have more room.
+shop_item	none	16	work/marker/shop/f003800.png	Shop name at x25. Also purchase at x114 before x225.
+shop_desc	stored	28	work/marker/shop/f003800.png	3 rows x25 to x193.
+shop	none	16	work/marker/shop/f005750.png	Three centred options, longest x113 to x209.
+purchase	none	22	work/marker/shop/f004250.png	x96 to right edge x232. Reserve 4 cells for quantity.
+shop_answer	none	14	work/marker/shop/f004250.png	Two colour runs at x110 and x158.
+shop_msg	stored	34	work/marker/gold/f005400.png	Same auto-sized prompt as deployment, one or two stored rows.
+slot	none	22	work/marker/save/f002050.png	Card selector x104 to x280 after icon.
+mcard	none	32	work/marker/save/f002400.png	Centred expanded message x32 to x288. One row per fragment.
+yes	none	4	work/marker/save/f002400.png	32 px shared texture before No.
+no	none	6	work/marker/save/f002400.png	48 px from x200.

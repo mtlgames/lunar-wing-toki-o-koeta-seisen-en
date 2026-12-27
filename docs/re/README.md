@@ -14,4 +14,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise. Proof: `t
 |---|---|
 | [disc.md](disc.md) | disc layout, programs, game flow, save data, archives, earlier translations, fonts, movies |
 | [text.md](text.md) | encoding, script format, control codes, scene table, renderer, battle and menu text, free space |
+| [markers.md](markers.md) | English font, byte budgets, shared windows, marker build and proof shots |
 | [graphics.md](graphics.md) | every piece of Japanese drawn as graphics |
