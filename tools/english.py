@@ -43,12 +43,21 @@ def shared(text):
     return text
 
 
+def row_count(entry):
+    """Rows the build writes. Four story messages have two in the original: the game draws three and leaves the third
+    row of the box before on screen, where the original's was blank and English often is not."""
+    return 3 if entry["box"] == "dlg" and "scene" in entry else len(entry["layout"])
+
+
 def fixed_rows(entry, rows, width):
-    rows = rows + [""] * (len(entry["layout"]) - len(rows))
-    if len(rows) != len(entry["layout"]) or any(len(r) > width for r in rows):
-        raise ValueError(f"{entry['id']}: does not fit {width} x {len(entry['layout'])}: {rows}")
+    count = row_count(entry)
+    rows = rows + [""] * (count - len(rows))
+    if len(rows) != count or any(len(r) > width for r in rows):
+        raise ValueError(f"{entry['id']}: does not fit {width} x {count}: {rows}")
     return entry.get("sep", "\r\n").encode().join(marker.pair(r.ljust(width)) for r in rows)
 
+
+NOUN = "Memory Card"   # %1 in MCARD.EXE's messages (mcard:00938), written out by encode()
 
 # Boxes encode() lays out and limits itself; overflow() measures the rest.
 OWN_LAYOUT = {"mctitle", "name", "place", "speaker_match", "unit", "item", "dlg", "choice", "affection"}
@@ -59,7 +68,7 @@ def substitutions():
     """[(format, bytes)]: what MCARD.EXE puts in place of %1 and %s before drawing (the longest slot name for %s)."""
     found = {e["id"]: e for _, e in entries() if e["box"] == "mcard"}
     noun = marker.encode(found["mcard:00938"], found["mcard:00938"]["en"])
-    slots = [marker.program(found[i]["en"]).replace(b"%1", noun)
+    slots = [marker.program(found[i]["en"].replace("%1", NOUN))
              for i in ("mcard:00958", "mcard:00970", "mcard:00988", "mcard:00994")]
     return [(b"%1", noun), (b"%s", max(slots, key=len))]
 
@@ -107,7 +116,10 @@ def encode(e):
     if ident in ELEMENTS:
         en = f"[{en}]"
     rows = fitter.pages(e, en)[0] if box == "desc" else en.split(fitter.NEWLINE)
-    raw = marker.program("\n".join(rows))
+    text = "\n".join(rows)
+    if box == "mcard":  # the game would paste the noun in as 12 letters, with a gap: "the  Memory Card ."
+        text = text.replace("%1", NOUN)
+    raw = marker.program(text)
     # A run of odd length gains a space, and %1 and %s grow: check what is drawn, not only what was written.
     if said := overflow(e, raw):
         raise ValueError(f"{ident}: {said}")

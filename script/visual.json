@@ -161,7 +161,7 @@
    "box": "affection",
    "off": 7524,
    "jp": "アップした。",
-   "en": "It went up.",
+   "en": "Increased.",
    "cap": 32,
    "layout": [
     [
@@ -176,7 +176,7 @@
    "box": "affection",
    "off": 7560,
    "jp": "ダウンした。",
-   "en": "It went down.",
+   "en": "Decreased.",
    "cap": 32,
    "layout": [
     [

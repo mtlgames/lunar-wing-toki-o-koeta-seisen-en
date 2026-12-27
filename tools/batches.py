@@ -278,7 +278,8 @@ def problems(entry, en, terms):
     if re.search(r"\\u[0-9a-fA-F]{4}", en) or "\t" in en:
         out.append("escape sequence or tab in the English")
     # beet: descs padded with spaces to a measured wrap of 36 split words in a box that wraps at 38
-    if re.search(r" {3,}", plain.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
+    # The Yes/No row keeps はい and いいえ's columns: the hand cursor points at them.
+    if re.search(r" {3,}", plain.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp) and "いいえ" not in jp:
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")
     want = Counter(t.lower() for t in TOKEN.findall(jp) if not free(t))  # [color 0f] == [color 0F]
     have = Counter(t.lower() for t in TOKEN.findall(en) if not free(t))

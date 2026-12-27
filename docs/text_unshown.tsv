@@ -1,0 +1,31 @@
+id	reason (text qa_story.py need not show)
+05:11ff3	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:1206f	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:120df	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:1214f	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:121bf	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:1222f	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:1229f	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:12319	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:12395	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:12405	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:12475	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:124e5	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:12555	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:125c5	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:12635	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:126b5	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:12731	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:127a1	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:12811	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:12881	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:128f1	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:12961	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+05:129d1	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays
+08:011c8	#SI_NE04: the scene table loads the copy in block 14
+11:00044	#SI_R301 is not in the scene table
+11:000c6	#SI_R301 is not in the scene table
+11:0014a	#SI_R301 is not in the scene table
+14:0573f	#SM_R306 is not in the scene table
+14:057db	#SM_R306 is not in the scene table
+name:05:12307	#SS_91_5: the original's first command there jumps to #SS_92, so its text never plays

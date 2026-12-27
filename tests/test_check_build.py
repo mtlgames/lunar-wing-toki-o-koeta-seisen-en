@@ -118,7 +118,9 @@ def test_box_widths(files):
 
 
 def test_memory_card_width():
-    """The Memory Card's name takes 12 cells once encoded, and a sentence around it must still fit 32."""
+    """The Memory Card's name is written out with no gap around it, and the sentence must fit 32 cells."""
     e = next(e for p, e in english.entries() if e["id"] == "mcard:00ae8")
+    raw = english.encode(dict(e, en="The %1 isn't formatted."))
+    assert bytes(b & 0x7f for b in raw) == b"The Memory Card isn't formatted."
     with pytest.raises(ValueError):
-        english.encode(dict(e, en="The %1 isn't formatted."))
+        english.encode(dict(e, en="This %1 isn't formatted."))

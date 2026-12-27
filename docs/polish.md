@@ -176,3 +176,13 @@ Minor review findings. Ticked: applied, or ruled on in `docs/decisions.md`.
 - [x] battle:0333c - Zelaza's unique thundercloud attack - "Its" can read as referring to Zelaza even after the revelation in SS_83. Avoid the ambiguous pronoun. - Unique skill of the First Fallen God, Zelaza. Thunderclouds strike all foes.
 - [x] battle:02c5c - Revives the fallen and restores all stats halfway - "Restores all stats by half" is less clear than the percentage wording used throughout the recovery items - Revival tonic. Drags souls out of the underworld. (Restores 50% of all stats)
 - [x] battle:030d4 - Rain of the fifth element restores all allies' HP - The description loses the direct link to the skill name "Aether Rain" at battle:52e50 - Calls down aether, the fifth element, as rain that fully restores all allies' HP. (kept, D17: the Japanese says "fifth element", as the English does)
+- [x] name:00:08230 - (kept, D17) Belgard soldier 1 - "Unit 1" sounds like an entire military formation on an individual speaker's nameplate - Belgard Soldier 1
+- [x] battle:04154 - (reworded) Alicia's charm was handmade by Resion's father - "Real father" unnecessarily suggests a competing father figure - Charm from Alicia. Resion's father, Alan, made it by hand.
+- [x] battle:0467c - (reworded) Two complete sets of Hartmann's two-volume work survive - "One of the last four left, two sets of two" obscures the distinction established in #SS_65 - A book by historian Graf Hartmann. Only two complete sets of two volumes survive.
+- [x] name:00:08230 - (kept, D16) Belgard soldier 1 - "Belgard Unit 1" suggests an entire military unit speaking rather than an individual soldier. - Belgard Soldier 1
+- [x] name:00:082cc - (kept, D16) Belgard soldier 2 - Same distinction as the preceding speaker. - Belgard Soldier 2
+- [x] visual:01d64 - (reworded) Affection increased - Combined with the character-specific prefix, "Silfana's affection: It went up." reads awkwardly. - Increased.
+- [x] visual:01d88 - (reworded) Affection decreased - Same redundant pronoun in the corresponding notification. - Decreased.
+- [x] name:00:08230 - (kept, D16) Belgard soldier 1 - "Unit" makes an individual speaker sound like a military formation. - Belgard Soldier 1
+- [x] name:00:082cc - (kept, D16) Belgard soldier 2 - Same issue as the preceding speaker. - Belgard Soldier 2
+- [x] mcard:00830 - (kept: the console's own save list takes full-width letters only, and the field holds 15) Lunar Wing, holy war across time - The save title drops the entire subtitle and its connection to the ending. - LUNAR WING: Holy War Across Time

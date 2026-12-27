@@ -28,7 +28,8 @@ def test_shared_name():
 
 def test_extra_page():
     e = dict(box="dlg", id="x", scene="#SS_01", layout=[[0, 16]] * 2, k=True, en="one[p]two")
-    rows = lambda word: marker.pair(word.ljust(32)) + b"\r\n" + marker.pair(" " * 32)
+    # Always three rows: the game would leave the third row of the box before on screen.
+    rows = lambda word: b"\r\n".join(marker.pair(row.ljust(32)) for row in (word, "", ""))
     assert english.encode(e) == rows("one") + b"#K\r\n#T0000\r\n" + rows("two") + b"#K"
 
 

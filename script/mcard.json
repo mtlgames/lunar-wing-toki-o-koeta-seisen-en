@@ -231,7 +231,7 @@
    "box": "mcard",
    "off": 2600,
    "jp": "%1が差されていません",
-   "en": "No %1 is inserted.",
+   "en": "No %1 is inserted",
    "layout": [
     [
      0,
@@ -366,7 +366,7 @@
    "box": "mcard",
    "off": 2792,
    "jp": "%1は未初期化です。",
-   "en": "%1 isn't formatted.",
+   "en": "The %1 isn't formatted.",
    "layout": [
     [
      0,
@@ -486,7 +486,7 @@
    "box": "mcard",
    "off": 3420,
    "jp": "%1から",
-   "en": "From the %1:",
+   "en": "Data found on the %1.",
    "layout": [
     [
      0,
@@ -501,7 +501,7 @@
    "box": "mcard",
    "off": 3428,
    "jp": "ロードしますか？",
-   "en": "Load this data?",
+   "en": "Load it?",
    "layout": [
     [
      0,
@@ -516,7 +516,7 @@
    "box": "mcard",
    "off": 3448,
    "jp": "セーブデータが有りません。",
-   "en": "There is no save data.",
+   "en": "has no save data.",
    "layout": [
     [
      0,

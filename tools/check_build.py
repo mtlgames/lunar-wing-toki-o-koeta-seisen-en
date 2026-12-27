@@ -230,7 +230,7 @@ def story_lines(block, start, at):
             n, width = len(e["layout"]), 20 if e["box"] == "choice" else 32
             pages = english.fitter.pages(e, e["en"])
             for p, rows in enumerate(pages):
-                rows = [marker.pair(row.ljust(width)) for row in rows + [""] * (n - len(rows))]
+                rows = [marker.pair(row.ljust(width)) for row in rows + [""] * (english.row_count(e) - len(rows))]
                 if p < len(pages) - 1:
                     out += [*rows[:-1], rows[-1] + b"#K", b"#T0000"]
                 else:

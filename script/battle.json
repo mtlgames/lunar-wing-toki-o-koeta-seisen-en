@@ -6,7 +6,7 @@
    "box": "menu",
    "off": 3040,
    "jp": "装備説明",
-   "en": "Gear Notes",
+   "en": "Details",
    "layout": [
     [
      0,
@@ -51,7 +51,7 @@
    "box": "msg",
    "off": 4528,
    "jp": "を外してもいいですか？",
-   "en": ": remove this unit?",
+   "en": "Remove this item?",
    "layout": [
     [
      0,
@@ -66,7 +66,7 @@
    "box": "msg",
    "off": 4552,
    "jp": "~c888は　い　~c444いいえ",
-   "en": "~c888Yes  ~c444No",
+   "en": "~c888 Yes    ~c444 No",
    "layout": [
     [
      0,
@@ -81,7 +81,7 @@
    "box": "msg",
    "off": 4580,
    "jp": "~c444は　い　~c888いいえ",
-   "en": "~c444Yes  ~c888No",
+   "en": "~c444 Yes    ~c888 No",
    "layout": [
     [
      0,
@@ -2950,7 +2950,7 @@
    "box": "desc",
    "off": 16724,
    "jp": "アリシアにもらったお守り。\nレシオンの実父であるアランの\n手による物。",
-   "en": "Charm from Alicia, made by the hand of Alan, Resion's real father.",
+   "en": "Charm from Alicia, made by the hand of Resion's father, Alan.",
    "layout": [
     [
      1,
@@ -3295,7 +3295,7 @@
    "box": "desc",
    "off": 18044,
    "jp": "歴史学者グラフ・ハルトマン\nの記した書物。現存する最後の\n二組四冊のうちの一冊。",
-   "en": "Book by the historian Graf Hartmann. One of the last four left, two sets of two.",
+   "en": "Book by the historian Graf Hartmann. One of the last four volumes, in two sets.",
    "layout": [
     [
      1,
@@ -6468,7 +6468,7 @@
    "box": "msg",
    "off": 30136,
    "jp": "~c888は　い　~c444いいえ",
-   "en": "~c888Yes  ~c444No",
+   "en": "~c888 Yes    ~c444 No",
    "layout": [
     [
      0,
@@ -6483,7 +6483,7 @@
    "box": "msg",
    "off": 30164,
    "jp": "~c444は　い　~c888いいえ",
-   "en": "~c444Yes  ~c888No",
+   "en": "~c444 Yes    ~c888 No",
    "layout": [
     [
      0,
@@ -6513,7 +6513,7 @@
    "box": "shop",
    "off": 30376,
    "jp": "~c%s買い物を終了する",
-   "en": "~c%sFinish Shopping",
+   "en": "~c%s Finish Shopping",
    "layout": [
     [
      0,
@@ -6543,7 +6543,7 @@
    "box": "shop",
    "off": 30472,
    "jp": "を%d個購入しますか？",
-   "en": ": buy %d?",
+   "en": "Buy %d?",
    "layout": [
     [
      0,
@@ -6558,7 +6558,7 @@
    "box": "shop",
    "off": 30496,
    "jp": "~c%sは　い　~c%sいいえ",
-   "en": "~c%sYes  ~c%sNo",
+   "en": "~c%s Yes    ~c%s No",
    "layout": [
     [
      0,
@@ -14722,7 +14722,7 @@
    "box": "menu",
    "off": 442392,
    "jp": "総攻撃",
-   "en": "All-Out Attack",
+   "en": "Full Attack",
    "layout": [
     [
      0,

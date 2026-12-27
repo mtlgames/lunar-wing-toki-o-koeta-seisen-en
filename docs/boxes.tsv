@@ -27,7 +27,7 @@ msg	none	34	work/marker/mission/f001650.png	Auto-sized deployment and confirmati
 answer	none	14	work/marker/mission/f001650.png	Two colour runs, 48 and 36 px.
 system	none	6	work/marker/system/f004800.png	Other system menu strings.
 toggle	none	6	work/marker/system/f004800.png	On / Off at x197 to x233.
-command	none	14	work/marker/system/f004800.png	Commands beside the toggles (All-Out Attack, Retreat, Back).
+command	none	14	work/marker/system/f004800.png	Commands beside the toggles (Full Attack, Retreat, Back).
 shop_item	none	16	work/marker/shop/f003800.png	Shop name at x25. Also purchase at x114 before x225.
 shop_desc	stored	28	work/marker/shop/f003800.png	3 rows x25 to x193.
 shop	none	16	work/marker/shop/f005750.png	Three centred options, longest x113 to x209.
