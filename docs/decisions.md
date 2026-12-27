@@ -14,3 +14,8 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D6 | 2026-12-28 | Specs and plans | need approval, pre-approved | Pre-approved, every checkpoint too. Never `gh release create`, never change the repo's visibility: the run ends at a built and verified release zip |
 | D7 | 2026-12-28 | Saves the user already has | - | None provided; build the debug tool as usual |
 | D8 | 2026-12-28 | Review agent | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py` (the harness's setting) |
+| D9 | 2026-12-28 | Two small Japanese lines on the title logo | translate both; translate one; keep | Subtitle becomes "The Holy War Across Time"; ルナ・ウイング only gives the reading of LUNAR WING, so it is removed (agent's default under D5, D6) |
+| D10 | 2026-12-28 | Staff roll in a movie | redraw text in the frames; replace the movie; keep | Text redrawn in the original frames, only the blocks under it encoded again, so picture and sound stay (agent's default under D3) |
+| D11 | 2026-12-28 | Staff names with several possible readings | leave Japanese; most usual reading | Most usual reading, given name first. A web search found nothing for them, so these are guesses: Yoshio Shiima, Masakazu Ueshima, Sadamasa Nagase, Hideaki Maetomo, Hiroshi Fujioka, Koji Murai, Masatake Miura, Jun Taniuchi, Naoto Zenpo, Soichi Aoyama, Zexis |
+| D12 | 2026-12-28 | Long lines of dialogue | shorten; extra page | Extra page (`[p]`), never cut meaning to fit (follows D4) |
+| D13 | 2026-12-28 | Review findings not taken | - | Kept against the reviewer: "Captain Hiiro", "Gold Bullion", the skill name "Mikazuchi", "Lecture Lady" (they are the names used elsewhere); ヤルクート山 is Mt. Yarkut, apart from Mt. Kruyart |

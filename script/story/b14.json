@@ -8,7 +8,7 @@
    "scene": "#SI_VI01",
    "speaker": "村人",
    "jp": "おお、助かった、王国軍のかたが\nたですね。",
-   "en": "",
+   "en": "Ohh, we're saved! You folks are from the royal army, aren't you?",
    "layout": [
     [
      1,
@@ -33,7 +33,7 @@
    "scene": "#SI_VI01",
    "speaker": "レシオン",
    "jp": "え？　ま、まあそうですけど……",
-   "en": "",
+   "en": "Huh? W-well, I guess we are...",
    "layout": [
     [
      1,
@@ -58,7 +58,7 @@
    "scene": "#SI_VI01",
    "speaker": "村人",
    "jp": "町を襲っているモンスター共は、\n向こうにおります。早くなんとかし\nてください。",
-   "en": "",
+   "en": "The monsters attackin' our town are over yonder. Please, do somethin', quick!",
    "layout": [
     [
      1,
@@ -83,7 +83,7 @@
    "scene": "#SI_VI01",
    "speaker": "レシオン",
    "jp": "いや、俺たちはえっと……くそ、\nやるぞみんな！",
-   "en": "",
+   "en": "No, we're, uh... Oh, forget it! Let's do this, everyone!",
    "layout": [
     [
      1,
@@ -108,7 +108,7 @@
    "scene": "#SI_VI02",
    "speaker": "村人",
    "jp": "山賊だあ、山賊が出たぞー！",
-   "en": "",
+   "en": "Bandits! There's bandits about!",
    "layout": [
     [
      1,
@@ -133,7 +133,7 @@
    "scene": "#SI_VI02",
    "speaker": "レシオン",
    "jp": "なんだいきなり？　ここは襲われ\nているのか！？",
-   "en": "",
+   "en": "What the...? Is this place under attack!?",
    "layout": [
     [
      1,
@@ -158,7 +158,7 @@
    "scene": "#SI_VI02",
    "speaker": "村人",
    "jp": "ひ、ひぃー……命ばかりは……",
-   "en": "",
+   "en": "Eeek... P-please, just spare my life...",
    "layout": [
     [
      1,
@@ -183,7 +183,7 @@
    "scene": "#SI_VI02",
    "speaker": "レシオン",
    "jp": "俺たちは山賊じゃない、王国軍\nだ！　そいつらはどこだ？",
-   "en": "",
+   "en": "We're not bandits, we're the royal army! Where are they?",
    "layout": [
     [
      1,
@@ -208,7 +208,7 @@
    "scene": "#SI_VI02",
    "speaker": "村人",
    "jp": "む、向こうに……お願いします、\nどうか助けて……",
-   "en": "",
+   "en": "O-over yonder... Please, I beg you, help us...",
    "layout": [
     [
      1,
@@ -233,7 +233,7 @@
    "scene": "#SI_VI02",
    "speaker": "レシオン",
    "jp": "当たり前だ、みんなやるぞ！",
-   "en": "",
+   "en": "Of course we will. Let's do this, everyone!",
    "layout": [
     [
      1,
@@ -258,7 +258,7 @@
    "scene": "#SM_PU01",
    "speaker": "プルプル",
    "jp": "プルプルー！",
-   "en": "",
+   "en": "Wobble-wobble!",
    "layout": [
     [
      1,
@@ -283,7 +283,7 @@
    "scene": "#SM_PU01",
    "speaker": "レシオン",
    "jp": "わ！　……なんだお前か、相変わ\nらずプルプルしてるな。",
-   "en": "",
+   "en": "Whoa! ...Oh, it's just you. Still as wobbly as ever, huh?",
    "layout": [
     [
      1,
@@ -308,7 +308,7 @@
    "scene": "#SM_PU01",
    "speaker": "プルプル",
    "jp": "プルプル。",
-   "en": "",
+   "en": "Wobble.",
    "layout": [
     [
      1,
@@ -333,7 +333,7 @@
    "scene": "#SM_PU01",
    "speaker": "レシオン",
    "jp": "……じゃあな。",
-   "en": "",
+   "en": "...See you.",
    "layout": [
     [
      1,
@@ -358,7 +358,7 @@
    "scene": "#SM_PU01",
    "speaker": "プルプル",
    "jp": "プルル。",
-   "en": "",
+   "en": "Wobbb.",
    "layout": [
     [
      1,
@@ -383,7 +383,7 @@
    "scene": "#SH_01",
    "speaker": "ミルカ",
    "jp": "ミルカのお店にようこそ。何をお\n求めですか？",
-   "en": "",
+   "en": "Welcome to Mirka's Shop. What are you looking for today?",
    "layout": [
     [
      1,
@@ -408,7 +408,7 @@
    "scene": "#SH_01",
    "speaker": null,
    "jp": "商品を見させてもらう\nお店を出ることにする",
-   "en": "",
+   "en": "Look at the goods\\nLeave the shop",
    "layout": [
     [
      0,
@@ -428,7 +428,7 @@
    "scene": "#SH_01",
    "speaker": "ミルカ",
    "jp": "ありがとうございます、又ご利用\n下さい。",
-   "en": "",
+   "en": "Thank you very much. Please come again.",
    "layout": [
     [
      1,
@@ -453,7 +453,7 @@
    "scene": "#SH_02",
    "speaker": "ミルカ",
    "jp": "あら、ミルカのお店にようこそ。\nまた来てくれたのね。",
-   "en": "",
+   "en": "Oh my, welcome to Mirka's Shop. You came back to see us.",
    "layout": [
     [
      1,
@@ -478,7 +478,7 @@
    "scene": "#SH_02",
    "speaker": null,
    "jp": "商品を見させてもらう\nお店を出ることにする",
-   "en": "",
+   "en": "Look at the goods\\nLeave the shop",
    "layout": [
     [
      0,
@@ -498,7 +498,7 @@
    "scene": "#SH_02",
    "speaker": "ミルカ",
    "jp": "ありがとう、また来てね。",
-   "en": "",
+   "en": "Thank you. Come again, won't you?",
    "layout": [
     [
      1,
@@ -523,7 +523,7 @@
    "scene": "#SH_03",
    "speaker": "ミルカ",
    "jp": "うれしいわ、また来てくれたの\nね。今日は何？",
-   "en": "",
+   "en": "I'm so glad you came back! What'll it be today?",
    "layout": [
     [
      1,
@@ -548,7 +548,7 @@
    "scene": "#SH_03",
    "speaker": null,
    "jp": "商品を見させてもらう\nお店を出ることにする",
-   "en": "",
+   "en": "Look at the goods\\nLeave the shop",
    "layout": [
     [
      0,
@@ -568,7 +568,7 @@
    "scene": "#SH_03",
    "speaker": "ミルカ",
    "jp": "また来てね、私待ってるから。",
-   "en": "",
+   "en": "Come again, won't you? I'll be waiting.",
    "layout": [
     [
      1,
@@ -593,7 +593,7 @@
    "scene": "#SH_04",
    "speaker": "ミルカ",
    "jp": "最近ね、あなたが来るのが楽しみ\nでしょうがないの。ウフフ……",
-   "en": "",
+   "en": "You know, lately I can hardly wait for your visits. Hee hee...",
    "layout": [
     [
      1,
@@ -618,7 +618,7 @@
    "scene": "#SH_04",
    "speaker": null,
    "jp": "商品を見させてもらう\nお店を出ることにする",
-   "en": "",
+   "en": "Look at the goods\\nLeave the shop",
    "layout": [
     [
      0,
@@ -638,7 +638,7 @@
    "scene": "#SH_04",
    "speaker": "ミルカ",
    "jp": "ねえ…又…来てくれるわよね？",
-   "en": "",
+   "en": "Say... you will... come again, won't you?",
    "layout": [
     [
      1,
@@ -663,7 +663,7 @@
    "scene": "#SH_05",
    "speaker": "ミルカ",
    "jp": "いらっしゃい、何が欲しいの？\nアイテム？　武具？　それとも私？",
-   "en": "",
+   "en": "Welcome. What would you like? Items? Weapons and armor? Or... me?",
    "layout": [
     [
      1,
@@ -688,7 +688,7 @@
    "scene": "#SH_05",
    "speaker": null,
    "jp": "商品を見させてもらう\nお店を出ることにする",
-   "en": "",
+   "en": "Look at the goods\\nLeave the shop",
    "layout": [
     [
      0,
@@ -708,7 +708,7 @@
    "scene": "#SH_05",
    "speaker": "ミルカ",
    "jp": "ウフフ……私、いつでも待ってる\nから。また……ね。",
-   "en": "",
+   "en": "Hee hee... I'll be waiting for you, anytime. See you... again.",
    "layout": [
     [
      1,
@@ -733,7 +733,7 @@
    "scene": "#SH_06",
    "speaker": "ミルカ",
    "jp": "ありがとうございます、又ご利用\n下さい。",
-   "en": "",
+   "en": "Thank you very much. Please come again.",
    "layout": [
     [
      1,
@@ -758,7 +758,7 @@
    "scene": "#SH_07",
    "speaker": "ミルカ",
    "jp": "ありがとう、また来てね。",
-   "en": "",
+   "en": "Thank you. Come again, won't you?",
    "layout": [
     [
      1,
@@ -783,7 +783,7 @@
    "scene": "#SH_08",
    "speaker": "ミルカ",
    "jp": "また来てね、私待ってるから。",
-   "en": "",
+   "en": "Come again, won't you? I'll be waiting.",
    "layout": [
     [
      1,
@@ -808,7 +808,7 @@
    "scene": "#SH_09",
    "speaker": "ミルカ",
    "jp": "ねえ……又……来てくれるわよ\nね？",
-   "en": "",
+   "en": "Say... you will... come again, won't you?",
    "layout": [
     [
      1,
@@ -833,7 +833,7 @@
    "scene": "#SH_10",
    "speaker": "ミルカ",
    "jp": "ウフフ……私、いつでも待ってる\nから。また……ね。",
-   "en": "",
+   "en": "Hee hee... I'll be waiting for you, anytime. See you... again.",
    "layout": [
     [
      1,
@@ -858,7 +858,7 @@
    "scene": "#SM_SI01",
    "speaker": "シルファーナ",
    "jp": "あら、こんにちは。",
-   "en": "",
+   "en": "Oh, hello.",
    "layout": [
     [
      1,
@@ -883,7 +883,7 @@
    "scene": "#SM_SI01",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -908,7 +908,7 @@
    "scene": "#SM_SI02",
    "speaker": "シルファーナ",
    "jp": "あら、どうしたの。",
-   "en": "",
+   "en": "Oh, what is it?",
    "layout": [
     [
      1,
@@ -933,7 +933,7 @@
    "scene": "#SM_SI02",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -958,7 +958,7 @@
    "scene": "#SM_SI03",
    "speaker": "シルファーナ",
    "jp": "あ……こんにちは。",
-   "en": "",
+   "en": "Ah... hello.",
    "layout": [
     [
      1,
@@ -983,7 +983,7 @@
    "scene": "#SM_SI03",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1008,7 +1008,7 @@
    "scene": "#SM_SI04",
    "speaker": "シルファーナ",
    "jp": "あ……どうも……こんにちは。",
-   "en": "",
+   "en": "Ah... um... hello.",
    "layout": [
     [
      1,
@@ -1033,7 +1033,7 @@
    "scene": "#SM_SI04",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1058,7 +1058,7 @@
    "scene": "#SM_SI05",
    "speaker": "シルファーナ",
    "jp": "あ……どうしたの、こんな所で。",
-   "en": "",
+   "en": "Ah... what brings you here?",
    "layout": [
     [
      1,
@@ -1083,7 +1083,7 @@
    "scene": "#SM_SI05",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1108,7 +1108,7 @@
    "scene": "#SM_SE01",
    "speaker": "セシル",
    "jp": "あら、どうしたのよ。",
-   "en": "",
+   "en": "Well, what's up with you?",
    "layout": [
     [
      1,
@@ -1133,7 +1133,7 @@
    "scene": "#SM_SE01",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1158,7 +1158,7 @@
    "scene": "#SM_SE02",
    "speaker": "セシル",
    "jp": "あら、どうしたのこんな所で。",
-   "en": "",
+   "en": "Well, what are you doing here?",
    "layout": [
     [
      1,
@@ -1183,7 +1183,7 @@
    "scene": "#SM_SE02",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1208,7 +1208,7 @@
    "scene": "#SM_SE03",
    "speaker": "セシル",
    "jp": "あ、あなたか……どうしたの。",
-   "en": "",
+   "en": "Oh, it's you... What's up?",
    "layout": [
     [
      1,
@@ -1233,7 +1233,7 @@
    "scene": "#SM_SE03",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1258,7 +1258,7 @@
    "scene": "#SM_SE04",
    "speaker": "セシル",
    "jp": "あ…何やってんの。こんな所で。",
-   "en": "",
+   "en": "Oh... what are you up to, in a place like this?",
    "layout": [
     [
      1,
@@ -1283,7 +1283,7 @@
    "scene": "#SM_SE04",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1308,7 +1308,7 @@
    "scene": "#SM_SE05",
    "speaker": "セシル",
    "jp": "あ……どうしたの。こんな所で。",
-   "en": "",
+   "en": "Oh... what's the matter? What are you doing here?",
    "layout": [
     [
      1,
@@ -1333,7 +1333,7 @@
    "scene": "#SM_SE05",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1358,7 +1358,7 @@
    "scene": "#SM_PA01",
    "speaker": "パティ",
    "jp": "あれ、少年だ。元気ー？",
-   "en": "",
+   "en": "Hey, it's Kid! How's it goiiing?",
    "layout": [
     [
      1,
@@ -1383,7 +1383,7 @@
    "scene": "#SM_PA01",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1408,7 +1408,7 @@
    "scene": "#SM_PA02",
    "speaker": "パティ",
    "jp": "あー少年！　ねえ、何やってん\nの？",
-   "en": "",
+   "en": "Ohhh, Kid! Hey, whatcha doing?",
    "layout": [
     [
      1,
@@ -1433,7 +1433,7 @@
    "scene": "#SM_PA02",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1458,7 +1458,7 @@
    "scene": "#SM_PA03",
    "speaker": "パティ",
    "jp": "あ……少年。どしたの。",
-   "en": "",
+   "en": "Oh... Kid. What's up?",
    "layout": [
     [
      1,
@@ -1483,7 +1483,7 @@
    "scene": "#SM_PA03",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1508,7 +1508,7 @@
    "scene": "#SM_PA04",
    "speaker": "パティ",
    "jp": "あ、少年……何やってんの。",
-   "en": "",
+   "en": "Oh, Kid... whatcha doing?",
    "layout": [
     [
      1,
@@ -1533,7 +1533,7 @@
    "scene": "#SM_PA04",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1558,7 +1558,7 @@
    "scene": "#SM_PA05",
    "speaker": "パティ",
    "jp": "あ、少年元気？　パティは元気だ\nよ……",
-   "en": "",
+   "en": "Oh, Kid, you okay? Patty's doing fine...",
    "layout": [
     [
      1,
@@ -1583,7 +1583,7 @@
    "scene": "#SM_PA05",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1608,7 +1608,7 @@
    "scene": "#SM_AR01",
    "speaker": "アリシア",
    "jp": "あら……",
-   "en": "",
+   "en": "Oh...",
    "layout": [
     [
      1,
@@ -1633,7 +1633,7 @@
    "scene": "#SM_AR01",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1658,7 +1658,7 @@
    "scene": "#SM_AR02",
    "speaker": "アリシア",
    "jp": "こんにちは、また会っちゃったわ\nね。",
-   "en": "",
+   "en": "Hello. So we meet again.",
    "layout": [
     [
      1,
@@ -1683,7 +1683,7 @@
    "scene": "#SM_AR02",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1708,7 +1708,7 @@
    "scene": "#SM_AR03",
    "speaker": "アリシア",
    "jp": "あら……あなたなの。",
-   "en": "",
+   "en": "Oh... it's you.",
    "layout": [
     [
      1,
@@ -1733,7 +1733,7 @@
    "scene": "#SM_AR03",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1758,7 +1758,7 @@
    "scene": "#SM_AR04",
    "speaker": "アリシア",
    "jp": "あ……あなたなんだ……",
-   "en": "",
+   "en": "Ah... so it's you...",
    "layout": [
     [
      1,
@@ -1783,7 +1783,7 @@
    "scene": "#SM_AR04",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1808,7 +1808,7 @@
    "scene": "#SM_AR05",
    "speaker": "アリシア",
    "jp": "あら……また会えたのね……",
-   "en": "",
+   "en": "Oh... so I get to see you again...",
    "layout": [
     [
      1,
@@ -1833,7 +1833,7 @@
    "scene": "#SM_AR05",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1858,7 +1858,7 @@
    "scene": "#SM_RU01",
    "speaker": "ルル",
    "jp": "あ、隊長さん。こんにちは。",
-   "en": "",
+   "en": "Oh, Captain-san. Hello.",
    "layout": [
     [
      1,
@@ -1883,7 +1883,7 @@
    "scene": "#SM_RU01",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1908,7 +1908,7 @@
    "scene": "#SM_RU02",
    "speaker": "ルル",
    "jp": "何やってるんですか。隊長さん。",
-   "en": "",
+   "en": "What are you doing, Captain-san?",
    "layout": [
     [
      1,
@@ -1933,7 +1933,7 @@
    "scene": "#SM_RU02",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -1958,7 +1958,7 @@
    "scene": "#SM_RU03",
    "speaker": "ルル",
    "jp": "あ……こんにちは、隊長さん。",
-   "en": "",
+   "en": "Ah... hello, Captain-san.",
    "layout": [
     [
      1,
@@ -1983,7 +1983,7 @@
    "scene": "#SM_RU03",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -2008,7 +2008,7 @@
    "scene": "#SM_RU04",
    "speaker": "ルル",
    "jp": "あ……隊長さん……こんにちは。",
-   "en": "",
+   "en": "Ah... Captain-san... hello.",
    "layout": [
     [
      1,
@@ -2033,7 +2033,7 @@
    "scene": "#SM_RU04",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -2058,7 +2058,7 @@
    "scene": "#SM_RU05",
    "speaker": "ルル",
    "jp": "こ、こんにちは……隊長さん。",
-   "en": "",
+   "en": "H-hello... Captain-san.",
    "layout": [
     [
      1,
@@ -2083,7 +2083,7 @@
    "scene": "#SM_RU05",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -2108,7 +2108,7 @@
    "scene": "#SM_TI01",
    "speaker": "チロル",
    "jp": "ああ。こんにちは。",
-   "en": "",
+   "en": "Oh, hi there.",
    "layout": [
     [
      1,
@@ -2133,7 +2133,7 @@
    "scene": "#SM_TI01",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -2158,7 +2158,7 @@
    "scene": "#SM_TI02",
    "speaker": "チロル",
    "jp": "あら、何やってんの。こんな所\nで。",
-   "en": "",
+   "en": "Well, what are you up to in a place like this?",
    "layout": [
     [
      1,
@@ -2183,7 +2183,7 @@
    "scene": "#SM_TI02",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -2208,7 +2208,7 @@
    "scene": "#SM_TI03",
    "speaker": "チロル",
    "jp": "あ……君か。こんにちは。",
-   "en": "",
+   "en": "Oh... it's you. Hi there.",
    "layout": [
     [
      1,
@@ -2233,7 +2233,7 @@
    "scene": "#SM_TI03",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -2258,7 +2258,7 @@
    "scene": "#SM_TI04",
    "speaker": "チロル",
    "jp": "あー、き、君なんだ……こ、こん\nにちは。",
-   "en": "",
+   "en": "Ohhh, i-it's you... H-hi there.",
    "layout": [
     [
      1,
@@ -2283,7 +2283,7 @@
    "scene": "#SM_TI04",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -2308,7 +2308,7 @@
    "scene": "#SM_TI05",
    "speaker": "チロル",
    "jp": "あ、ああ……君なの。こ、こんに\nちは。",
-   "en": "",
+   "en": "Oh, o-oh... it's you. H-hi there.",
    "layout": [
     [
      1,
@@ -2333,7 +2333,7 @@
    "scene": "#SM_TI05",
    "speaker": "レシオン",
    "jp": "（俺は彼女と軽く雑談を交わした）",
-   "en": "",
+   "en": "(We chatted for a while.)",
    "layout": [
     [
      0,
@@ -2358,7 +2358,7 @@
    "scene": "#SI_NE05",
    "speaker": "ネリー",
    "jp": "えーと、目的地までは、これぐら\nいかかりまーす。出発しますかー？",
-   "en": "",
+   "en": "Ummm, getting to our destination will take about this long! Shall we set off?",
    "layout": [
     [
      1,
@@ -2383,7 +2383,7 @@
    "scene": "#SI_NE06",
    "speaker": "ネリー",
    "jp": "船がでるぞぉー！",
-   "en": "",
+   "en": "All abooard!",
    "layout": [
     [
      1,
@@ -2408,7 +2408,7 @@
    "scene": "#SI_NE07",
    "speaker": "ネリー",
    "jp": "はーい。着陸しまーす。",
-   "en": "",
+   "en": "Okaaay! Coming in to land!",
    "layout": [
     [
      1,
@@ -2433,7 +2433,7 @@
    "scene": "#SI_NE08",
    "speaker": "ネリー",
    "jp": "ネリーさんの部屋にようこそー。",
-   "en": "",
+   "en": "Welcome to Nelly-san's rooom!",
    "layout": [
     [
      1,
@@ -2458,7 +2458,7 @@
    "scene": "#SI_NE08",
    "speaker": null,
    "jp": "恋愛値＆ＰＢ値を見る\n別に用はないので出る",
-   "en": "",
+   "en": "See Affection & PB\\nNothing, just leave",
    "layout": [
     [
      0,
@@ -2478,7 +2478,7 @@
    "scene": "#SI_NE08",
    "speaker": "レシオン",
    "jp": "なぁ、みんなは俺のことどう思っ\nているのかな？",
-   "en": "",
+   "en": "Hey, what does everyone think of me, anyway?",
    "layout": [
     [
      1,
@@ -2503,7 +2503,7 @@
    "scene": "#SI_NE08",
    "speaker": "ネリー",
    "jp": "はーい。船内のセンサーによると\nこんな感じでーす。",
-   "en": "",
+   "en": "Okaaay! According to the ship's sensors, it looks like this!",
    "layout": [
     [
      1,
@@ -2528,7 +2528,7 @@
    "scene": "#SI_NE08",
    "speaker": null,
    "jp": "シルファ\nセシル\nパティ\nルル\nアリシア\nチロル\nＰＢ値",
-   "en": "",
+   "en": "Silfa\\nCecile\\nPatty\\nLulu\\nAlicia\\nTirol\\nPB",
    "layout": [
     [
      0,
@@ -2568,7 +2568,7 @@
    "scene": "#SI_NE08",
    "speaker": "ネリー",
    "jp": "おかえりですかー？　また来てく\nださいねー。",
-   "en": "",
+   "en": "Leaving already? Please come agaaain!",
    "layout": [
     [
      1,
@@ -2593,7 +2593,7 @@
    "scene": "#SI_NE09",
    "speaker": "ネリー",
    "jp": "おともだちの紹介をしちゃいま\nすー。",
-   "en": "",
+   "en": "Nelly-san will now introduce her frieeends!",
    "layout": [
     [
      1,
@@ -2618,7 +2618,7 @@
    "scene": "#SI_NE10",
    "speaker": "ネリー",
    "jp": "いろいろありましたねー。どれを\n見ます？",
-   "en": "",
+   "en": "Sooo many things have happened! Which one will you look at?",
    "layout": [
     [
      1,
@@ -2643,7 +2643,7 @@
    "scene": "#SI_NE11",
    "speaker": "ネリー",
    "jp": "ネリーさんは物まねがとくい\nでーす。",
-   "en": "",
+   "en": "Nelly-san is very good at impreeessions!",
    "layout": [
     [
      1,
@@ -2668,7 +2668,7 @@
    "scene": "#SI_NE12",
    "speaker": "ネリー",
    "jp": "音楽でも聴きます？",
-   "en": "",
+   "en": "Would you like to listen to some music?",
    "layout": [
     [
      1,
@@ -2693,7 +2693,7 @@
    "scene": "#SI_NE13",
    "speaker": "レシオン",
    "jp": "なぁ、みんなは俺のことどう思っ\nているのかな？",
-   "en": "",
+   "en": "Hey, what does everyone think of me, anyway?",
    "layout": [
     [
      1,
@@ -2718,7 +2718,7 @@
    "scene": "#SI_NE13",
    "speaker": "ネリー",
    "jp": "はーい。船内のセンサーによると\nこんな感じでーす。",
-   "en": "",
+   "en": "Okaaay! According to the ship's sensors, it looks like this!",
    "layout": [
     [
      1,
@@ -2743,7 +2743,7 @@
    "scene": "#SI_NE14",
    "speaker": "ネリー",
    "jp": "おかえりですかー？　また来てく\nださいねー。",
-   "en": "",
+   "en": "Leaving already? Please come agaaain!",
    "layout": [
     [
      1,
@@ -2768,7 +2768,7 @@
    "scene": "#SP_NE",
    "speaker": "ネリー",
    "jp": "リーダーは酷い人ですー。男の\n腐った奴です。ネリーさんもがっか\nりでーす。",
-   "en": "",
+   "en": "Leader is a terrible persooon! A rotten excuse for a man. Even Nelly-san is disappointed!",
    "layout": [
     [
      1,
@@ -2793,7 +2793,7 @@
    "scene": "#SP_NE",
    "speaker": "レシオン",
    "jp": "（俺は彼女に部屋を追い出された）",
-   "en": "",
+   "en": "(She threw me out of the room.)",
    "layout": [
     [
      0,
@@ -2818,7 +2818,7 @@
    "scene": "#SP_SI",
    "speaker": "シルファーナ",
    "jp": "酷い……男の人ってやっぱり……\n不潔です……",
-   "en": "",
+   "en": "That's awful... So men really are... indecent...",
    "layout": [
     [
      1,
@@ -2843,7 +2843,7 @@
    "scene": "#SP_SI",
    "speaker": "レシオン",
    "jp": "（俺は彼女に部屋を追い出された）",
-   "en": "",
+   "en": "(She threw me out of the room.)",
    "layout": [
     [
      0,
@@ -2868,7 +2868,7 @@
    "scene": "#SP_SE",
    "speaker": "セシル",
    "jp": "ちょっと、どういうつもりなの？\n見損なったわ。",
-   "en": "",
+   "en": "Hey, what do you think you're doing? I thought better of you.",
    "layout": [
     [
      1,
@@ -2893,7 +2893,7 @@
    "scene": "#SP_SE",
    "speaker": "レシオン",
    "jp": "（俺は彼女に部屋を追い出された）",
-   "en": "",
+   "en": "(She threw me out of the room.)",
    "layout": [
     [
      0,
@@ -2918,7 +2918,7 @@
    "scene": "#SP_PA",
    "speaker": "パティ",
    "jp": "少年、そんな人だったの？\nパティ、ちょっとヤだな。",
-   "en": "",
+   "en": "Kid, is that the kind of guy you are? Patty doesn't really like that.",
    "layout": [
     [
      1,
@@ -2943,7 +2943,7 @@
    "scene": "#SP_PA",
    "speaker": "レシオン",
    "jp": "（俺は彼女に部屋を追い出された）",
-   "en": "",
+   "en": "(She threw me out of the room.)",
    "layout": [
     [
      0,
@@ -2968,7 +2968,7 @@
    "scene": "#SP_AR",
    "speaker": "アリシア",
    "jp": "ふーん、あなたは他の男の人と\n違うと思っていたんだけどね。",
-   "en": "",
+   "en": "Hmm. And here I thought you were different from other men.",
    "layout": [
     [
      1,
@@ -2993,7 +2993,7 @@
    "scene": "#SP_AR",
    "speaker": "レシオン",
    "jp": "（俺は彼女に部屋を追い出された）",
-   "en": "",
+   "en": "(She threw me out of the room.)",
    "layout": [
     [
      0,
@@ -3018,7 +3018,7 @@
    "scene": "#SP_RU",
    "speaker": "ルル",
    "jp": "隊長さん……大人って嫌ですね。\nもう、いいです……",
-   "en": "",
+   "en": "Captain-san... grown-ups are horrid, aren't they? That's enough, please...",
    "layout": [
     [
      1,
@@ -3043,7 +3043,7 @@
    "scene": "#SP_RU",
    "speaker": "レシオン",
    "jp": "（俺は彼女に部屋を追い出された）",
-   "en": "",
+   "en": "(She threw me out of the room.)",
    "layout": [
     [
      0,
@@ -3068,7 +3068,7 @@
    "scene": "#SP_R3",
    "speaker": "ルルル",
    "jp": "あ、私……いえ、なんでもありま\nせん。",
-   "en": "",
+   "en": "Ah, I... No, it's nothing.",
    "layout": [
     [
      1,
@@ -3093,7 +3093,7 @@
    "scene": "#SP_R3",
    "speaker": "レシオン",
    "jp": "（俺は彼女に部屋を追い出された）",
-   "en": "",
+   "en": "(She threw me out of the room.)",
    "layout": [
     [
      0,
@@ -3118,7 +3118,7 @@
    "scene": "#SP_TI",
    "speaker": "チロル",
    "jp": "まあ、若いからしょうがないけど\nさ。少しは考えてよねー。",
-   "en": "",
+   "en": "Well, you're young, so I guess it's only natural. But think a little, will youuu?",
    "layout": [
     [
      1,
@@ -3143,7 +3143,7 @@
    "scene": "#SP_TI",
    "speaker": "レシオン",
    "jp": "（俺は彼女に部屋を追い出された）",
-   "en": "",
+   "en": "(She threw me out of the room.)",
    "layout": [
     [
      0,
@@ -3168,7 +3168,7 @@
    "scene": "#SP_HI",
    "speaker": "ヒースクリフ",
    "jp": "どうした？　なんか険悪な雰囲気\nだぞ？　なにかあったのか？",
-   "en": "",
+   "en": "What is it? The mood in here is rather hostile. Has something happened?",
    "layout": [
     [
      1,
@@ -3193,7 +3193,7 @@
    "scene": "#SM_SI06",
    "speaker": "シルファーナ",
    "jp": "あ、ごめんなさい。今ちょっと手\nが離せないんです。またにしていた\nだけますか？",
-   "en": "",
+   "en": "Oh, I'm sorry. I can't get away just now. Could you please come another time?",
    "layout": [
     [
      1,
@@ -3218,7 +3218,7 @@
    "scene": "#SM_SI06",
    "speaker": "レシオン",
    "jp": "（俺は彼女に部屋を追い出された）",
-   "en": "",
+   "en": "(She threw me out of the room.)",
    "layout": [
     [
      0,
@@ -3243,7 +3243,7 @@
    "scene": "#SM_SE06",
    "speaker": "セシル",
    "jp": "悪いんだけど、今ちょっと忙しい\nの。またね！",
-   "en": "",
+   "en": "Sorry, but I'm kind of busy right now. See you!",
    "layout": [
     [
      1,
@@ -3268,7 +3268,7 @@
    "scene": "#SM_SE06",
    "speaker": "レシオン",
    "jp": "（俺は彼女に部屋を追い出された）",
-   "en": "",
+   "en": "(She threw me out of the room.)",
    "layout": [
     [
      0,
@@ -3293,7 +3293,7 @@
    "scene": "#SM_PA06",
    "speaker": "パティ",
    "jp": "少年、パティ、もうくたくたなん\nだ。また後にしてもらえるかな？",
-   "en": "",
+   "en": "Kid, Patty's totally worn out. Could you come back later?",
    "layout": [
     [
      1,
@@ -3318,7 +3318,7 @@
    "scene": "#SM_PA06",
    "speaker": "レシオン",
    "jp": "（俺は彼女に部屋を追い出された）",
-   "en": "",
+   "en": "(She threw me out of the room.)",
    "layout": [
     [
      0,
@@ -3343,7 +3343,7 @@
    "scene": "#SM_AR06",
    "speaker": "アリシア",
    "jp": "今、立て込んでいるの。後にして\nもらえる？",
-   "en": "",
+   "en": "I have my hands full right now. Could you come back later?",
    "layout": [
     [
      1,
@@ -3368,7 +3368,7 @@
    "scene": "#SM_AR06",
    "speaker": "レシオン",
    "jp": "（俺は彼女に部屋を追い出された）",
-   "en": "",
+   "en": "(She threw me out of the room.)",
    "layout": [
     [
      0,
@@ -3393,7 +3393,7 @@
    "scene": "#SM_RU06",
    "speaker": "ルル",
    "jp": "隊長さん、すいません。今はだめ\nなんです。",
-   "en": "",
+   "en": "Captain-san, I'm sorry. I can't right now.",
    "layout": [
     [
      1,
@@ -3418,7 +3418,7 @@
    "scene": "#SM_RU06",
    "speaker": "レシオン",
    "jp": "（俺は彼女に部屋を追い出された）",
-   "en": "",
+   "en": "(She threw me out of the room.)",
    "layout": [
     [
      0,
@@ -3443,7 +3443,7 @@
    "scene": "#SM_R306",
    "speaker": "ルルル",
    "jp": "あ、ちょっと今は……いえ、なん\nでもありません。",
-   "en": "",
+   "en": "Ah, now's not a good time... No, it's nothing.",
    "layout": [
     [
      1,
@@ -3468,7 +3468,7 @@
    "scene": "#SM_R306",
    "speaker": "レシオン",
    "jp": "（俺は彼女に部屋を追い出された）",
-   "en": "",
+   "en": "(She threw me out of the room.)",
    "layout": [
     [
      0,
@@ -3493,7 +3493,7 @@
    "scene": "#SM_TI06",
    "speaker": "チロル",
    "jp": "いそがしい！　いそがしい！\nあ、そこ踏まないで！　用事なら\n後にして、後に！",
-   "en": "",
+   "en": "Busy, busy, busy! Ah, don't step there! If you need something, later! Later!",
    "layout": [
     [
      1,
@@ -3518,7 +3518,7 @@
    "scene": "#SM_TI06",
    "speaker": "レシオン",
    "jp": "（俺は彼女に部屋を追い出された）",
-   "en": "",
+   "en": "(She threw me out of the room.)",
    "layout": [
     [
      0,
@@ -3543,7 +3543,7 @@
    "scene": "#SI_NE04",
    "speaker": "ネリー",
    "jp": "リーダー、目的地に着きました\nよー。リーダー？",
-   "en": "",
+   "en": "Leader, we've reached our destinaaation! Leader?",
    "layout": [
     [
      1,
@@ -3568,7 +3568,7 @@
    "scene": "#SI_NE15",
    "speaker": "レシオン",
    "jp": "総員配置につけ。出航するぞ！",
-   "en": "",
+   "en": "All hands to your stations! We're setting sail!",
    "layout": [
     [
      1,
@@ -3593,7 +3593,7 @@
    "scene": "#SI_NE15",
    "speaker": "ネリー",
    "jp": "わかりました船長！",
-   "en": "",
+   "en": "Understood, Skipper!",
    "layout": [
     [
      1,
@@ -3618,7 +3618,7 @@
    "scene": "#SI_NE16",
    "speaker": "ネリー",
    "jp": "出航しまーす。",
-   "en": "",
+   "en": "Setting saaail!",
    "layout": [
     [
      1,
@@ -3643,7 +3643,7 @@
    "scene": "#SM_PA07",
    "speaker": "パティ",
    "jp": "……",
-   "en": "",
+   "en": "...",
    "layout": [
     [
      1,
@@ -3668,7 +3668,7 @@
    "scene": "#SM_PA07",
    "speaker": "レシオン",
    "jp": "パティ、あんまり思いつめるな\nよ。団長は、きっと無事さ……",
-   "en": "",
+   "en": "Patty, try not to worry so much. I'm sure the Commander's safe...",
    "layout": [
     [
      1,
@@ -3693,7 +3693,7 @@
    "scene": "#SM_PA07",
    "speaker": "パティ",
    "jp": "…………",
-   "en": "",
+   "en": "......",
    "layout": [
     [
      1,
@@ -3718,7 +3718,7 @@
    "scene": "#SM_PA07",
    "speaker": "レシオン",
    "jp": "（俺はいたたまれなくなって部屋を\n出た）",
-   "en": "",
+   "en": "(I couldn't bear it any longer, and left the room.)",
    "layout": [
     [
      0,

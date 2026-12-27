@@ -49,7 +49,7 @@ four messages). Volume: about 126,000 characters without padding.
   place. `box` = text group for the width gate.
 - BATTLE.EXE tables (file offsets): class names 0x1DF4 (29 x 12 bytes), objectives 0x2630, descriptions 0x29F4
   (219 x 0x58, rows split by `\n`), unit names 0x4BC90-0x4FDCC (304 x 16 bytes, records of varying size), items
-  and skills 0x4FDCC (228 x 0x3C, name 16 bytes, description pointer just before it). Menu strings sit among
+  and skills 0x4FDCC (228 x 0x3C, name 16 bytes, the item's own description pointer at name + 0x38). Menu strings sit among
   pointers: pointer references are not mapped yet (needed only if a string has to move).
 
 ## Story renderer (static, 0x8002633C in VISUAL.EXE)

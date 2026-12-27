@@ -8,7 +8,7 @@
    "scene": "#SS_41",
    "speaker": "ルル",
    "jp": "そう……そうなんです。私たち、\nベルガに行かなきゃいけなかったん\nです。",
-   "en": "",
+   "en": "That's it... that's right. We had to go to Belga.",
    "layout": [
     [
      1,
@@ -33,7 +33,7 @@
    "scene": "#SS_41",
    "speaker": "セシル",
    "jp": "ベ、ベルガに行くって……",
-   "en": "",
+   "en": "G-go to Belga? You mean...",
    "layout": [
     [
      1,
@@ -58,7 +58,7 @@
    "scene": "#SS_41",
    "speaker": "レシオン",
    "jp": "そう。『死』が完全に復活する前\nに滅ぼすんだ。",
-   "en": "",
+   "en": "Right. We destroy 'Death' before it's completely revived.",
    "layout": [
     [
      1,
@@ -83,7 +83,7 @@
    "scene": "#SS_41",
    "speaker": "レシオン",
    "jp": "今の機会を逃したら、ベルガは\nどんどんセラから離れていく。",
-   "en": "",
+   "en": "If we miss this chance, Belga will just keep getting farther and farther from Cera.",
    "layout": [
     [
      1,
@@ -108,7 +108,7 @@
    "scene": "#SS_41",
    "speaker": "パティ",
    "jp": "確かにそれはそうだけど。相手は\n『死』なのよ。",
-   "en": "",
+   "en": "Well, yeah, that's true. But it's 'Death' we're up against!",
    "layout": [
     [
      1,
@@ -133,7 +133,7 @@
    "scene": "#SS_41",
    "speaker": "パティ",
    "jp": "お兄様に事情を話して、公国軍の\n力を全部集めてやっつければいいの\nよ。",
-   "en": "",
+   "en": "Let's just tell my brother, get the Principality's whole army together and beat it!",
    "layout": [
     [
      1,
@@ -158,7 +158,7 @@
    "scene": "#SS_41",
    "speaker": "ルル",
    "jp": "駄目です！　それだけは駄目……\nなんです。私たちでやらないと……",
-   "en": "",
+   "en": "No! That's the one thing... the one thing we can't do. It has to be us, or else...",
    "layout": [
     [
      1,
@@ -183,7 +183,7 @@
    "scene": "#SS_41",
    "speaker": "セシル",
    "jp": "それはどうして？",
-   "en": "",
+   "en": "Why's that?",
    "layout": [
     [
      1,
@@ -208,7 +208,7 @@
    "scene": "#SS_41",
    "speaker": "ルル",
    "jp": "え、ええと……だから……なんと\nいうか……",
-   "en": "",
+   "en": "U-um... well... because... how do I put it...",
    "layout": [
     [
      1,
@@ -233,7 +233,7 @@
    "scene": "#SS_41",
    "speaker": "レシオン",
    "jp": "俺は単に、直観みたいなもので、\n言ってるだけなんだけど、",
-   "en": "",
+   "en": "I'm only going on something like a gut feeling here,",
    "layout": [
     [
      1,
@@ -258,7 +258,7 @@
    "scene": "#SS_41",
    "speaker": "レシオン",
    "jp": "ルルちゃんの言ってることは何と\nなく分かるんだ。",
-   "en": "",
+   "en": "but I kind of get what Lulu-chan is saying.",
    "layout": [
     [
      1,
@@ -283,7 +283,7 @@
    "scene": "#SS_41",
    "speaker": "チロル",
    "jp": "そうね。私も、ルルちゃんに賛成\nだな。",
-   "en": "",
+   "en": "Yeah. I'm with Lulu-chan on this one, too.",
    "layout": [
     [
      1,
@@ -308,7 +308,7 @@
    "scene": "#SS_41",
    "speaker": "ルル",
    "jp": "チロルさん……",
-   "en": "",
+   "en": "Tirol-san...",
    "layout": [
     [
      1,
@@ -333,7 +333,7 @@
    "scene": "#SS_41",
    "speaker": "チロル",
    "jp": "ちょっとね…気になってた事ある\nの。",
-   "en": "",
+   "en": "There's something... that's been bugging me a little, see.",
    "layout": [
     [
      1,
@@ -358,7 +358,7 @@
    "scene": "#SS_41",
    "speaker": "チロル",
    "jp": "でも、すごく突飛な話なんで、\nまだ口にしないほうがいいわねー。",
-   "en": "",
+   "en": "But it's a really wild idea, so I'd better not say it out loud just yet.",
    "layout": [
     [
      1,
@@ -383,7 +383,7 @@
    "scene": "#SS_41",
    "speaker": "チロル",
    "jp": "私自身も、まだ確信無いんだ。",
-   "en": "",
+   "en": "I'm not even sure of it myself.",
    "layout": [
     [
      1,
@@ -408,7 +408,7 @@
    "scene": "#SS_41",
    "speaker": "パティ",
    "jp": "なあにそれー。思わせぶりは止め\nて教えてよー。",
-   "en": "",
+   "en": "What's thaaat? Quit being all mysterious and tell us!",
    "layout": [
     [
      1,
@@ -433,7 +433,7 @@
    "scene": "#SS_41",
    "speaker": "セシル",
    "jp": "でも、ベルガに行くとしても、\nこんな船じゃ不可能よ。",
-   "en": "",
+   "en": "But even if we do go to Belga, there's no way we'll make it in a ship like this.",
    "layout": [
     [
      1,
@@ -458,7 +458,7 @@
    "scene": "#SS_41",
    "speaker": "レシオン",
    "jp": "そ、それはそうだけど…ええと、\nシルファはどう思う？",
-   "en": "",
+   "en": "W-well, that's true, but... Uh, what do you think, Silfa?",
    "layout": [
     [
      1,
@@ -483,7 +483,7 @@
    "scene": "#SS_41",
    "speaker": "シルファーナ",
    "jp": "私は、あなたの考えに従います。\nそう決めてるから。",
-   "en": "",
+   "en": "I'll follow whatever you think is best. I've made up my mind to do that.",
    "layout": [
     [
      1,
@@ -508,7 +508,7 @@
    "scene": "#SS_41",
    "speaker": "アリシア",
    "jp": "私には聞いてくれないの？",
-   "en": "",
+   "en": "Aren't you going to ask me?",
    "layout": [
     [
      1,
@@ -533,7 +533,7 @@
    "scene": "#SS_41",
    "speaker": "レシオン",
    "jp": "あ、ごめん。アリシアはこれから\nどうするんだ？",
-   "en": "",
+   "en": "Oh, sorry. What are you going to do now, Alicia?",
    "layout": [
     [
      1,
@@ -558,7 +558,7 @@
    "scene": "#SS_41",
    "speaker": "アリシア",
    "jp": "あなたたちがフィレネスを叩きに\n王都に戻ると言うなら、残念だけど\n私はここでさよならね。",
-   "en": "",
+   "en": "If you're going back to the capital to strike at Philenes, I'm afraid this is goodbye.",
    "layout": [
     [
      1,
@@ -583,7 +583,7 @@
    "scene": "#SS_41",
    "speaker": "アリシア",
    "jp": "でも、ベルガに行くのなら協力さ\nせて。",
-   "en": "",
+   "en": "But if you're going to Belga, let me help.",
    "layout": [
     [
      1,
@@ -608,7 +608,7 @@
    "scene": "#SS_41",
    "speaker": "アリシア",
    "jp": "『死』を滅ぼすことはベルガード\nの未来がかかってることだから。",
-   "en": "",
+   "en": "The future of the Belgards depends on destroying 'Death'.",
    "layout": [
     [
      1,
@@ -633,7 +633,7 @@
    "scene": "#SS_41",
    "speaker": "レシオン",
    "jp": "まあ、ともかく今しばらく考えて\nみよう。はっきり言って、セラの命\n運に関わる問題なんだから。",
-   "en": "",
+   "en": "Well, let's think it over a while. To be blunt, the fate of Cera's riding on this.",
    "layout": [
     [
      1,
@@ -658,7 +658,7 @@
    "scene": "#SS_41",
    "speaker": "レシオン",
    "jp": "この先どうするにしても、俺たち\nはもっと力をつけなければならない\nしな。手持ちのオーブも少ないし、",
-   "en": "",
+   "en": "Whatever we do next, we have to get stronger. And we don't have many Orbs, either.",
    "layout": [
     [
      1,
@@ -683,7 +683,7 @@
    "scene": "#SS_41",
    "speaker": "レシオン",
    "jp": "これからは、できるだけ世界を\nまわって、オーブを集めておいた\nほうがいいかもしれないな。",
-   "en": "",
+   "en": "From now on, maybe we should travel the world as much as we can and collect Orbs.",
    "layout": [
     [
      1,
@@ -708,7 +708,7 @@
    "scene": "#SS_42",
    "speaker": "ルル",
    "jp": "あの……隊長さん……起きてます\nか？",
-   "en": "",
+   "en": "Um... Captain-san... are you awake?",
    "layout": [
     [
      1,
@@ -733,7 +733,7 @@
    "scene": "#SS_42",
    "speaker": "レシオン",
    "jp": "ん……ルルちゃん？　入っていい\nよ。",
-   "en": "",
+   "en": "Mm... Lulu-chan? You can come in.",
    "layout": [
     [
      1,
@@ -758,7 +758,7 @@
    "scene": "#SS_42",
    "speaker": "レシオン",
    "jp": "どうしたんだい。こんな夜中に。",
-   "en": "",
+   "en": "What's wrong? It's the middle of the night.",
    "layout": [
     [
      1,
@@ -783,7 +783,7 @@
    "scene": "#SS_42",
    "speaker": "ルル",
    "jp": "……箱船があるんです。思い出し\nたんです。ウトウトしていたら、\n突然……",
-   "en": "",
+   "en": "...There's an ark. I remembered it. I was dozing off, and all of a sudden...",
    "layout": [
     [
      1,
@@ -808,7 +808,7 @@
    "scene": "#SS_42",
    "speaker": "レシオン",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "layout": [
     [
      1,
@@ -833,7 +833,7 @@
    "scene": "#SS_42",
    "speaker": "レシオン",
    "jp": "箱船っていうと、宇宙まで飛んで\nいけるっていう、エルセリオ時代の\n船のことだろ？",
-   "en": "",
+   "en": "An ark? You mean those ships from the Elserio age that could fly into space?",
    "layout": [
     [
      1,
@@ -858,7 +858,7 @@
    "scene": "#SS_42",
    "speaker": "ルル",
    "jp": "そうです。あるんです。",
-   "en": "",
+   "en": "That's right. There is one.",
    "layout": [
     [
      1,
@@ -883,7 +883,7 @@
    "scene": "#SS_42",
    "speaker": "レシオン",
    "jp": "確かに、今までに箱船の残がいが\n何度か発掘されたことはあるけど…",
-   "en": "",
+   "en": "It's true they've dug up the wreckage of arks a few times before, but...",
    "layout": [
     [
      1,
@@ -908,7 +908,7 @@
    "scene": "#SS_42",
    "speaker": "ルル",
    "jp": "ルードガルドのクルヤート山の\nふもとなんです。",
-   "en": "",
+   "en": "It's at the foot of Mount Kruyart, in Rudgard.",
    "layout": [
     [
      1,
@@ -933,7 +933,7 @@
    "scene": "#SS_42",
    "speaker": "ルル",
    "jp": "そこに動く箱船が埋まってるはず\nなんです。その箱船なら、ベルガに\n渡れると思います……",
-   "en": "",
+   "en": "There should be a working ark buried there. I think that ark could cross to Belga...",
    "layout": [
     [
      1,
@@ -958,7 +958,7 @@
    "scene": "#SS_42",
    "speaker": "レシオン",
    "jp": "そうなのか……『闇の日』まで、\nまだ日はある。",
-   "en": "",
+   "en": "I see... We've still got some days left before the 'Dark Day'.",
    "layout": [
     [
      1,
@@ -983,7 +983,7 @@
    "scene": "#SS_42",
    "speaker": "レシオン",
    "jp": "それを見つけてベルガに行くのは\n十分に間に合うか……ルルちゃん、\nみんなを集めてくれ。",
-   "en": "",
+   "en": "That should be enough to find it and get to Belga... Lulu-chan, go get everybody.",
    "layout": [
     [
      1,
@@ -1008,7 +1008,7 @@
    "scene": "#SS_42",
    "speaker": "チロル",
    "jp": "なるほどー箱船かー。そういう\n奥の手があったわね。",
-   "en": "",
+   "en": "I seee, an ark! So we had an ace like that up our sleeve.",
    "layout": [
     [
      1,
@@ -1033,7 +1033,7 @@
    "scene": "#SS_42",
    "speaker": "セシル",
    "jp": "チロルさん目が輝いてるよー。",
-   "en": "",
+   "en": "Tirol-san, your eyes are spaaarkling.",
    "layout": [
     [
      1,
@@ -1058,7 +1058,7 @@
    "scene": "#SS_42",
    "speaker": "パティ",
    "jp": "でも、本当に埋まってるかな。",
-   "en": "",
+   "en": "But is there really an ark buried there?",
    "layout": [
     [
      1,
@@ -1083,7 +1083,7 @@
    "scene": "#SS_42",
    "speaker": "チロル",
    "jp": "発掘したら歴史に残るわよ、冗談\n抜きで。",
-   "en": "",
+   "en": "If we dig it up, we'll go down in history. No joke.",
    "layout": [
     [
      1,
@@ -1108,7 +1108,7 @@
    "scene": "#SS_42",
    "speaker": "ルル",
    "jp": "でも、自信ないんですー。ハズレ\nだったらごめんなさい。",
-   "en": "",
+   "en": "But I'm really not suuure. If I'm wrong, I'm sorry.",
    "layout": [
     [
      1,
@@ -1133,7 +1133,7 @@
    "scene": "#SS_42",
    "speaker": "セシル",
    "jp": "大丈夫。物知りルルちゃんに敗北\nは無いわよ。",
-   "en": "",
+   "en": "It's fine. Know-It-All Lulu-chan knows no defeat.",
    "layout": [
     [
      1,
@@ -1158,7 +1158,7 @@
    "scene": "#SS_42",
    "speaker": "パティ",
    "jp": "霊感ルルちゃんだってば。",
-   "en": "",
+   "en": "It's Psychic Lulu-chan, I told you!",
    "layout": [
     [
      1,
@@ -1183,7 +1183,7 @@
    "scene": "#SS_42",
    "speaker": "シルファーナ",
    "jp": "エスパールルちゃんでしょ。",
-   "en": "",
+   "en": "It's Esper Lulu-chan, isn't it?",
    "layout": [
     [
      1,
@@ -1208,7 +1208,7 @@
    "scene": "#SS_42",
    "speaker": "ルル",
    "jp": "あのー、普通のルルですー。",
-   "en": "",
+   "en": "Um... I'm just plain Lulu...",
    "layout": [
     [
      1,
@@ -1233,7 +1233,7 @@
    "scene": "#SS_42",
    "speaker": "アリシア",
    "jp": "あら、イタコのルルちゃんじゃな\nかったの。",
-   "en": "",
+   "en": "Oh? I thought it was Spirit Medium Lulu-chan.",
    "layout": [
     [
      1,
@@ -1258,7 +1258,7 @@
    "scene": "#SS_42",
    "speaker": "ルル",
    "jp": "アリシアさんまでー…ふにょー。",
-   "en": "",
+   "en": "Not you too, Alicia-san... Funyuuu...",
    "layout": [
     [
      1,
@@ -1283,7 +1283,7 @@
    "scene": "#SS_42",
    "speaker": "レシオン",
    "jp": "と、ともかく。みんな賛成だって\nことだな。",
-   "en": "",
+   "en": "A-anyway, sounds like everybody's in favor.",
    "layout": [
     [
      1,
@@ -1308,7 +1308,7 @@
    "scene": "#SS_42",
    "speaker": "レシオン",
    "jp": "（こうして俺たちはルードガルドに\n向かうことになった）",
-   "en": "",
+   "en": "(And so we set off for Rudgard.)",
    "layout": [
     [
      0,
@@ -1333,7 +1333,7 @@
    "scene": "#SS_43",
    "speaker": "レシオン",
    "jp": "（霊感だか何だか良く分からない\nが、ルルちゃんのアドバイスはいつ\nにもまして冴えている）",
-   "en": "",
+   "en": "(Is it psychic powers or what? Lulu-chan's advice has been even sharper than usual.)",
    "layout": [
     [
      0,
@@ -1358,7 +1358,7 @@
    "scene": "#SS_43",
    "speaker": "レシオン",
    "jp": "（俺たちはルードガルドに到着後、\nなんと未発見の遺跡を発見した）",
-   "en": "",
+   "en": "(Once we reached Rudgard, we actually found ruins nobody had ever discovered.)",
    "layout": [
     [
      0,
@@ -1383,7 +1383,7 @@
    "scene": "#SS_44",
    "speaker": "パティ",
    "jp": "お姉さん大丈夫ー？",
-   "en": "",
+   "en": "You okay, Big Siiis?",
    "layout": [
     [
      1,
@@ -1408,7 +1408,7 @@
    "scene": "#SS_44",
    "speaker": "チロル",
    "jp": "だ、大丈夫じゃない、大丈夫じゃ\nないって！",
-   "en": "",
+   "en": "N-no, I'm not okay! I'm not okay at all!",
    "layout": [
     [
      1,
@@ -1433,7 +1433,7 @@
    "scene": "#SS_44",
    "speaker": "シルファーナ",
    "jp": "え？　チロルさんどこか悪いんで\nすか？",
-   "en": "",
+   "en": "Huh? Are you feeling ill, Tirol-san?",
    "layout": [
     [
      1,
@@ -1458,7 +1458,7 @@
    "scene": "#SS_44",
    "speaker": "アリシア",
    "jp": "これは『大破局』前のエルセリオ\nの遺跡だわ。",
-   "en": "",
+   "en": "These are Elserio ruins, from before the 'Great Catastrophe'.",
    "layout": [
     [
      1,
@@ -1483,7 +1483,7 @@
    "scene": "#SS_44",
    "speaker": "アリシア",
    "jp": "しかも、作られてから手が入れら\nれてないからオリジナルのままね。",
-   "en": "",
+   "en": "What's more, no one has touched them since they were built. It's all original.",
    "layout": [
     [
      1,
@@ -1508,7 +1508,7 @@
    "scene": "#SS_44",
    "speaker": "チロル",
    "jp": "ちょっ、ちょっとあんたねー！\n冷静に言わないでよ！！",
-   "en": "",
+   "en": "H-hey, you! How can you say that so calmly!?",
    "layout": [
     [
      1,
@@ -1533,7 +1533,7 @@
    "scene": "#SS_44",
    "speaker": "チロル",
    "jp": "あーっ！　あそこに４枚翼の鷹が\n彫られてるー！　凄い、凄い、凄す\nぎるぅー！！",
-   "en": "",
+   "en": "Aaah! There's a four-winged hawk carved over there! Amazing, amazing, too amaaazing!!",
    "layout": [
     [
      1,
@@ -1558,7 +1558,7 @@
    "scene": "#SS_44",
    "speaker": "セシル",
    "jp": "で、でもさ。モンスターの数も\n凄いよ。",
-   "en": "",
+   "en": "B-but, you know, the number of monsters is pretty amazing too.",
    "layout": [
     [
      1,
@@ -1583,7 +1583,7 @@
    "scene": "#SS_44",
    "speaker": "レシオン",
    "jp": "とりあえず戦うしかないみたいだ\nな。",
-   "en": "",
+   "en": "Looks like we've got no choice but to fight for now.",
    "layout": [
     [
      1,
@@ -1608,7 +1608,7 @@
    "scene": "#SS_44",
    "speaker": "レシオン",
    "jp": "……ちょっとチロルさん！　敵が\nきます！　しっかりしてください\nよ！　もぉ、大丈夫かなぁ……",
-   "en": "",
+   "en": "...Hey, Tirol-san! Here they come! Please, get a grip! Man, is she going to be okay...?",
    "layout": [
     [
      1,
@@ -1633,7 +1633,7 @@
    "scene": "#SS_45",
    "speaker": "レシオン",
    "jp": "（ルルちゃんの正確な案内によっ\nて、俺たちは箱船の入り口へとた\nどり着いた）",
-   "en": "",
+   "en": "(Thanks to Lulu-chan's exact directions, we made it to the entrance of the ark.)",
    "layout": [
     [
      0,
@@ -1658,7 +1658,7 @@
    "scene": "#SS_45",
    "speaker": "ルル",
    "jp": "ここを降りていけば、箱船の内部\nに続いています。",
-   "en": "",
+   "en": "This way leads down into the ark.",
    "layout": [
     [
      1,
@@ -1683,7 +1683,7 @@
    "scene": "#SS_45",
    "speaker": "チロル",
    "jp": "そっかー。この広間は、船の乗り\n込みフロアなのね。",
-   "en": "",
+   "en": "Ohhh. So this hall is where everyone boarded the ship.",
    "layout": [
     [
      1,
@@ -1708,7 +1708,7 @@
    "scene": "#SS_45",
    "speaker": "レシオン",
    "jp": "みんな、行こう。",
-   "en": "",
+   "en": "Let's go, everybody.",
    "layout": [
     [
      1,
@@ -1733,7 +1733,7 @@
    "scene": "#SS_46",
    "speaker": "セシル",
    "jp": "ふーん。箱船って言っても、私た\nちの船とそれほど違いはないのね。",
-   "en": "",
+   "en": "Hmmm. They call it an ark, but it's not all that different from our ship.",
    "layout": [
     [
      1,
@@ -1758,7 +1758,7 @@
    "scene": "#SS_46",
    "speaker": "ルル",
    "jp": "あ、あそこの廊下を右に曲がると\n中央の部屋です。",
-   "en": "",
+   "en": "Oh, if we turn right at that corridor over there, we'll be in the central room.",
    "layout": [
     [
      1,
@@ -1783,7 +1783,7 @@
    "scene": "#SS_46",
    "speaker": "チロル",
    "jp": "ルルちゃん、いつにもまして、\n何でも知ってるわねー。",
-   "en": "",
+   "en": "Lulu-chan, you know everything today, even more than usual.",
    "layout": [
     [
      1,
@@ -1808,7 +1808,7 @@
    "scene": "#SS_46",
    "speaker": "チロル",
    "jp": "これはもう全知全能のルルちゃん\nね。",
-   "en": "",
+   "en": "At this point you're All-Knowing, All-Powerful Lulu-chan.",
    "layout": [
     [
      1,
@@ -1833,7 +1833,7 @@
    "scene": "#SS_46",
    "speaker": "セシル",
    "jp": "パーフェクトルル！",
-   "en": "",
+   "en": "Perfect Lulu!",
    "layout": [
     [
      1,
@@ -1858,7 +1858,7 @@
    "scene": "#SS_46",
    "speaker": "パティ",
    "jp": "ゴッドルルかも！",
-   "en": "",
+   "en": "Maybe even God Lulu!",
    "layout": [
     [
      1,
@@ -1883,7 +1883,7 @@
    "scene": "#SS_46",
    "speaker": "シルファーナ",
    "jp": "ねえ、「奇跡のルル」ってどうか\nしら。",
-   "en": "",
+   "en": "Say, how about \"Miracle Lulu\"?",
    "layout": [
     [
      1,
@@ -1908,7 +1908,7 @@
    "scene": "#SS_46",
    "speaker": "ルル",
    "jp": "あのー……もう、霊感ルルでいい\nですー。へろー。",
-   "en": "",
+   "en": "Um... Psychic Lulu is fine now, really... Fwehhh...",
    "layout": [
     [
      1,
@@ -1933,7 +1933,7 @@
    "scene": "#SS_46",
    "speaker": "レシオン",
    "jp": "ああ、ここが管制室に当たるとこ\nろなのか。ロックされてるけど……",
-   "en": "",
+   "en": "Ah, so this is what they had for a control room. It's locked, though...",
    "layout": [
     [
      1,
@@ -1958,7 +1958,7 @@
    "scene": "#SS_46",
    "speaker": "ルル",
    "jp": "６３９７・天の８・２３３１１６\nです。",
-   "en": "",
+   "en": "It's 6397, Heaven's 8, 233116.",
    "layout": [
     [
      1,
@@ -1983,7 +1983,7 @@
    "scene": "#SS_46",
    "speaker": "一同",
    "jp": "おおーっ！",
-   "en": "",
+   "en": "Whoooa!",
    "layout": [
     [
      1,
@@ -2008,7 +2008,7 @@
    "scene": "#SS_46",
    "speaker": "アリシア",
    "jp": "すごい！　これはもう、ホトケの\nルルちゃんだわ。",
-   "en": "",
+   "en": "Remarkable. I suppose we'll have to call her Buddha Lulu-chan now.",
    "layout": [
     [
      1,
@@ -2033,7 +2033,7 @@
    "scene": "#SS_46",
    "speaker": "ルル",
    "jp": "へにょろろ……",
-   "en": "",
+   "en": "Fwenyuhhh...",
    "layout": [
     [
      1,
@@ -2058,7 +2058,7 @@
    "scene": "#SS_46",
    "speaker": "チロル",
    "jp": "ああ！　あそこにあるのひつぎ\nじゃないの！　これ生きてるわよ、\n凄い凄い！",
-   "en": "",
+   "en": "Ah! Isn't that a coffin over there!? And it's still running! Amazing, amazing!",
    "layout": [
     [
      1,
@@ -2083,7 +2083,7 @@
    "scene": "#SS_46",
    "speaker": "レシオン",
    "jp": "ひつぎって古墳のなかに良くある\n奴ですよね。……あれルルちゃん、\n何してんの。",
-   "en": "",
+   "en": "A coffin, like the ones in old tombs? ...Huh? Lulu-chan, what are you doing?",
    "layout": [
     [
      1,
@@ -2108,7 +2108,7 @@
    "scene": "#SS_46",
    "speaker": "ルル",
    "jp": "ええと……良く分からないんです\nけど、なんかこうしなくちゃいけな\nいような気がして……",
-   "en": "",
+   "en": "Um... I'm not really sure, but I just feel like I have to do this, somehow...",
    "layout": [
     [
      1,
@@ -2133,7 +2133,7 @@
    "scene": "#SS_46",
    "speaker": "セシル",
    "jp": "あっ見て、開くわ！",
-   "en": "",
+   "en": "Oh, look, it's opening!",
    "layout": [
     [
      1,
@@ -2158,7 +2158,7 @@
    "scene": "#SS_46",
    "speaker": "アリシア",
    "jp": "え、ええと……",
-   "en": "",
+   "en": "W-well, this is...",
    "layout": [
     [
      1,
@@ -2183,7 +2183,7 @@
    "scene": "#SS_46",
    "speaker": "セシル",
    "jp": "ねえ……この娘……",
-   "en": "",
+   "en": "Hey... this girl...",
    "layout": [
     [
      1,
@@ -2208,7 +2208,7 @@
    "scene": "#SS_46",
    "speaker": "チロル",
    "jp": "あのさ、見たまんまの感想を、\n正直に言うけど、私にはこの娘、\nルルちゃんに見えるんだけど。",
-   "en": "",
+   "en": "Look, I'll be honest and just say what I see. To me, this girl looks like Lulu-chan.",
    "layout": [
     [
      1,
@@ -2233,7 +2233,7 @@
    "scene": "#SS_46",
    "speaker": "パティ",
    "jp": "なあんだ。ルルちゃん双子だった\nのね？",
-   "en": "",
+   "en": "Oh, is that all? You had a twin, huh, Lulu-chan?",
    "layout": [
     [
      1,
@@ -2258,7 +2258,7 @@
    "scene": "#SS_46",
    "speaker": "ルル",
    "jp": "いえ、私ひとりっ子ですから。",
-   "en": "",
+   "en": "No, I'm an only child.",
    "layout": [
     [
      1,
@@ -2283,7 +2283,7 @@
    "scene": "#SS_46",
    "speaker": "謎少女",
    "jp": "……",
-   "en": "",
+   "en": "...",
    "layout": [
     [
      1,
@@ -2308,7 +2308,7 @@
    "scene": "#SS_46",
    "speaker": "レシオン",
    "jp": "随分おびえてるな。",
-   "en": "",
+   "en": "She's really frightened.",
    "layout": [
     [
      1,
@@ -2333,7 +2333,7 @@
    "scene": "#SS_46",
    "speaker": "シルファーナ",
    "jp": "怖がらなくていいのよ。あなたの\nお名前、聞かせてくれる？",
-   "en": "",
+   "en": "You don't have to be afraid. Won't you tell me your name?",
    "layout": [
     [
      1,
@@ -2358,7 +2358,7 @@
    "scene": "#SS_46",
    "speaker": "謎少女",
    "jp": "え、あの……ルルル・ルアル・\nラール・レルミネル……",
-   "en": "",
+   "en": "Oh, um... Lululu Lual Lahl Relminel...",
    "layout": [
     [
      1,
@@ -2383,7 +2383,7 @@
    "scene": "#SS_46",
    "speaker": "セシル",
    "jp": "ルルちゃんのフルネームってなん\nだっけ。",
-   "en": "",
+   "en": "What was Lulu-chan's full name again?",
    "layout": [
     [
      1,
@@ -2408,7 +2408,7 @@
    "scene": "#SS_46",
    "speaker": "ルル",
    "jp": "ルルル・ルアル・ラール・\nレルミネルです。",
-   "en": "",
+   "en": "It's Lululu Lual Lahl Relminel.",
    "layout": [
     [
      1,
@@ -2433,7 +2433,7 @@
    "scene": "#SS_46",
    "speaker": "パティ",
    "jp": "んー？　あ、そうか。それじゃ、\nルルちゃんって二人いるのね。",
-   "en": "",
+   "en": "Hmmm? Oh, I get it. So there's two Lulu-chans, then!",
    "layout": [
     [
      1,
@@ -2458,7 +2458,7 @@
    "scene": "#SS_46",
    "speaker": "セシル",
    "jp": "パティ！　少しはこの事態を\n不思議だと思ってよ。",
-   "en": "",
+   "en": "Patty! Could you at least find this a little bit strange?",
    "layout": [
     [
      1,
@@ -2483,7 +2483,7 @@
    "scene": "#SS_46",
    "speaker": "パティ",
    "jp": "そりゃ不思議だと思うけどー。",
-   "en": "",
+   "en": "Well, sure I think it's strange, buuut...",
    "layout": [
     [
      1,
@@ -2508,7 +2508,7 @@
    "scene": "#SS_46",
    "speaker": "アリシア",
    "jp": "ルルちゃん。何か分からないの？",
-   "en": "",
+   "en": "Lulu-chan, can't you tell us anything?",
    "layout": [
     [
      1,
@@ -2533,7 +2533,7 @@
    "scene": "#SS_46",
    "speaker": "ルル",
    "jp": "ええと……何だかまた良く分から\nなくなっちゃいましたあ。へろー。",
-   "en": "",
+   "en": "Um... I think I'm all mixed up again... Fwehhh...",
    "layout": [
     [
      1,
@@ -2558,7 +2558,7 @@
    "scene": "#SS_46",
    "speaker": "セシル",
    "jp": "普通のルルちゃんに戻っちゃった\nみたいねー。へろろろー。",
-   "en": "",
+   "en": "Looks like she's back to just plain Lulu-chan. Fwehwehhh...",
    "layout": [
     [
      1,
@@ -2583,7 +2583,7 @@
    "scene": "#SS_46",
    "speaker": "謎少女",
    "jp": "……？",
-   "en": "",
+   "en": "...?",
    "layout": [
     [
      1,
@@ -2608,7 +2608,7 @@
    "scene": "#SS_46",
    "speaker": "レシオン",
    "jp": "（何だか良く分からないけど、とも\nかくルルちゃんは二人になった）",
-   "en": "",
+   "en": "(I didn't really get it, but anyway, now there were two Lulu-chans.)",
    "layout": [
     [
      0,
@@ -2633,7 +2633,7 @@
    "scene": "#SS_46",
    "speaker": "レシオン",
    "jp": "（仕方がなく、俺たちは髪飾りの色\nで区別することにし、）",
-   "en": "",
+   "en": "(We had no choice but to tell them apart by the color of their hair ornaments,)",
    "layout": [
     [
      0,
@@ -2658,7 +2658,7 @@
    "scene": "#SS_46",
    "speaker": "レシオン",
    "jp": "（新しいルルちゃんの方はルルル\nちゃんと呼ぶ事にした）",
-   "en": "",
+   "en": "(and we decided to call the new Lulu-chan 'Lululu-chan'.)",
    "layout": [
     [
      0,
@@ -2683,7 +2683,7 @@
    "scene": "#SS_46",
    "speaker": "レシオン",
    "jp": "（ルルルちゃんはルルちゃんと同じ\nように、箱船のことは何でも知って\nいるようだった）",
-   "en": "",
+   "en": "(Just like Lulu-chan, Lululu-chan seemed to know everything about the ark.)",
    "layout": [
     [
      0,
@@ -2708,7 +2708,7 @@
    "scene": "#SS_46",
    "speaker": "レシオン",
    "jp": "（そのことは、５千年以上眠ってい\nた箱船の出航準備をしなければなら\nない俺たちにとっては、）",
-   "en": "",
+   "en": "(We had to get an ark ready to sail after it had slept for over 5,000 years,)",
    "layout": [
     [
      0,
@@ -2733,7 +2733,7 @@
    "scene": "#SS_46",
    "speaker": "レシオン",
    "jp": "（大変な助けになった）",
-   "en": "",
+   "en": "(so that was a huge help.)",
    "layout": [
     [
      0,
@@ -2758,7 +2758,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "（箱船の機構にも詳しいルルちゃん\nの助けを借り、ようやく箱船の\nチェックが完了した）",
-   "en": "",
+   "en": "(With help from Lulu-chan, who knows how the ark works too, we finally got it all checked.)",
    "layout": [
     [
      0,
@@ -2783,7 +2783,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "みんな、重大な報告があるんだ。\n聞いてほしい。",
-   "en": "",
+   "en": "Everyone, I've got something serious to report. I want you to listen.",
    "layout": [
     [
      1,
@@ -2808,7 +2808,7 @@
    "scene": "#SS_47",
    "speaker": "パティ",
    "jp": "え？　何よーそんな言い方される\nと緊張するなー。",
-   "en": "",
+   "en": "Huh? What is it? You're making me nervous, saying it like thaaat.",
    "layout": [
     [
      1,
@@ -2833,7 +2833,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "ルルちゃんによると、この箱船は\nエンジンが完全ではないらしいん\nだ。",
-   "en": "",
+   "en": "According to Lulu-chan, this ark's engines aren't in perfect shape.",
    "layout": [
     [
      1,
@@ -2858,7 +2858,7 @@
    "scene": "#SS_47",
    "speaker": "セシル",
    "jp": "壊れてるってこと？",
-   "en": "",
+   "en": "You mean they're broken?",
    "layout": [
     [
      1,
@@ -2883,7 +2883,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "そうだ。７基あるエンジンのう\nち、完全なのは４基。",
-   "en": "",
+   "en": "That's right. Of its seven engines, only four are fully working.",
    "layout": [
     [
      1,
@@ -2908,7 +2908,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "飛空艇からかなりの部品を流用し\nたけど、ベルガにわたるのはかなり\n厳しいらしい。",
-   "en": "",
+   "en": "We used a lot of parts from the airship, but getting to Belga still looks really tough.",
    "layout": [
     [
      1,
@@ -2933,7 +2933,7 @@
    "scene": "#SS_47",
    "speaker": "セシル",
    "jp": "行けることは行けるの？",
-   "en": "",
+   "en": "But it can get there, right?",
    "layout": [
     [
      1,
@@ -2958,7 +2958,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "ベルガが最接近した状態で、ノン\nストップでエンジンをふかせば、\n何とかなるらしい。",
-   "en": "",
+   "en": "If we run the engines nonstop when Belga's at its closest, we should just make it.",
    "layout": [
     [
      1,
@@ -2983,7 +2983,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "そうだよね、ルルちゃん。",
-   "en": "",
+   "en": "Isn't that right, Lulu-chan?",
    "layout": [
     [
      1,
@@ -3008,7 +3008,7 @@
    "scene": "#SS_47",
    "speaker": "ルル",
    "jp": "ええ、大丈夫です。多分……",
-   "en": "",
+   "en": "Yes, it'll be all right. Probably...",
    "layout": [
     [
      1,
@@ -3033,7 +3033,7 @@
    "scene": "#SS_47",
    "speaker": "ルルル",
    "jp": "そうですね。大丈夫だと思いま\nす。",
-   "en": "",
+   "en": "Yes. I think it will be all right.",
    "layout": [
     [
      1,
@@ -3058,7 +3058,7 @@
    "scene": "#SS_47",
    "speaker": "アリシア",
    "jp": "まあ、やってみなくちゃ分からな\nいんだから。",
-   "en": "",
+   "en": "Well, we won't know until we try.",
    "layout": [
     [
      1,
@@ -3083,7 +3083,7 @@
    "scene": "#SS_47",
    "speaker": "シルファーナ",
    "jp": "あの、ネリーさんは前の船に置い\nていくの？　もう飛べないと思うん\nだけど……",
-   "en": "",
+   "en": "Um, are you leaving Nelly-san on the old ship? I don't think it can fly anymore...",
    "layout": [
     [
      1,
@@ -3108,7 +3108,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "ああ、もちろん連れていくよ。",
-   "en": "",
+   "en": "Oh, we're taking her with us, of course.",
    "layout": [
     [
      1,
@@ -3133,7 +3133,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "ちょっと頼り無いけど、大切な\n仲間だからね。",
-   "en": "",
+   "en": "She's not the most reliable, but she's one of us, and she matters.",
    "layout": [
     [
      1,
@@ -3158,7 +3158,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "それに、この船の賢者はもう駄目\nになってたらしい。",
-   "en": "",
+   "en": "Besides, it seems this ship's own Sage is beyond saving.",
    "layout": [
     [
      1,
@@ -3183,7 +3183,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "ルルちゃん。ネリーを取り付けて\nくれ。",
-   "en": "",
+   "en": "Lulu-chan, hook Nelly up, please.",
    "layout": [
     [
      1,
@@ -3208,7 +3208,7 @@
    "scene": "#SS_47",
    "speaker": "ルル",
    "jp": "あ、はい。ルルルさん。そこ、\nつないでください。",
-   "en": "",
+   "en": "Oh, yes. Lululu-san, please connect that part there.",
    "layout": [
     [
      1,
@@ -3233,7 +3233,7 @@
    "scene": "#SS_47",
    "speaker": "ルルル",
    "jp": "はい、分かりました。",
-   "en": "",
+   "en": "Yes, understood.",
    "layout": [
     [
      1,
@@ -3258,7 +3258,7 @@
    "scene": "#SS_47",
    "speaker": "ネリー",
    "jp": "……ひどいですよ、リーダー。\nネリーさんを置いていっちゃったの\nかと思いましたよー。",
-   "en": "",
+   "en": "...That's so mean, Leader! Nelly-san thought you'd gone and left her behiiind!",
    "layout": [
     [
      1,
@@ -3283,7 +3283,7 @@
    "scene": "#SS_47",
    "speaker": "ネリー",
    "jp": "みなさーーん、御無沙汰してまー\nす。ネリーさんですよー。",
-   "en": "",
+   "en": "Everybodyyy, long time no see! Nelly-san is heeere!",
    "layout": [
     [
      1,
@@ -3308,7 +3308,7 @@
    "scene": "#SS_47",
    "speaker": "ネリー",
    "jp": "再び、よろしくお願いしまーす。",
-   "en": "",
+   "en": "Once again, veeery pleased to be working with you!",
    "layout": [
     [
      1,
@@ -3333,7 +3333,7 @@
    "scene": "#SS_47",
    "speaker": "チロル",
    "jp": "はいはいよろしく。",
-   "en": "",
+   "en": "Yeah, yeah, nice to see you too.",
    "layout": [
     [
      1,
@@ -3358,7 +3358,7 @@
    "scene": "#SS_47",
    "speaker": "パティ",
    "jp": "あ、船が変わったら、お兄様、\nパティたちのことわかんないね。",
-   "en": "",
+   "en": "Oh! Now that we've switched ships, my brother won't know it's Patty and the gang!",
    "layout": [
     [
      1,
@@ -3383,7 +3383,7 @@
    "scene": "#SS_47",
    "speaker": "セシル",
    "jp": "そう言えば、シルファがさらわれ\nたあたりから、連絡が取れてないよ\nね。",
-   "en": "",
+   "en": "Come to think of it, we haven't been able to reach him since Silfa was kidnapped.",
    "layout": [
     [
      1,
@@ -3408,7 +3408,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "ああ、フィレネスに妨害されてい\nると見て間違いないだろう。どうに\nかして連絡とらないと……",
-   "en": "",
+   "en": "Yeah, Philenes must be jamming us. We've got to reach the Commander somehow...",
    "layout": [
     [
      1,
@@ -3433,7 +3433,7 @@
    "scene": "#SS_47",
    "speaker": "ルル",
    "jp": "えっと……できますけど。",
-   "en": "",
+   "en": "Um... we can do that, though.",
    "layout": [
     [
      1,
@@ -3458,7 +3458,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "ええっ！？",
-   "en": "",
+   "en": "What!?",
    "layout": [
     [
      1,
@@ -3483,7 +3483,7 @@
    "scene": "#SS_47",
    "speaker": "ルルル",
    "jp": "音だけでいいのなら、この箱船の\n機構に超指向性の通信手段がありま\nすから、",
-   "en": "",
+   "en": "If audio's enough, the ark has a highly directional transmitter,",
    "layout": [
     [
      1,
@@ -3508,7 +3508,7 @@
    "scene": "#SS_47",
    "speaker": "ルルル",
    "jp": "正確な定点が分かれば……",
-   "en": "",
+   "en": "so as long as we know the exact coordinates...",
    "layout": [
     [
      1,
@@ -3533,7 +3533,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "ま、まあ細かいことは任せるよ。\n現状とシルファが無事なことだけで\nも伝えられればいいから。",
-   "en": "",
+   "en": "W-well, I'll leave the details to you. Just tell him how things are, and that Silfa's safe.",
    "layout": [
     [
      1,
@@ -3558,7 +3558,7 @@
    "scene": "#SS_47",
    "speaker": "セシル",
    "jp": "さ、問題がすべて解決したところ\nで、まずはどこに行くの。",
-   "en": "",
+   "en": "So, now that all our problems are solved, where are we going first?",
    "layout": [
     [
      1,
@@ -3583,7 +3583,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "ガラリエルだ。",
-   "en": "",
+   "en": "Galariel.",
    "layout": [
     [
      1,
@@ -3608,7 +3608,7 @@
    "scene": "#SS_47",
    "speaker": "パティ",
    "jp": "えー！？　何だか怖いなー。",
-   "en": "",
+   "en": "Whaaat!? That's kinda scary.",
    "layout": [
     [
      1,
@@ -3633,7 +3633,7 @@
    "scene": "#SS_47",
    "speaker": "アリシア",
    "jp": "ガラリエルが『呪われた地』だっ\nていうのは迷信よ。",
-   "en": "",
+   "en": "It's mere superstition that Galariel is a 'cursed land'.",
    "layout": [
     [
      1,
@@ -3658,7 +3658,7 @@
    "scene": "#SS_47",
    "speaker": "アリシア",
    "jp": "ベルガードにとっては、地上での\n聖地なんだから。",
-   "en": "",
+   "en": "To Belgards, it's our holy land here on Cera, after all.",
    "layout": [
     [
      1,
@@ -3683,7 +3683,7 @@
    "scene": "#SS_47",
    "speaker": "チロル",
    "jp": "ちょっ、ちょっと待って。何だっ\nてガラリエルに……まさか？",
-   "en": "",
+   "en": "W-wait, wait a second. Why Galariel, of all places... Don't tell me...?",
    "layout": [
     [
      1,
@@ -3708,7 +3708,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "ルルちゃんによれば、あそこに\nあるガラサバ遺跡は、箱船で宇宙に\n飛び立つための発着場らしいんだ。",
-   "en": "",
+   "en": "Lulu-chan says the Galasava ruins there are a launch site for flying arks into space.",
    "layout": [
     [
      1,
@@ -3733,7 +3733,7 @@
    "scene": "#SS_47",
    "speaker": "チロル",
    "jp": "ええええーっ！　そんなあああ！",
-   "en": "",
+   "en": "Whaaat!? Oh, nooo!",
    "layout": [
     [
      1,
@@ -3758,7 +3758,7 @@
    "scene": "#SS_47",
    "speaker": "シルファーナ",
    "jp": "ど、どうしたんですか？",
-   "en": "",
+   "en": "Wh-what's the matter?",
    "layout": [
     [
      1,
@@ -3783,7 +3783,7 @@
    "scene": "#SS_47",
    "speaker": "チロル",
    "jp": "そんなああ、あたしの、あたしの\n仮説があああ！",
-   "en": "",
+   "en": "Oh, nooo! My theory! My theoryyy!",
    "layout": [
     [
      1,
@@ -3808,7 +3808,7 @@
    "scene": "#SS_47",
    "speaker": "チロル",
    "jp": "ルルちゃん、嘘だといってえ！\nあそこは王家の墓だと言ってええ！",
-   "en": "",
+   "en": "Lulu-chan, tell me it's a liiie! Tell me it's a royal family's tooomb!",
    "layout": [
     [
      1,
@@ -3833,7 +3833,7 @@
    "scene": "#SS_47",
    "speaker": "ルル",
    "jp": "あの……ごめんなさい。",
-   "en": "",
+   "en": "Um... I'm sorry.",
    "layout": [
     [
      1,
@@ -3858,7 +3858,7 @@
    "scene": "#SS_47",
    "speaker": "チロル",
    "jp": "それじゃ、ルルルちゃん、あなた\nなら言ってくれるわよね！",
-   "en": "",
+   "en": "Then Lululu-chan, you'll say it for me, won't you!?",
    "layout": [
     [
      1,
@@ -3883,7 +3883,7 @@
    "scene": "#SS_47",
    "speaker": "ルルル",
    "jp": "すみません……",
-   "en": "",
+   "en": "I'm sorry...",
    "layout": [
     [
      1,
@@ -3908,7 +3908,7 @@
    "scene": "#SS_47",
    "speaker": "シルファーナ",
    "jp": "チロルさん、元気を出して……\n希望を失ったら、人はお終いです。",
-   "en": "",
+   "en": "Tirol-san, please cheer up... Once people lose hope, it's all over for them.",
    "layout": [
     [
      1,
@@ -3933,7 +3933,7 @@
    "scene": "#SS_47",
    "speaker": "パティ",
    "jp": "大丈夫だって。お姉さんは３歩\n歩けば立ち直るんだから。",
-   "en": "",
+   "en": "It's fine. Big Sis only has to walk three steps and she's over it.",
    "layout": [
     [
      1,
@@ -3958,7 +3958,7 @@
    "scene": "#SS_47",
    "speaker": "チロル",
    "jp": "あ、あたしの仮説ううう……",
-   "en": "",
+   "en": "M-my theoryyy...",
    "layout": [
     [
      1,
@@ -3983,7 +3983,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "（こうしてエルセリオ文明時代の船\nを手に入れた俺たちは、ベルガへと\n飛び立つため、）",
-   "en": "",
+   "en": "(So we had ourselves a ship from the Elserio civilization. To take off for Belga in it,)",
    "layout": [
     [
      0,
@@ -4008,7 +4008,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "（発着場のあるというガラリエルへ\n向かうことになった）",
-   "en": "",
+   "en": "(we'd head for Galariel, where the launch site was said to be.)",
    "layout": [
     [
      0,
@@ -4033,7 +4033,7 @@
    "scene": "#SS_47",
    "speaker": "レシオン",
    "jp": "ネリー、準備はいいか？\n箱船『エルセリオン』発進！",
-   "en": "",
+   "en": "Nelly, are you ready? Ark 'Elserion', take off!",
    "layout": [
     [
      1,
@@ -4058,7 +4058,7 @@
    "scene": "#SS_48",
    "speaker": "レシオン",
    "jp": "（ガラリエルには『闇の塔』と呼ば\nれるガラサバ高地がある）",
-   "en": "",
+   "en": "(In Galariel lie the Galasava Heights, known as the 'Dark Tower'.)",
    "layout": [
     [
      0,
@@ -4083,7 +4083,7 @@
    "scene": "#SS_48",
    "speaker": "レシオン",
    "jp": "（周囲を垂直の絶壁で囲まれ、それ\nこそベルガに届かんばかりに空に\nそびえる陸の孤島だ）",
-   "en": "",
+   "en": "(It's an island on dry land, ringed by sheer cliffs that soar as if to touch Belga itself.)",
    "layout": [
     [
      0,
@@ -4108,7 +4108,7 @@
    "scene": "#SS_48",
    "speaker": "レシオン",
    "jp": "（そして、その中央に位置するのが\n悪名高いガラサバ遺跡）",
-   "en": "",
+   "en": "(And at its center stand the infamous Galasava ruins.)",
    "layout": [
     [
      0,
@@ -4133,7 +4133,7 @@
    "scene": "#SS_48",
    "speaker": "レシオン",
    "jp": "（しかし、あくまでも悪名高いのは\nセラードにとっての話で）",
-   "en": "",
+   "en": "(But they're only infamous as far as Cerards are concerned.)",
    "layout": [
     [
      0,
@@ -4158,7 +4158,7 @@
    "scene": "#SS_48",
    "speaker": "レシオン",
    "jp": "（ベルガードにとっては、死者の魂\nがベルガに向かって旅立つ場所とさ\nれる、）",
-   "en": "",
+   "en": "(To Belgards, it's where the souls of the dead are said to set out for Belga.)",
    "layout": [
     [
      0,
@@ -4183,7 +4183,7 @@
    "scene": "#SS_48",
    "speaker": "レシオン",
    "jp": "（地上における最大の聖地である）",
-   "en": "",
+   "en": "(It's the holiest place on Cera.)",
    "layout": [
     [
      0,
@@ -4208,7 +4208,7 @@
    "scene": "#SS_48",
    "speaker": "レシオン",
    "jp": "（ともあれ、カーサ教徒にとって\nは、ここガラリエルを聖地として\n住み着くベルガードたちは、）",
-   "en": "",
+   "en": "(But to Carsa believers, the Belgards who settled here in Galariel, their holy land,)",
    "layout": [
     [
      0,
@@ -4233,7 +4233,7 @@
    "scene": "#SS_48",
    "speaker": "レシオン",
    "jp": "（そのカーサ神殿の周囲をも占拠し\n冒とくしていることになるのだ）",
-   "en": "",
+   "en": "(have also seized the land around the Carsa temple there, and are defiling it.)",
    "layout": [
     [
      0,
@@ -4258,7 +4258,7 @@
    "scene": "#SS_48",
    "speaker": "レシオン",
    "jp": "（全てとは言わないが、セラードと\nベルガードの対立の原因のかなりの\nの部分が）",
-   "en": "",
+   "en": "(I won't say all of it, but a good part of the conflict between Cerards and Belgards)",
    "layout": [
     [
      0,
@@ -4283,7 +4283,7 @@
    "scene": "#SS_48",
    "speaker": "レシオン",
    "jp": "（ここガラリエルにある遺跡から、\n生まれているのだ）",
-   "en": "",
+   "en": "(comes from the ruins here in Galariel.)",
    "layout": [
     [
      0,
@@ -4308,7 +4308,7 @@
    "scene": "#SS_49",
    "speaker": "レシオン",
    "jp": "（ガラサバに到着した俺たちは、\nしばらく辺りを巡回した）",
-   "en": "",
+   "en": "(When we got to Galasava, we circled the area for a while.)",
    "layout": [
     [
      0,
@@ -4333,7 +4333,7 @@
    "scene": "#SS_49",
    "speaker": "レシオン",
    "jp": "（気のせいか、ガラサバに着いてか\nら、チロルさんの様子がおかしい）",
-   "en": "",
+   "en": "(Maybe it's just me, but Tirol-san's been acting strange ever since we got to Galasava.)",
    "layout": [
     [
      0,
@@ -4358,7 +4358,7 @@
    "scene": "#SS_49",
    "speaker": "ルル",
    "jp": "チロルさん、どうしたんですか。",
-   "en": "",
+   "en": "Tirol-san, is something the matter?",
    "layout": [
     [
      1,
@@ -4383,7 +4383,7 @@
    "scene": "#SS_49",
    "speaker": "チロル",
    "jp": "ねえ、みんな聞いて。人生って\n素晴らしい……生きるってなんて\n尊い事なんだろうって思わない？",
-   "en": "",
+   "en": "Say, everybody, listen. Life is wonderful... Don't you think being alive is so precious?",
    "layout": [
     [
      1,
@@ -4408,7 +4408,7 @@
    "scene": "#SS_49",
    "speaker": "レシオン",
    "jp": "人格いつもと違ってますよ。",
-   "en": "",
+   "en": "You're like a completely different person, Tirol-san.",
    "layout": [
     [
      1,
@@ -4433,7 +4433,7 @@
    "scene": "#SS_49",
    "speaker": "セシル",
    "jp": "『闇の塔』を見て感激したって事\nなんでしょ。全くチロルさんにとっ\nてはおいしすぎる旅よね。",
-   "en": "",
+   "en": "The 'Dark Tower' moved you, right? Honestly, this trip's one big treat for you, Tirol-san.",
    "layout": [
     [
      1,
@@ -4458,7 +4458,7 @@
    "scene": "#SS_49",
    "speaker": "チロル",
    "jp": "だって……だってこれは、自然の\n作りたもうた奇跡よ。",
-   "en": "",
+   "en": "But... but this is a miracle wrought by nature itself!",
    "layout": [
     [
      1,
@@ -4483,7 +4483,7 @@
    "scene": "#SS_49",
    "speaker": "チロル",
    "jp": "ああ、まさかこの目でガラサバを\n見れるなんてっ！",
-   "en": "",
+   "en": "Ahhh, to think I'd get to see Galasava with my own eyes!",
    "layout": [
     [
      1,
@@ -4508,7 +4508,7 @@
    "scene": "#SS_49",
    "speaker": "アリシア",
    "jp": "確かに、セラードがここに足を\n踏み入れるなんて、普通は考えら\nれないもの。",
-   "en": "",
+   "en": "True. Normally it would be unthinkable for a Cerard to set foot here.",
    "layout": [
     [
      1,
@@ -4533,7 +4533,7 @@
    "scene": "#SS_49",
    "speaker": "ルル",
    "jp": "そういえばここ、アリシアさんの\n故郷なんですよね。",
-   "en": "",
+   "en": "Come to think of it, isn't this where Alicia-san's from?",
    "layout": [
     [
      1,
@@ -4558,7 +4558,7 @@
    "scene": "#SS_49",
    "speaker": "レシオン",
    "jp": "ああ、その村に立ち寄ってから、\nガラリエルに船を泊めるつもりなん\nだ。",
-   "en": "",
+   "en": "Yeah. I want to stop by her village, then dock the ship in Galariel.",
    "layout": [
     [
      1,
@@ -4583,7 +4583,7 @@
    "scene": "#SS_49",
    "speaker": "パティ",
    "jp": "石投げられないかなー。",
-   "en": "",
+   "en": "They won't throw rocks at us, will theyyy?",
    "layout": [
     [
      1,
@@ -4608,7 +4608,7 @@
    "scene": "#SS_49",
    "speaker": "レシオン",
    "jp": "まあ、その時はすぐに退散して、\nガラリエルに移動すればいいんだ。",
-   "en": "",
+   "en": "Well, if they do, we just clear out right away and move on to Galariel.",
    "layout": [
     [
      1,
@@ -4633,7 +4633,7 @@
    "scene": "#SS_49",
    "speaker": "レシオン",
    "jp": "『闇の日』までにここに戻ってく\nればいいんだから。",
-   "en": "",
+   "en": "As long as we're back here by the 'Dark Day', we're fine.",
    "layout": [
     [
      1,
@@ -4658,7 +4658,7 @@
    "scene": "#SS_49",
    "speaker": "ネリー",
    "jp": "リーダー。そろそろ停泊してくだ\nさーい。ネリーさん疲れましたー。",
-   "en": "",
+   "en": "Leader, please dock the ship sooon! Nelly-san is tiiired!",
    "layout": [
     [
      1,
@@ -4683,7 +4683,7 @@
    "scene": "#SS_49",
    "speaker": "プルプル",
    "jp": "プルルー……",
-   "en": "",
+   "en": "Wobbble...",
    "layout": [
     [
      1,
@@ -4708,7 +4708,7 @@
    "scene": "#SS_49",
    "speaker": "レシオン",
    "jp": "ネリー、もう少し我慢してくれ。\nプルプルもな。",
-   "en": "",
+   "en": "Nelly, hang in there a little longer. You too, Wobbles.",
    "layout": [
     [
      1,
@@ -4733,7 +4733,7 @@
    "scene": "#SS_49",
    "speaker": "レシオン",
    "jp": "（賢者ユニットの強引な取り付けの\nためか、どうもネリーが本調子をだ\nせないようだ）",
-   "en": "",
+   "en": "(Maybe because we forced the Sage unit into place, Nelly doesn't seem to be at her best.)",
    "layout": [
     [
      0,
@@ -4758,7 +4758,7 @@
    "scene": "#SS_49",
    "speaker": "レシオン",
    "jp": "（そのせいで、今の箱船の速力は、\n前の飛空挺よりも格段に遅くなって\nいる）",
-   "en": "",
+   "en": "(Because of that, the ark's now far slower than our old airship.)",
    "layout": [
     [
      0,
@@ -4783,7 +4783,7 @@
    "scene": "#SS_49",
    "speaker": "レシオン",
    "jp": "（一刻をあらそう状況なのだが、こ\nればかりはネリーが今の環境に慣れ\nるまで我慢するしかないだろう）",
-   "en": "",
+   "en": "(Every moment counts, but we'll just have to bear with it until Nelly gets used to things.)",
    "layout": [
     [
      0,
@@ -4808,7 +4808,7 @@
    "scene": "#SS_50",
    "speaker": "レシオン",
    "jp": "（ガラリエルに戻った俺たちは、\n野外パーティーをすることにした）",
-   "en": "",
+   "en": "(Back in Galariel, we decided to have an outdoor party.)",
    "layout": [
     [
      0,
@@ -4833,7 +4833,7 @@
    "scene": "#SS_50",
    "speaker": "レシオン",
    "jp": "（途中、立ち寄った村の人々は、\n俺たちを暖かく迎えてくれた）",
-   "en": "",
+   "en": "(The people of the village we stopped at on the way gave us a warm welcome.)",
    "layout": [
     [
      0,
@@ -4858,7 +4858,7 @@
    "scene": "#SS_50",
    "speaker": "レシオン",
    "jp": "（しかも俺たちの夕食用にと、羊を\n提供してくれた。さっそくみんなで\n食べるとしよう）",
-   "en": "",
+   "en": "(They even gave us a sheep for our supper. Time for everybody to dig in.)",
    "layout": [
     [
      0,
@@ -4883,7 +4883,7 @@
    "scene": "#SS_50",
    "speaker": "チロル",
    "jp": "凄いわねー羊１頭まるごとくれる\nなんて、村長さん太っ腹よねー。",
-   "en": "",
+   "en": "Wow, they gave us a whole sheep! That village chief's one generous guy.",
    "layout": [
     [
      1,
@@ -4908,7 +4908,7 @@
    "scene": "#SS_50",
    "speaker": "レシオン",
    "jp": "ルルちゃん、ルルルちゃん、肉、\nもう１つ焼こうか。",
-   "en": "",
+   "en": "Lulu-chan, Lululu-chan, shall I grill you another piece of meat?",
    "layout": [
     [
      1,
@@ -4933,7 +4933,7 @@
    "scene": "#SS_50",
    "speaker": "ルル",
    "jp": "あ、お願いします。ミディアム・\nレアにして下さい。",
-   "en": "",
+   "en": "Oh, yes, please. Could you make it medium rare?",
    "layout": [
     [
      1,
@@ -4958,7 +4958,7 @@
    "scene": "#SS_50",
    "speaker": "ルルル",
    "jp": "私もミディアム・レアでお願いし\nます。",
-   "en": "",
+   "en": "Medium rare for me as well, please.",
    "layout": [
     [
      1,
@@ -4983,7 +4983,7 @@
    "scene": "#SS_50",
    "speaker": "シルファーナ",
    "jp": "でも本当に村の人たち、親切ね。",
-   "en": "",
+   "en": "The villagers really are kind, though, aren't they?",
    "layout": [
     [
      1,
@@ -5008,7 +5008,7 @@
    "scene": "#SS_50",
    "speaker": "パティ",
    "jp": "そうだ。アリシアさんごめんね。\nパティ、ベルガードは悪い人たち\nだって思ってたんだ。",
-   "en": "",
+   "en": "Oh, yeah. Sorry, Alicia-san. Patty used to think Belgards were bad people.",
    "layout": [
     [
      1,
@@ -5033,7 +5033,7 @@
    "scene": "#SS_50",
    "speaker": "アリシア",
    "jp": "そうよ。ベルガードで悪い人は、\n私だけだもの。",
-   "en": "",
+   "en": "That's right. I'm the only Belgard who's a very bad person.",
    "layout": [
     [
      1,
@@ -5058,7 +5058,7 @@
    "scene": "#SS_50",
    "speaker": "チロル",
    "jp": "また言ってる。",
-   "en": "",
+   "en": "There she goes again.",
    "layout": [
     [
      1,
@@ -5083,7 +5083,7 @@
    "scene": "#SS_50",
    "speaker": "レシオン",
    "jp": "俺たちのやってることを理解して\nくれてるんだ。",
-   "en": "",
+   "en": "They understand what we're trying to do.",
    "layout": [
     [
      1,
@@ -5108,7 +5108,7 @@
    "scene": "#SS_50",
    "speaker": "レシオン",
    "jp": "『死』を滅ぼせば、セラードの\nベルガードに対する憎しみの芽を\n絶つ第一歩につながるから。",
-   "en": "",
+   "en": "Destroying 'Death' is the first step toward rooting out Cerards' hatred of Belgards.",
    "layout": [
     [
      1,
@@ -5133,7 +5133,7 @@
    "scene": "#SS_50",
    "speaker": "セシル",
    "jp": "私ね、子供のころ、ラゲールに\n住むベルガードはみんなベルガ教\nを信じてるのかと思ってた。",
-   "en": "",
+   "en": "You know, as a kid, I thought all the Belgards in Laguerre were Belga believers.",
    "layout": [
     [
      1,
@@ -5158,7 +5158,7 @@
    "scene": "#SS_50",
    "speaker": "アリシア",
    "jp": "それはとんでもない誤解よ。いま\nどき邪神信仰なんてやってる人間は\nいないわ。",
-   "en": "",
+   "en": "That's a terrible misunderstanding. No one worships an evil god these days.",
    "layout": [
     [
      1,
@@ -5183,7 +5183,7 @@
    "scene": "#SS_50",
    "speaker": "チロル",
    "jp": "ベルガードにとって、ガラサバ\n遺跡はあくまでも民族の象徴なの。",
-   "en": "",
+   "en": "To Belgards, the Galasava ruins are a symbol of their people, and that's all.",
    "layout": [
     [
      1,
@@ -5208,7 +5208,7 @@
    "scene": "#SS_50",
    "speaker": "チロル",
    "jp": "ベルガ教の神殿みたいに言われて\nるけど、それは真聖教会が故意に\n流したのよ。",
-   "en": "",
+   "en": "People call it a temple of the Belga faith, but the True Holy Church spread that on purpose.",
    "layout": [
     [
      1,
@@ -5233,7 +5233,7 @@
    "scene": "#SS_50",
    "speaker": "シルファーナ",
    "jp": "故意に……",
-   "en": "",
+   "en": "On purpose...",
    "layout": [
     [
      1,
@@ -5258,7 +5258,7 @@
    "scene": "#SS_50",
    "speaker": "チロル",
    "jp": "私はそう思ってる。ここにいる\nベルガードたちもほとんどカーサ\n教徒なのよ。",
-   "en": "",
+   "en": "That's what I think. Even the Belgards here are nearly all Carsa believers.",
    "layout": [
     [
      1,
@@ -5283,7 +5283,7 @@
    "scene": "#SS_50",
    "speaker": "アリシア",
    "jp": "そう。私も一応カーサ教徒よ。",
-   "en": "",
+   "en": "Yes. I'm a Carsa believer myself, more or less.",
    "layout": [
     [
      1,
@@ -5308,7 +5308,7 @@
    "scene": "#SS_50",
    "speaker": "セシル",
    "jp": "ええっ、そうなの？　何で最初に\n言ってくれなかったの？",
-   "en": "",
+   "en": "What, really? Why didn't you tell us in the first place?",
    "layout": [
     [
      1,
@@ -5333,7 +5333,7 @@
    "scene": "#SS_50",
    "speaker": "アリシア",
    "jp": "言う必要もなかったから言ってな\nかっただけ。私、熱心な信者じゃな\nいし。",
-   "en": "",
+   "en": "There was no need to mention it, so I didn't. I'm hardly devout, either.",
    "layout": [
     [
      1,
@@ -5358,7 +5358,7 @@
    "scene": "#SS_50",
    "speaker": "チロル",
    "jp": "あたしね。実はとんでもない仮説\nもってるの。ベルガ教ってのは、\nもともと存在しなかったって。",
-   "en": "",
+   "en": "You know, I've got this outrageous theory. That there never was a Belga faith at all.",
    "layout": [
     [
      1,
@@ -5383,7 +5383,7 @@
    "scene": "#SS_50",
    "speaker": "レシオン",
    "jp": "まさか……いくらなんでも。",
-   "en": "",
+   "en": "No way... That's going a bit far.",
    "layout": [
     [
      1,
@@ -5408,7 +5408,7 @@
    "scene": "#SS_50",
    "speaker": "チロル",
    "jp": "あら、私と戦うの？　いいわよ、\nかかってきなさい。",
-   "en": "",
+   "en": "Oh, you want to fight me? Fine by me. Come and get me.",
    "layout": [
     [
      1,
@@ -5433,7 +5433,7 @@
    "scene": "#SS_50",
    "speaker": "レシオン",
    "jp": "だって、古い文書にも『ベルガの\n神』っていう記述はいくらでもある\nし。",
-   "en": "",
+   "en": "I mean, old documents are full of references to 'the god of Belga'.",
    "layout": [
     [
      1,
@@ -5458,7 +5458,7 @@
    "scene": "#SS_50",
    "speaker": "レシオン",
    "jp": "俺、これでも結構調べたんです\nよ。",
-   "en": "",
+   "en": "I've looked into it quite a bit myself, you know.",
    "layout": [
     [
      1,
@@ -5483,7 +5483,7 @@
    "scene": "#SS_50",
    "speaker": "チロル",
    "jp": "それじゃね、ベルガ教の信者が、\nこんなに少ないのは何で？",
-   "en": "",
+   "en": "Okay, then why are there so few Belga believers?",
    "layout": [
     [
      1,
@@ -5508,7 +5508,7 @@
    "scene": "#SS_50",
    "speaker": "チロル",
    "jp": "ベルガ教の神殿って、はっきり\n判ったものが一つもないのは何で？",
-   "en": "",
+   "en": "And why isn't there a single temple that definitely belongs to the Belga faith?",
    "layout": [
     [
      1,
@@ -5533,7 +5533,7 @@
    "scene": "#SS_50",
    "speaker": "アリシア",
    "jp": "私もチロルさんの仮説には賛成。",
-   "en": "",
+   "en": "I agree with Tirol-san's theory, too.",
    "layout": [
     [
      1,
@@ -5558,7 +5558,7 @@
    "scene": "#SS_50",
    "speaker": "アリシア",
    "jp": "ベルガ教の神殿とされている物は\n結局後になって全てカーサ教のもの\nだって結論になってるじゃない。",
-   "en": "",
+   "en": "Didn't every supposed temple of the Belga faith turn out to belong to the Carsa faith?",
    "layout": [
     [
      1,
@@ -5583,7 +5583,7 @@
    "scene": "#SS_50",
    "speaker": "セシル",
    "jp": "そうなんだ。うーん今日は勉強に\nなるなー。",
-   "en": "",
+   "en": "Is that right? Hmmm, I'm learning a lot today.",
    "layout": [
     [
      1,
@@ -5608,7 +5608,7 @@
    "scene": "#SS_50",
    "speaker": "アリシア",
    "jp": "私はね、古代のベルガードたちは\n純粋にベルガからセラに移住した\nかっただけだって思ってるの。",
-   "en": "",
+   "en": "I believe the ancient Belgards simply wanted to move from Belga to Cera.",
    "layout": [
     [
      1,
@@ -5633,7 +5633,7 @@
    "scene": "#SS_50",
    "speaker": "アリシア",
    "jp": "たまたまそれに乗じて『死』が\n生まれて王国を滅ぼした……",
-   "en": "",
+   "en": "As it happened, that gave 'Death' a chance to emerge and destroy the kingdom...",
    "layout": [
     [
      1,
@@ -5658,7 +5658,7 @@
    "scene": "#SS_50",
    "speaker": "アリシア",
    "jp": "邪神信仰の元にセラを侵略したっ\nてのは嘘よ…だってベルガードだっ\nて『死』に滅ぼされかけたんだもの",
-   "en": "",
+   "en": "That they invaded Cera for an evil god is a lie...[p]After all, 'Death' very nearly destroyed the Belgards as well.",
    "layout": [
     [
      1,
@@ -5683,7 +5683,7 @@
    "scene": "#SS_50",
    "speaker": "アリシア",
    "jp": "だから、ベルガ教ってのは幻なの\nよ。",
-   "en": "",
+   "en": "So the Belga faith is a phantom.",
    "layout": [
     [
      1,
@@ -5708,7 +5708,7 @@
    "scene": "#SS_50",
    "speaker": "アリシア",
    "jp": "セラの人たちの、ベルガードへの\n憎しみが生み出した幻なの。",
-   "en": "",
+   "en": "A phantom born of the hatred the people of Cera feel for the Belgards.",
    "layout": [
     [
      1,
@@ -5733,7 +5733,7 @@
    "scene": "#SS_50",
    "speaker": "パティ",
    "jp": "でも、それが本当でも、やっぱり\n昔のベルガードには責任あるよ。",
-   "en": "",
+   "en": "But even if that's true, I still think the Belgards back then were responsible.",
    "layout": [
     [
      1,
@@ -5758,7 +5758,7 @@
    "scene": "#SS_50",
    "speaker": "チロル",
    "jp": "まあまあ、やめなさい。せっかく\nの野外パーティーなんだから。",
-   "en": "",
+   "en": "Now, now, that's enough. We're supposed to be having an outdoor party.",
    "layout": [
     [
      1,
@@ -5783,7 +5783,7 @@
    "scene": "#SS_50",
    "speaker": "レシオン",
    "jp": "でも、もしそれが本当なら、歴史\nが根底から引っ繰り返りますね。",
-   "en": "",
+   "en": "But if that's really true, it turns history completely on its head.",
    "layout": [
     [
      1,
@@ -5808,7 +5808,7 @@
    "scene": "#SS_50",
    "speaker": "レシオン",
    "jp": "俺、応援しますよ。チロルさんの\n『ベルガ教でっち上げ説』。",
-   "en": "",
+   "en": "I'm rooting for you, Tirol-san. You and your 'Belga Faith Hoax Theory'.",
    "layout": [
     [
      1,
@@ -5833,7 +5833,7 @@
    "scene": "#SS_50",
    "speaker": "レシオン",
    "jp": "（食事を終えた俺たちは、早めに寝\nることにした）",
-   "en": "",
+   "en": "(Once we'd finished eating, we decided to turn in early.)",
    "layout": [
     [
      0,
@@ -5858,7 +5858,7 @@
    "scene": "#SS_50",
    "speaker": "レシオン",
    "jp": "（明日はガラサバ遺跡の調査だ）",
-   "en": "",
+   "en": "(Tomorrow we survey the Galasava ruins.)",
    "layout": [
     [
      0,
@@ -5883,7 +5883,7 @@
    "scene": "#SS_51",
    "speaker": "レシオン",
    "jp": "（翌日、俺たちは『闇の塔』頂上に\n昇り、ガラサバ遺跡の下見をするこ\nとにした）",
-   "en": "",
+   "en": "(The next day, we climbed to the top of the 'Dark Tower' to look over the Galasava ruins.)",
    "layout": [
     [
      0,
@@ -5908,7 +5908,7 @@
    "scene": "#SS_51",
    "speaker": "レシオン",
    "jp": "（『闇の日』まではまだ間があった\nが、ベルガに渡る方法を確認してお\nく必要があると思ったからだ）",
-   "en": "",
+   "en": "(The 'Dark Day' was still a way off, but I felt we should check how we'd cross to Belga.)",
    "layout": [
     [
      0,
@@ -5933,7 +5933,7 @@
    "scene": "#SS_51",
    "speaker": "チロル",
    "jp": "なるほどねー。ここからベルガに\n出航するってのは、言われてみれば\n説得力あるなー。",
-   "en": "",
+   "en": "I seee. Setting sail for Belga from here... Now that you say it, it does make sense.",
    "layout": [
     [
      1,
@@ -5958,7 +5958,7 @@
    "scene": "#SS_51",
    "speaker": "ルル",
    "jp": "ここにも『闇の天球』があります\nね。",
-   "en": "",
+   "en": "There's a 'Dark Sphere' here too.",
    "layout": [
     [
      1,
@@ -5983,7 +5983,7 @@
    "scene": "#SS_51",
    "speaker": "セシル",
    "jp": "これを壊しちゃうと、ベルガの\n軌道は完全に『大破局』前の状態\nに戻るってこと？",
-   "en": "",
+   "en": "If we break this, does Belga's orbit go all the way back[p]to how it was before the 'Great Catastrophe'?",
    "layout": [
     [
      1,
@@ -6008,7 +6008,7 @@
    "scene": "#SS_51",
    "speaker": "レシオン",
    "jp": "そういうことになるな。",
-   "en": "",
+   "en": "That's about the size of it.",
    "layout": [
     [
      1,
@@ -6033,7 +6033,7 @@
    "scene": "#SS_51",
    "speaker": "シルファーナ",
    "jp": "今となっては、これを破壊なんて\n絶対出来ないわね。",
-   "en": "",
+   "en": "As things stand now, we absolutely can't destroy it.",
    "layout": [
     [
      1,
@@ -6058,7 +6058,7 @@
    "scene": "#SS_51",
    "speaker": "レシオン",
    "jp": "所で、ここには例の『ハルトマン\nの偽書』は無いんですか？",
-   "en": "",
+   "en": "By the way, isn't that 'Hartmann Apocrypha' here?",
    "layout": [
     [
      1,
@@ -6083,7 +6083,7 @@
    "scene": "#SS_51",
    "speaker": "チロル",
    "jp": "うーん。散々ベルガードの学者が\n探したと思うからねー。なんで？",
-   "en": "",
+   "en": "Hmmm. I'd say Belgard scholars have turned this place inside out looking. Why?",
    "layout": [
     [
      1,
@@ -6108,7 +6108,7 @@
    "scene": "#SS_51",
    "speaker": "レシオン",
    "jp": "一体その本、何が書いてあるんだ\nろうって思って。",
-   "en": "",
+   "en": "I was just wondering what's actually written in that book.",
    "layout": [
     [
      1,
@@ -6133,7 +6133,7 @@
    "scene": "#SS_51",
    "speaker": "レシオン",
    "jp": "神を汚す言葉が連ねられてるっ\nて、あくまでも伝説なんでしょ？",
-   "en": "",
+   "en": "But the part about it being page after page of blasphemy is just a legend, right?",
    "layout": [
     [
      1,
@@ -6158,7 +6158,7 @@
    "scene": "#SS_51",
    "speaker": "チロル",
    "jp": "そうなのよ。",
-   "en": "",
+   "en": "That's just it.",
    "layout": [
     [
      1,
@@ -6183,7 +6183,7 @@
    "scene": "#SS_51",
    "speaker": "チロル",
    "jp": "私の仮説としては、",
-   "en": "",
+   "en": "The way my theory goes,",
    "layout": [
     [
      1,
@@ -6208,7 +6208,7 @@
    "scene": "#SS_51",
    "speaker": "チロル",
    "jp": "昨日話した『ベルガ教でっち上げ\n説』の真相の全てがそこに書かれて\nるんじゃないかって。",
-   "en": "",
+   "en": "the whole truth behind yesterday's 'Belga Faith Hoax Theory' is written in there.",
    "layout": [
     [
      1,
@@ -6233,7 +6233,7 @@
    "scene": "#SS_51",
    "speaker": "シルファーナ",
    "jp": "教会はそれを隠すために禁書に…",
-   "en": "",
+   "en": "And to hide it, the Church banned the book...",
    "layout": [
     [
      1,
@@ -6258,7 +6258,7 @@
    "scene": "#SS_51",
    "speaker": "チロル",
    "jp": "ごめんね、シルファ。",
-   "en": "",
+   "en": "Sorry, Silfa.",
    "layout": [
     [
      1,
@@ -6283,7 +6283,7 @@
    "scene": "#SS_51",
    "speaker": "チロル",
    "jp": "でもね。長い教会の歴史のなかで\n悪人はフィレネス一人しかいなかっ\nたなんて事はないのよ。",
-   "en": "",
+   "en": "But in all the Church's long history, Philenes can't have been the only bad guy.",
    "layout": [
     [
      1,
@@ -6308,7 +6308,7 @@
    "scene": "#SS_51",
    "speaker": "レシオン",
    "jp": "そうだとすれば、ますます読んで\nみたいな。",
-   "en": "",
+   "en": "If that's so, I want to read it even more.",
    "layout": [
     [
      1,
@@ -6333,7 +6333,7 @@
    "scene": "#SS_51",
    "speaker": "チロル",
    "jp": "『ハルちゃん』は少なくとも２冊\nは残ってるはずよ。",
-   "en": "",
+   "en": "There should be at least two copies of 'Hart-chan' left.",
    "layout": [
     [
      1,
@@ -6358,7 +6358,7 @@
    "scene": "#SS_51",
    "speaker": "レシオン",
    "jp": "２冊？　具体的ですね。",
-   "en": "",
+   "en": "Two copies? That's pretty specific.",
    "layout": [
     [
      1,
@@ -6383,7 +6383,7 @@
    "scene": "#SS_51",
    "speaker": "チロル",
    "jp": "やばいやばい、あんまり調子に\n乗って喋りすぎると仮説が外れた\nときに恥かくからさ。",
-   "en": "",
+   "en": "Oops, oops. If I get carried away and say too much, I'll look silly if my theory's wrong.",
    "layout": [
     [
      1,
@@ -6408,7 +6408,7 @@
    "scene": "#SS_51",
    "speaker": "チロル",
    "jp": "この続きはもっと研究が進んでか\nらね。",
-   "en": "",
+   "en": "You'll get the rest once my research is further along.",
    "layout": [
     [
      1,
@@ -6433,7 +6433,7 @@
    "scene": "#SS_52",
    "speaker": "アリシア",
    "jp": "ねえ、起きてる？　厄介な事が\n起きたみたい。",
-   "en": "",
+   "en": "Hey, are you awake? It seems we have some trouble.",
    "layout": [
     [
      1,
@@ -6458,7 +6458,7 @@
    "scene": "#SS_52",
    "speaker": "レシオン",
    "jp": "何だ、アリシアか。開けていい\nぞ。",
-   "en": "",
+   "en": "Oh, it's you, Alicia. Go ahead, open the door.",
    "layout": [
     [
      1,
@@ -6483,7 +6483,7 @@
    "scene": "#SS_52",
    "speaker": "アリシア",
    "jp": "さっき、村に通報があったの。\nこっちに船が接近してるらしいわ。",
-   "en": "",
+   "en": "The village just received a report. A ship seems to be heading this way.",
    "layout": [
     [
      1,
@@ -6508,7 +6508,7 @@
    "scene": "#SS_52",
    "speaker": "レシオン",
    "jp": "船？　どこの？",
-   "en": "",
+   "en": "A ship? Whose?",
    "layout": [
     [
      1,
@@ -6533,7 +6533,7 @@
    "scene": "#SS_52",
    "speaker": "アリシア",
    "jp": "どうやら、この前王女様をさらっ\nたカルト教団らしいわ。",
-   "en": "",
+   "en": "Apparently it's that cult, the one that kidnapped the princess the other day.",
    "layout": [
     [
      1,
@@ -6558,7 +6558,7 @@
    "scene": "#SS_52",
    "speaker": "レシオン",
    "jp": "何だって？",
-   "en": "",
+   "en": "What?",
    "layout": [
     [
      1,
@@ -6583,7 +6583,7 @@
    "scene": "#SS_52",
    "speaker": "アリシア",
    "jp": "この先にカーサ教の神殿があるで\nしょ。目的地はそこらしいの。",
-   "en": "",
+   "en": "There's a temple of the Carsa faith up ahead, right? That seems to be their target.",
    "layout": [
     [
      1,
@@ -6608,7 +6608,7 @@
    "scene": "#SS_52",
    "speaker": "セシル",
    "jp": "確かに連中、ヤバイ人たちだろう\nけど、何だって神殿の破壊なんか…",
-   "en": "",
+   "en": "Sure, that bunch is dangerous, but why would they go and destroy a temple...?",
    "layout": [
     [
      1,
@@ -6633,7 +6633,7 @@
    "scene": "#SS_52",
    "speaker": "パティ",
    "jp": "そりゃカーサ教が憎いんでしょ。",
-   "en": "",
+   "en": "Because they hate the Carsa faith, duh.",
    "layout": [
     [
      1,
@@ -6658,7 +6658,7 @@
    "scene": "#SS_52",
    "speaker": "レシオン",
    "jp": "確か、あの神殿の回りも、ベル\nガードの自警団が、占拠してるん\nだよな。",
-   "en": "",
+   "en": "There's a Belgard militia occupying the land around that temple too, isn't there?",
    "layout": [
     [
      1,
@@ -6683,7 +6683,7 @@
    "scene": "#SS_52",
    "speaker": "アリシア",
    "jp": "前に話したけど、神殿はベル\nガードにとって貴重な財産なの。",
-   "en": "",
+   "en": "I told you before, but the temple is a precious asset to the Belgards.",
    "layout": [
     [
      1,
@@ -6708,7 +6708,7 @@
    "scene": "#SS_52",
    "speaker": "パティ",
    "jp": "でもそれ、いくらなんでも、\nイッちゃい過ぎじゃない？",
-   "en": "",
+   "en": "But still, isn't that going kinda waaay off the deep end?",
    "layout": [
     [
      1,
@@ -6733,7 +6733,7 @@
    "scene": "#SS_52",
    "speaker": "ルル",
    "jp": "あ、そうです…これ、フィレネス\nがけしかけたんです。",
-   "en": "",
+   "en": "Oh, that's right... Philenes put them up to this.",
    "layout": [
     [
      1,
@@ -6758,7 +6758,7 @@
    "scene": "#SS_52",
    "speaker": "チロル",
    "jp": "あ、なるほどー、あいつ戦争始め\nたいのかー。",
-   "en": "",
+   "en": "Ah, I seee. So he wants to start a war, huh?",
    "layout": [
     [
      1,
@@ -6783,7 +6783,7 @@
    "scene": "#SS_52",
    "speaker": "レシオン",
    "jp": "ええ？　戦争？",
-   "en": "",
+   "en": "What? A war?",
    "layout": [
     [
      1,
@@ -6808,7 +6808,7 @@
    "scene": "#SS_52",
    "speaker": "チロル",
    "jp": "神殿破壊されたら公国民の怒り\n大爆発でしょ。ガラリエルの武力\n制圧の口実になるわよ。",
-   "en": "",
+   "en": "Wreck the temple, and the Principality's people blow their tops, right?[p]That's his excuse to take Galariel by force.",
    "layout": [
     [
      1,
@@ -6833,7 +6833,7 @@
    "scene": "#SS_52",
    "speaker": "チロル",
    "jp": "なんたって、ベルガードに神殿を\n破壊されたんだから。",
-   "en": "",
+   "en": "After all, it'll be the Belgards who get blamed for destroying the temple.",
    "layout": [
     [
      1,
@@ -6858,7 +6858,7 @@
    "scene": "#SS_52",
    "speaker": "シルファーナ",
    "jp": "でも、破壊しようとしてるのは\nあの教団なんですよね。",
-   "en": "",
+   "en": "But it's that cult that's trying to destroy it, isn't it?",
    "layout": [
     [
      1,
@@ -6883,7 +6883,7 @@
    "scene": "#SS_52",
    "speaker": "アリシア",
    "jp": "ほとんどの公国民はベルガードを\nいちいち区別なんかしないわ。以前\nのあなたたちみたいに。",
-   "en": "",
+   "en": "Most people in the Principality lump all Belgards together.[p]Just like you all used to.",
    "layout": [
     [
      1,
@@ -6908,7 +6908,7 @@
    "scene": "#SS_52",
    "speaker": "セシル",
    "jp": "なるほど、公国の方から手を出さ\nなければ、正義をかかげられるって\nことか。",
-   "en": "",
+   "en": "I get it. If the Principality doesn't strike first, it can claim to be in the right.",
    "layout": [
     [
      1,
@@ -6933,7 +6933,7 @@
    "scene": "#SS_52",
    "speaker": "レシオン",
    "jp": "よし、神殿に行くぞ。やつらを\nぶっ潰してやる。フィレネスの、\n思いどおりにさせてたまるか。",
-   "en": "",
+   "en": "All right, we're going to the temple. We'll crush them. Like I'd let Philenes have his way!",
    "layout": [
     [
      1,
@@ -6958,7 +6958,7 @@
    "scene": "#SS_52",
    "speaker": "ルル",
    "jp": "あ……駄目です、今行ったら。",
-   "en": "",
+   "en": "Oh... no, you mustn't go now.",
    "layout": [
     [
      1,
@@ -6983,7 +6983,7 @@
    "scene": "#SS_52",
    "speaker": "シルファーナ",
    "jp": "？　どうして、ルルちゃん？",
-   "en": "",
+   "en": "Hm? Why not, Lulu-chan?",
    "layout": [
     [
      1,
@@ -7008,7 +7008,7 @@
    "scene": "#SS_52",
    "speaker": "ルル",
    "jp": "ええと……だから……そうだ、\n教会警護隊が来るんです。",
-   "en": "",
+   "en": "Um... because... oh, that's right, the Church Guard is coming.",
    "layout": [
     [
      1,
@@ -7033,7 +7033,7 @@
    "scene": "#SS_52",
    "speaker": "レシオン",
    "jp": "ああ、なるほど。それは十分可能\n性があるな。",
-   "en": "",
+   "en": "Oh, I see. Yeah, that's entirely possible.",
    "layout": [
     [
      1,
@@ -7058,7 +7058,7 @@
    "scene": "#SS_52",
    "speaker": "レシオン",
    "jp": "確かに連中は手ごわいけど、やる\nしかないよ。",
-   "en": "",
+   "en": "They're a tough bunch, sure, but we've got to do it.",
    "layout": [
     [
      1,
@@ -7083,7 +7083,7 @@
    "scene": "#SS_52",
    "speaker": "ルル",
    "jp": "ええと……そうなのかな、違うよ\nうな気も……",
-   "en": "",
+   "en": "Um... is that what it is? I feel like it might be something else...",
    "layout": [
     [
      1,
@@ -7108,7 +7108,7 @@
    "scene": "#SS_53",
    "speaker": "レシオン",
    "jp": "（俺たちが到着した時には、すでに\n戦いは終わっていた）",
-   "en": "",
+   "en": "(By the time we got there, the fighting was already over.)",
    "layout": [
     [
      0,
@@ -7133,7 +7133,7 @@
    "scene": "#SS_53",
    "speaker": "レシオン",
    "jp": "（カルト教団の一員らしい男の高笑\nいが、あたりにこだましている）",
-   "en": "",
+   "en": "(A man's loud laughter echoed all around us. He seemed to be one of the cult.)",
    "layout": [
     [
      0,
@@ -7158,7 +7158,7 @@
    "scene": "#SS_53",
    "speaker": "信者１",
    "jp": "フハハ、神殿警護団といっても、\nあの程度か。",
-   "en": "",
+   "en": "Mwahaha! They call themselves temple guards, and that is all they can do?",
    "layout": [
     [
      1,
@@ -7183,7 +7183,7 @@
    "scene": "#SS_53",
    "speaker": "信者１",
    "jp": "ベルガードでありながらカーサ神\nを信仰する罰当たり共など、虫けら\nにも劣るわ。",
-   "en": "",
+   "en": "Belgards who worship the god Carsa! Such blasphemers are lower than insects!",
    "layout": [
     [
      1,
@@ -7208,7 +7208,7 @@
    "scene": "#SS_53",
    "speaker": "信者２",
    "jp": "『神のひつぎ』は、本当にここに\nあるのか？",
-   "en": "",
+   "en": "Is 'God's Coffin' truly in this place?",
    "layout": [
     [
      1,
@@ -7233,7 +7233,7 @@
    "scene": "#SS_53",
    "speaker": "信者１",
    "jp": "もし伝説でないのなら、見つけ\n出してフィレネスに売りつけてや\nろう。",
-   "en": "",
+   "en": "If it is no mere legend, we shall find it and sell it to Philenes.",
    "layout": [
     [
      1,
@@ -7258,7 +7258,7 @@
    "scene": "#SS_53",
    "speaker": "信者１",
    "jp": "あのタヌキなら、大枚はたいて\n買い取ってくれるだろうよ。",
-   "en": "",
+   "en": "That old fox will surely pay a fortune for it.",
    "layout": [
     [
      1,
@@ -7283,7 +7283,7 @@
    "scene": "#SS_53",
    "speaker": "レシオン",
    "jp": "……なるほど、ベルガを信仰する\nだけのことはあるな。性根の、腐り\n具合は、フィレネスといい勝負だ。",
-   "en": "",
+   "en": "...I see. Just what I'd expect from Belga worshippers. You're as rotten inside as Philenes.",
    "layout": [
     [
      1,
@@ -7308,7 +7308,7 @@
    "scene": "#SS_53",
    "speaker": "信者１",
    "jp": "誰だ、ベルガードの援軍か！",
-   "en": "",
+   "en": "Who goes there? Belgard reinforcements!?",
    "layout": [
     [
      1,
@@ -7333,7 +7333,7 @@
    "scene": "#SS_53",
    "speaker": "パティ",
    "jp": "残念でした。あんたたちとは因縁\n浅からぬ人たちでーす。",
-   "en": "",
+   "en": "Too baaad! We're some people you've got quite a history with!",
    "layout": [
     [
      1,
@@ -7358,7 +7358,7 @@
    "scene": "#SS_53",
    "speaker": "セシル",
    "jp": "あんたたちの口から、罰当たりな\nんて言葉が出るなんてね。ジョーク\nとしては結構笑えるわよ。",
-   "en": "",
+   "en": "The word 'blasphemers', out of your mouths? As jokes go, that's a pretty good one.",
    "layout": [
     [
      1,
@@ -7383,7 +7383,7 @@
    "scene": "#SS_53",
    "speaker": "レシオン",
    "jp": "どうやら、罰が当たるのはお前た\nちのようだな。みんな！　やるぞ！",
-   "en": "",
+   "en": "Looks like you're the ones who'll pay for blasphemy. Everyone! Let's do this!",
    "layout": [
     [
      1,
@@ -7408,7 +7408,7 @@
    "scene": "#SS_54",
    "speaker": "レシオン",
    "jp": "（激しい戦いのため、神殿は無傷と\nはいかなかった）",
-   "en": "",
+   "en": "(The fighting was so fierce that the temple didn't come through unscathed.)",
    "layout": [
     [
      0,
@@ -7433,7 +7433,7 @@
    "scene": "#SS_54",
    "speaker": "レシオン",
    "jp": "（だが、完全に破壊されるよりは、\nはるかにましだろう）",
-   "en": "",
+   "en": "(But that's still a whole lot better than having it completely destroyed.)",
    "layout": [
     [
      0,
@@ -7458,7 +7458,7 @@
    "scene": "#SS_54",
    "speaker": "シルファーナ",
    "jp": "神殿…大分傷つけちゃったわね。",
-   "en": "",
+   "en": "The temple... We've damaged it quite badly, haven't we?",
    "layout": [
     [
      1,
@@ -7483,7 +7483,7 @@
    "scene": "#SS_54",
    "speaker": "レシオン",
    "jp": "まあ、仕方ないよ。下手したら\n公国とベルガードは全面戦争になっ\nてたよ。",
-   "en": "",
+   "en": "We had no choice. It could've meant all-out war between the Principality and the Belgards.",
    "layout": [
     [
      1,
@@ -7508,7 +7508,7 @@
    "scene": "#SS_54",
    "speaker": "セシル",
    "jp": "さっき連中が言ってたけど、\n『神のひつぎ』ってここにあるの？",
-   "en": "",
+   "en": "Those guys were just talking about it, but is 'God's Coffin' really here?",
    "layout": [
     [
      1,
@@ -7533,7 +7533,7 @@
    "scene": "#SS_54",
    "speaker": "チロル",
    "jp": "うーん。あたしはあんまり当てに\nしてないのよね。",
-   "en": "",
+   "en": "Hmmm. Personally, I'm not counting on it much.",
    "layout": [
     [
      1,
@@ -7558,7 +7558,7 @@
    "scene": "#SS_54",
    "speaker": "チロル",
    "jp": "なにせ、かなり伝説というか、\n神話に近い話でしょ。",
-   "en": "",
+   "en": "I mean, it's pretty much a legend. Closer to a myth, really.",
    "layout": [
     [
      1,
@@ -7583,7 +7583,7 @@
    "scene": "#SS_54",
    "speaker": "ルル",
    "jp": "ええと……それ、神様の化身じゃ\nないらしいです。そうじゃなくっ\nて……",
-   "en": "",
+   "en": "Um... I don't think the one in there is really a god's avatar. It's actually...",
    "layout": [
     [
      1,
@@ -7608,7 +7608,7 @@
    "scene": "#SS_54",
    "speaker": "チロル",
    "jp": "何々？　何なの。",
-   "en": "",
+   "en": "What, what? What is it?",
    "layout": [
     [
      1,
@@ -7633,7 +7633,7 @@
    "scene": "#SS_54",
    "speaker": "ルル",
    "jp": "ええと……またわからなくなって\nしまいました……へろろ……",
-   "en": "",
+   "en": "Um... I thought I knew, but now I don't... Fwehwehhh...",
    "layout": [
     [
      1,
@@ -7658,7 +7658,7 @@
    "scene": "#SS_54",
    "speaker": "パティ",
    "jp": "『神のひつぎ』って話には聞いた\n事あるけど。",
-   "en": "",
+   "en": "I've heard stories about 'God's Coffin', but...",
    "layout": [
     [
      1,
@@ -7683,7 +7683,7 @@
    "scene": "#SS_54",
    "speaker": "シルファーナ",
    "jp": "『大破局』の時に『死』と戦って\nセラを全滅から救ったカーサ神の化\n身が眠るひつぎって言われているわ",
-   "en": "",
+   "en": "They say the avatar of Carsa sleeps in it,[p]the one who fought 'Death' in the 'Great Catastrophe' and saved Cera from annihilation.",
    "layout": [
     [
      1,
@@ -7708,7 +7708,7 @@
    "scene": "#SS_54",
    "speaker": "シルファーナ",
    "jp": "その伴侶で、大地母神セラの化身\nのひつぎも、一緒に眠っているらし\nいわ。",
-   "en": "",
+   "en": "And his partner, the avatar of the earth-mother goddess Cera, sleeps in a coffin beside him.",
    "layout": [
     [
      1,
@@ -7733,7 +7733,7 @@
    "scene": "#SS_54",
    "speaker": "チロル",
    "jp": "さらに言えば、５千年後に眠りか\nら覚めるなんて話もあるけど。さす\nがにそれはちょっとねー。",
-   "en": "",
+   "en": "Some even say they'll wake up after 5,000 years. That's a bit much even for me, though.",
    "layout": [
     [
      1,
@@ -7758,7 +7758,7 @@
    "scene": "#SS_54",
    "speaker": "セシル",
    "jp": "『大破局』から５千年って、丁度\n今頃じゃない。",
-   "en": "",
+   "en": "5,000 years after the 'Great Catastrophe'? That's right about now.",
    "layout": [
     [
      1,
@@ -7783,7 +7783,7 @@
    "scene": "#SS_54",
    "speaker": "チロル",
    "jp": "だからさ、怪しげな予言者が言い\nそうなことでしょ？",
-   "en": "",
+   "en": "See? Just the kind of thing some shady prophet would say, right?",
    "layout": [
     [
      1,
@@ -7808,7 +7808,7 @@
    "scene": "#SS_54",
    "speaker": "シルファーナ",
    "jp": "あら……船がくるわ。",
-   "en": "",
+   "en": "Oh... there's a ship coming.",
    "layout": [
     [
      1,
@@ -7833,7 +7833,7 @@
    "scene": "#SS_54",
    "speaker": "レシオン",
    "jp": "本当だ。あれ、団長の専用船だ\nぞ。",
-   "en": "",
+   "en": "You're right. Hey, that's the Commander's personal ship.",
    "layout": [
     [
      1,
@@ -7858,7 +7858,7 @@
    "scene": "#SS_55",
    "speaker": "パティ",
    "jp": "お兄様、どうしてここに？",
-   "en": "",
+   "en": "Big Brother, what are you doing here?",
    "layout": [
     [
      1,
@@ -7883,7 +7883,7 @@
    "scene": "#SS_55",
    "speaker": "ヒースクリフ",
    "jp": "お前たちここにいたのか。良く\n神殿を守ってくれたな。",
-   "en": "",
+   "en": "So this is where you were. You did well to protect the temple.",
    "layout": [
     [
      1,
@@ -7908,7 +7908,7 @@
    "scene": "#SS_55",
    "speaker": "パティ",
    "jp": "えヘヘ……えらいでしょ。",
-   "en": "",
+   "en": "Eheheh... Aren't we great?",
    "layout": [
     [
      1,
@@ -7933,7 +7933,7 @@
    "scene": "#SS_55",
    "speaker": "ヒースクリフ",
    "jp": "ちょうどいい。悪いが、今すぐ\nガラサバに戻ってくれ。非常事態\nなんだ。",
-   "en": "",
+   "en": "This is good timing. I am sorry, but return to Galasava at once. It is an emergency.",
    "layout": [
     [
      1,
@@ -7958,7 +7958,7 @@
    "scene": "#SS_55",
    "speaker": "レシオン",
    "jp": "え、何が起こったんです？",
-   "en": "",
+   "en": "Huh? What's happened, sir?",
    "layout": [
     [
      1,
@@ -7983,7 +7983,7 @@
    "scene": "#SS_55",
    "speaker": "ヒースクリフ",
    "jp": "教会警護隊がガラサバに向かって\nいる。遺跡を破壊しようとしている\nらしい。",
-   "en": "",
+   "en": "The Church Guard is on its way to Galasava. It seems they intend to destroy the ruins.",
    "layout": [
     [
      1,
@@ -8008,7 +8008,7 @@
    "scene": "#SS_55",
    "speaker": "セシル",
    "jp": "ええ！",
-   "en": "",
+   "en": "What!?",
    "layout": [
     [
      1,
@@ -8033,7 +8033,7 @@
    "scene": "#SS_55",
    "speaker": "ヒースクリフ",
    "jp": "フィレネスの奴が、強硬に作戦を\n押し進めている。",
-   "en": "",
+   "en": "Philenes is forcing the operation through.",
    "layout": [
     [
      1,
@@ -8058,7 +8058,7 @@
    "scene": "#SS_55",
    "speaker": "レシオン",
    "jp": "公国軍の人たちは止めなかったん\nですか。",
-   "en": "",
+   "en": "Didn't anyone in the Principality's army stop him?",
    "layout": [
     [
      1,
@@ -8083,7 +8083,7 @@
    "scene": "#SS_55",
    "speaker": "ヒースクリフ",
    "jp": "軍の老いぼれ共たちには、まるで\n話が通じない。モンスターの活動は\nますます活発化している。",
-   "en": "",
+   "en": "The old fools in the army will not listen to reason. The monsters grow ever more active.",
    "layout": [
     [
      1,
@@ -8108,7 +8108,7 @@
    "scene": "#SS_55",
    "speaker": "ヒースクリフ",
    "jp": "『死』が復活しつつあるのは明ら\nかだ。",
-   "en": "",
+   "en": "It is clear that 'Death' is reviving.",
    "layout": [
     [
      1,
@@ -8133,7 +8133,7 @@
    "scene": "#SS_55",
    "speaker": "ヒースクリフ",
    "jp": "今、闇の天球を破壊したら永久に\nベルガに渡る手段が無くなるという\nことが奴らには分からないらしい。",
-   "en": "",
+   "en": "If the Dark Sphere is destroyed now, we lose all means of reaching Belga, forever.[p]They do not seem to understand that.",
    "layout": [
     [
      1,
@@ -8158,7 +8158,7 @@
    "scene": "#SS_55",
    "speaker": "レシオン",
    "jp": "全く、余計なことしてくれるな。\nせっかくベルガに渡ろうとしてい\nたってのに。",
-   "en": "",
+   "en": "Talk about getting in the way. And just when we were finally about to cross to Belga.",
    "layout": [
     [
      1,
@@ -8183,7 +8183,7 @@
    "scene": "#SS_55",
    "speaker": "セシル",
    "jp": "あ、そうか。ルルちゃんが言って\nた、『教会警護隊が来る』って……",
-   "en": "",
+   "en": "Oh, I get it. When Lulu-chan said 'the Church Guard is coming'...",
    "layout": [
     [
      1,
@@ -8208,7 +8208,7 @@
    "scene": "#SS_55",
    "speaker": "ルル",
    "jp": "すみません……このことだったみ\nたいです。",
-   "en": "",
+   "en": "I'm sorry... It seems this is what it was about.",
    "layout": [
     [
      1,
@@ -8233,7 +8233,7 @@
    "scene": "#SS_55",
    "speaker": "チロル",
    "jp": "謝るのは私たちよ。もっと、ルル\nちゃんの言うこときちんと聞いてい\nれば……",
-   "en": "",
+   "en": "We're the ones who should apologize. If only we'd listened properly to Lulu-chan...",
    "layout": [
     [
      1,
@@ -8258,7 +8258,7 @@
    "scene": "#SS_55",
    "speaker": "アリシア",
    "jp": "ちょっと待ってよ。もしガラサバ\nの闇の天球の破壊が、フィレネスの\n本命だったとすれば……",
-   "en": "",
+   "en": "Wait a moment. If the Dark Sphere at Galasava was what Philenes was really after...",
    "layout": [
     [
      1,
@@ -8283,7 +8283,7 @@
    "scene": "#SS_55",
    "speaker": "シルファーナ",
    "jp": "私たち、まんまとおとりにされ\nたってことですね。",
-   "en": "",
+   "en": "Then it was all a decoy, and we fell right for it.",
    "layout": [
     [
      1,
@@ -8308,7 +8308,7 @@
    "scene": "#SS_55",
    "speaker": "レシオン",
    "jp": "くそっ！　教団の連中が、ここに\n来るって情報も、わざと流されたん\nだな。",
-   "en": "",
+   "en": "Argh! So that leak about the cult coming here was deliberate, too!",
    "layout": [
     [
      1,
@@ -8333,7 +8333,7 @@
    "scene": "#SS_55",
    "speaker": "ヒースクリフ",
    "jp": "いや、お前たちが、ここの破壊を\nくい止めただけでも、不幸中の幸い\nだ。",
-   "en": "",
+   "en": "No. That you prevented the destruction here is at least one mercy in all this.",
    "layout": [
     [
      1,
@@ -8358,7 +8358,7 @@
    "scene": "#SS_55",
    "speaker": "ヒースクリフ",
    "jp": "とにかくガラサバに行こう。私の\n助けをしてくれるな。",
-   "en": "",
+   "en": "In any case, let us go to Galasava. You will help me, I trust.",
    "layout": [
     [
      1,
@@ -8383,7 +8383,7 @@
    "scene": "#SS_55",
    "speaker": "パティ",
    "jp": "待ってよ、お兄様。教会警護隊と\n戦うの？",
-   "en": "",
+   "en": "Wait, Big Brother. Are we going to fight the Church Guard?",
    "layout": [
     [
      1,
@@ -8408,7 +8408,7 @@
    "scene": "#SS_55",
    "speaker": "ヒースクリフ",
    "jp": "もう我慢の限界だ。公国軍と教会\nの内乱が起きるかもしれんが、それ\nも覚悟の上だ。",
-   "en": "",
+   "en": "My patience is at an end.[p]It may mean civil war between the Principality's army and the Church. I am prepared for that.",
    "layout": [
     [
      1,
@@ -8433,7 +8433,7 @@
    "scene": "#SS_55",
    "speaker": "レシオン",
    "jp": "（遺跡の破壊を阻止するため、俺た\nちは、団長とともにガラサバへ向か\nうこととなった）",
-   "en": "",
+   "en": "(To stop the ruins from being destroyed, we headed for Galasava with the Commander.)",
    "layout": [
     [
      0,
@@ -8458,7 +8458,7 @@
    "scene": "#SS_56",
    "speaker": "レシオン",
    "jp": "（俺たちがガラサバに着いた時、\n目の前の遺跡は、すでに破壊し\n尽くされたあとだった）",
-   "en": "",
+   "en": "(When we reached Galasava, the ruins before us had already been utterly destroyed.)",
    "layout": [
     [
      0,
@@ -8483,7 +8483,7 @@
    "scene": "#SS_56",
    "speaker": "アリシア",
    "jp": "遅かったわね。",
-   "en": "",
+   "en": "We're too late.",
    "layout": [
     [
      1,
@@ -8508,7 +8508,7 @@
    "scene": "#SS_56",
    "speaker": "レシオン",
    "jp": "反乱者になり損ねましたね、団\n長。",
-   "en": "",
+   "en": "Looks like you missed your chance to be a rebel, Commander.",
    "layout": [
     [
      1,
@@ -8533,7 +8533,7 @@
    "scene": "#SS_56",
    "speaker": "ヒースクリフ",
    "jp": "幸か不幸か……な。",
-   "en": "",
+   "en": "For better or worse... yes.",
    "layout": [
     [
      1,
@@ -8558,7 +8558,7 @@
    "scene": "#SS_56",
    "speaker": "パティ",
    "jp": "あーあ。何だか力抜けちゃった\nな。",
-   "en": "",
+   "en": "Awww. I feel like all the strength just went out of me.",
    "layout": [
     [
      1,
@@ -8583,7 +8583,7 @@
    "scene": "#SS_56",
    "speaker": "シルファーナ",
    "jp": "これで、本当にベルガはどんどん\n離れていくのかしら。",
-   "en": "",
+   "en": "Does this mean Belga really will just drift farther and farther away?",
    "layout": [
     [
      1,
@@ -8608,7 +8608,7 @@
    "scene": "#SS_56",
    "speaker": "レシオン",
    "jp": "だろうな。",
-   "en": "",
+   "en": "Probably.",
    "layout": [
     [
      1,
@@ -8633,7 +8633,7 @@
    "scene": "#SS_56",
    "speaker": "セシル",
    "jp": "なんとか方法はないの。ここまで\nきてあきらめるなんて。",
-   "en": "",
+   "en": "Isn't there some way? We can't give up after coming this far.",
    "layout": [
     [
      1,
@@ -8658,7 +8658,7 @@
    "scene": "#SS_56",
    "speaker": "チロル",
    "jp": "あとは、ゼルトサークルを使っ\nて、天まで飛ぶしかないわね。",
-   "en": "",
+   "en": "All that's left is to use Zelt Circle and fly up to the heavens.",
    "layout": [
     [
      1,
@@ -8683,7 +8683,7 @@
    "scene": "#SS_56",
    "speaker": "レシオン",
    "jp": "ゼルトサークル？　……何です\nか、それ？",
-   "en": "",
+   "en": "Zelt Circle? ...What's that?",
    "layout": [
     [
      1,
@@ -8708,7 +8708,7 @@
    "scene": "#SS_56",
    "speaker": "チロル",
    "jp": "あ、ごめん。これは、まるっきり\nの伝説。ゼルトサークルって、セラ\n最古の遺跡があるでしょ？",
-   "en": "",
+   "en": "Oh, sorry. This one's pure legend. You know Zelt Circle, the oldest ruins on Cera?",
    "layout": [
     [
      1,
@@ -8733,7 +8733,7 @@
    "scene": "#SS_56",
    "speaker": "チロル",
    "jp": "あそこから、天界への門が開くっ\nて、言い伝えがあるのよ。",
-   "en": "",
+   "en": "There's an old tale that a gate to the heavens opens there.",
    "layout": [
     [
      1,
@@ -8758,7 +8758,7 @@
    "scene": "#SS_56",
    "speaker": "チロル",
    "jp": "『ホーリーシェル』を使って、ど\nんな離れた場所にでもいけるって。",
-   "en": "",
+   "en": "Use the 'Holy Shell', they say, and you can go anywhere, no matter how far away.",
    "layout": [
     [
      1,
@@ -8783,7 +8783,7 @@
    "scene": "#SS_56",
    "speaker": "ルル",
    "jp": "ホーリーシェル……",
-   "en": "",
+   "en": "Holy Shell...",
    "layout": [
     [
      1,
@@ -8808,7 +8808,7 @@
    "scene": "#SS_56",
    "speaker": "チロル",
    "jp": "ま、これはあくまでもおとぎ話\nよ。",
-   "en": "",
+   "en": "Well, it's only a fairy tale.",
    "layout": [
     [
      1,
@@ -8833,7 +8833,7 @@
    "scene": "#SS_56",
    "speaker": "レシオン",
    "jp": "団長。どうしますか。",
-   "en": "",
+   "en": "Commander, what do we do?",
    "layout": [
     [
      1,
@@ -8858,7 +8858,7 @@
    "scene": "#SS_56",
    "speaker": "ヒースクリフ",
    "jp": "とりあえずフィレネスだ。王都に\n戻って奴の悪行を全て暴いてやる。",
-   "en": "",
+   "en": "First, Philenes. I will return to the capital and expose every one of his crimes.",
    "layout": [
     [
      1,
@@ -8883,7 +8883,7 @@
    "scene": "#SS_56",
    "speaker": "ヒースクリフ",
    "jp": "公国がこうなってしまった以上、\n政情の安定が先だな。",
-   "en": "",
+   "en": "With the Principality in this state, political stability must come first.",
    "layout": [
     [
      1,
@@ -8908,7 +8908,7 @@
    "scene": "#SS_56",
    "speaker": "ヒースクリフ",
    "jp": "『死』の復活の件はそれから考え\nよう。",
-   "en": "",
+   "en": "We will consider the revival of 'Death' after that.",
    "layout": [
     [
      1,
@@ -8933,7 +8933,7 @@
    "scene": "#SS_56",
    "speaker": "レシオン",
    "jp": "そうですね。ところで、俺もこの\n船に乗って王都に帰りたいな。",
-   "en": "",
+   "en": "Right. By the way, I'd like to ride back to the capital on this ship, too.",
    "layout": [
     [
      1,
@@ -8958,7 +8958,7 @@
    "scene": "#SS_56",
    "speaker": "レシオン",
    "jp": "箱船のクルージングを楽しみたい\nよ。",
-   "en": "",
+   "en": "I want to enjoy a little cruise on the ark.",
    "layout": [
     [
      1,
@@ -8983,7 +8983,7 @@
    "scene": "#SS_56",
    "speaker": "パティ",
    "jp": "あー、それいいな。大賛成！",
-   "en": "",
+   "en": "Ooh, I like that! I'm all for it!",
    "layout": [
     [
      1,
@@ -9008,7 +9008,7 @@
    "scene": "#SS_56",
    "speaker": "レシオン",
    "jp": "（俺たちは、箱船で王都に帰る事に\nなった）",
-   "en": "",
+   "en": "(So we decided to head back to the capital aboard the ark.)",
    "layout": [
     [
      0,
@@ -9033,7 +9033,7 @@
    "scene": "#SS_56",
    "speaker": "レシオン",
    "jp": "（ネリーも箱船の環境に対応したよ\nうで、船は本来の速力を取り戻して\nきている）",
-   "en": "",
+   "en": "(Nelly seems to have adapted to the ark too, and the ship's getting its old speed back.)",
    "layout": [
     [
      0,
@@ -9058,7 +9058,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "ホーリーシェルが３２５匹……\nホーリーシェルが３２６匹……",
-   "en": "",
+   "en": "325 little Holy Shells... 326 little Holy Shells...",
    "layout": [
     [
      1,
@@ -9083,7 +9083,7 @@
    "scene": "#SS_57",
    "speaker": "ルルル",
    "jp": "ルルさん、ルルさん。起きてくだ\nさい。",
-   "en": "",
+   "en": "Lulu-san, Lulu-san. Please wake up.",
    "layout": [
     [
      1,
@@ -9108,7 +9108,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "ん……ううん……何ですか。\nルルルさん。",
-   "en": "",
+   "en": "Mm... mmm... What is it, Lululu-san?",
    "layout": [
     [
      1,
@@ -9133,7 +9133,7 @@
    "scene": "#SS_57",
    "speaker": "ルルル",
    "jp": "ホーリーシェルが何か、思い出し\nたんです。",
-   "en": "",
+   "en": "I've remembered what the Holy Shell is.",
    "layout": [
     [
      1,
@@ -9158,7 +9158,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "layout": [
     [
      1,
@@ -9183,7 +9183,7 @@
    "scene": "#SS_57",
    "speaker": "ルルル",
    "jp": "ともかく、皆さんに話を聞いても\nらわないと。",
-   "en": "",
+   "en": "In any case, we need everyone to hear this.",
    "layout": [
     [
      1,
@@ -9208,7 +9208,7 @@
    "scene": "#SS_57",
    "speaker": "レシオン",
    "jp": "本当かい、『ホーリーシェル』は\n伝説じゃないって？",
-   "en": "",
+   "en": "Is that true? The 'Holy Shell' isn't just a legend?",
    "layout": [
     [
      1,
@@ -9233,7 +9233,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "そうです。チロルさんが言った\n『ゼルトサークル』っていうのは、",
-   "en": "",
+   "en": "That's right. The 'Zelt Circle' that Tirol-san told us about...",
    "layout": [
     [
      1,
@@ -9258,7 +9258,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "エルセリオが作った『時空港』の\n一つだと思います。",
-   "en": "",
+   "en": "I think it's one of the 'space-time ports' that Elserio built.",
    "layout": [
     [
      1,
@@ -9283,7 +9283,7 @@
    "scene": "#SS_57",
    "speaker": "チロル",
    "jp": "時空港？",
-   "en": "",
+   "en": "Space-time ports?",
    "layout": [
     [
      1,
@@ -9308,7 +9308,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "ええ、ベルガが今のような楕円を\n描く前から、",
-   "en": "",
+   "en": "Yes. Even before Belga's orbit took its present elliptical shape,",
    "layout": [
     [
      1,
@@ -9333,7 +9333,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "エルセリオの人々は、時空港を\n使って箱船をベルガに送っていた\nんです。",
-   "en": "",
+   "en": "the people of Elserio used the space-time ports to send arks to Belga.",
    "layout": [
     [
      1,
@@ -9358,7 +9358,7 @@
    "scene": "#SS_57",
    "speaker": "ヒースクリフ",
    "jp": "その際にホーリーシェルを使用す\nるということか。",
-   "en": "",
+   "en": "And the Holy Shell is used in doing so. Is that it?",
    "layout": [
     [
      1,
@@ -9383,7 +9383,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "少し違うんです。今では、その時\n空港からベルガへと続く門の様なも\nのが閉ざされてしまっているんです",
-   "en": "",
+   "en": "Not quite. There's a sort of gate from the space-time port to Belga, but now it's shut.",
    "layout": [
     [
      1,
@@ -9408,7 +9408,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "その門の開閉に使う為のパーツが\n『位相魔封核』、つまりホーリー\nシェルなんです。",
-   "en": "",
+   "en": "The part that opens and closes it is the 'phase mana-seal core'... the Holy Shell.",
    "layout": [
     [
      1,
@@ -9433,7 +9433,7 @@
    "scene": "#SS_57",
    "speaker": "チロル",
    "jp": "なるほどー。それが時代を経て、\nホーリーシェルを使えば天界に行け\nるっていう伝説に変わった訳か。",
-   "en": "",
+   "en": "Ohhh, I get it. And over the ages, that turned into the legend[p]that you can go to heaven if you use the Holy Shell.",
    "layout": [
     [
      1,
@@ -9458,7 +9458,7 @@
    "scene": "#SS_57",
    "speaker": "セシル",
    "jp": "なんにせよ、そのホーリーシェル\nがあれば、ゼルトサークルから、\nベルガへと箱船を送れるわけね。",
-   "en": "",
+   "en": "Anyway, if we have that Holy Shell, we can send the ark from Zelt Circle to Belga, right?",
    "layout": [
     [
      1,
@@ -9483,7 +9483,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "多分……この箱船の機能が、完全\nなら……ゼルトサークルに行ってみ\nないと。",
-   "en": "",
+   "en": "Probably... if this ark is in full working order... We'd have to go to Zelt Circle and see.",
    "layout": [
     [
      1,
@@ -9508,7 +9508,7 @@
    "scene": "#SS_57",
    "speaker": "パティ",
    "jp": "不安だなー。なんせこの箱船、\nガタきてるもんね。",
-   "en": "",
+   "en": "I'm worrieeed. I mean, this ark's kinda falling apart, y'know?",
    "layout": [
     [
      1,
@@ -9533,7 +9533,7 @@
    "scene": "#SS_57",
    "speaker": "シルファーナ",
    "jp": "でも、肝心のホーリーシェルは\nどこにあるの？",
-   "en": "",
+   "en": "But where is the Holy Shell? That's what matters most.",
    "layout": [
     [
      1,
@@ -9558,7 +9558,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "それは……分からないんです。",
-   "en": "",
+   "en": "That's... something I don't know.",
    "layout": [
     [
      1,
@@ -9583,7 +9583,7 @@
    "scene": "#SS_57",
    "speaker": "レシオン",
    "jp": "チロルさん分からないんですか。",
-   "en": "",
+   "en": "Do you have any idea, Tirol-san?",
    "layout": [
     [
      1,
@@ -9608,7 +9608,7 @@
    "scene": "#SS_57",
    "speaker": "チロル",
    "jp": "うーん。あたしだって、今の話\n聞いて驚いてるくらいだから。",
-   "en": "",
+   "en": "Hmmm. Well, I'm as surprised as anybody by what I just heard.",
    "layout": [
     [
      1,
@@ -9633,7 +9633,7 @@
    "scene": "#SS_57",
    "speaker": "ネリー",
    "jp": "ネリーさん知ってますけどー。",
-   "en": "",
+   "en": "Nelly-san knows, thooough!",
    "layout": [
     [
      1,
@@ -9658,7 +9658,7 @@
    "scene": "#SS_57",
    "speaker": "一同",
    "jp": "えええー！？",
-   "en": "",
+   "en": "Whaaat!?",
    "layout": [
     [
      1,
@@ -9683,7 +9683,7 @@
    "scene": "#SS_57",
    "speaker": "レシオン",
    "jp": "ネリー、本当か？",
-   "en": "",
+   "en": "Nelly, is that true?",
    "layout": [
     [
      1,
@@ -9708,7 +9708,7 @@
    "scene": "#SS_57",
    "speaker": "ネリー",
    "jp": "ネリーさんは凄く正直でーす。",
-   "en": "",
+   "en": "Nelly-san is a veeery honest person!",
    "layout": [
     [
      1,
@@ -9733,7 +9733,7 @@
    "scene": "#SS_57",
    "speaker": "セシル",
    "jp": "あんたねー、何だって今まで黙っ\nてたのよー！",
-   "en": "",
+   "en": "Listen, you! Why on earth have you kept quiet about it all this tiiime!?",
    "layout": [
     [
      1,
@@ -9758,7 +9758,7 @@
    "scene": "#SS_57",
    "speaker": "ネリー",
    "jp": "ネリーさん、ホーリーシェルって\n名前は知りませんよー。位相魔封核\nなら知ってましたけどー。",
-   "en": "",
+   "en": "Nelly-san doesn't know the name 'Holy Shell', nooo! Just the phase mana-seal core.",
    "layout": [
     [
      1,
@@ -9783,7 +9783,7 @@
    "scene": "#SS_57",
    "speaker": "レシオン",
    "jp": "変なところで融通が聞かない奴だ\nな。ともかく何でもいいから教えて\nよ。",
-   "en": "",
+   "en": "You sure pick odd times to be so literal. Anyway, tell us what you know.",
    "layout": [
     [
      1,
@@ -9808,7 +9808,7 @@
    "scene": "#SS_57",
    "speaker": "ネリー",
    "jp": "はーい。",
-   "en": "",
+   "en": "Okaaay!",
    "layout": [
     [
      1,
@@ -9833,7 +9833,7 @@
    "scene": "#SS_57",
    "speaker": "プルプル",
    "jp": "プルプル！",
-   "en": "",
+   "en": "Wobble!",
    "layout": [
     [
      1,
@@ -9858,7 +9858,7 @@
    "scene": "#SS_57",
    "speaker": "ネリー",
    "jp": "いいですかー。みなさん聞いてま\nすかー。",
-   "en": "",
+   "en": "Is everybody ready? Is everybody listeniiing?",
    "layout": [
     [
      1,
@@ -9883,7 +9883,7 @@
    "scene": "#SS_57",
    "speaker": "チロル",
    "jp": "はいはい、聞いてるわよ。",
-   "en": "",
+   "en": "Yes, yes, we're listening.",
    "layout": [
     [
      1,
@@ -9908,7 +9908,7 @@
    "scene": "#SS_57",
    "speaker": "ネリー",
    "jp": "ええとですねーいわゆるホーリー\nシェルは、三つのパーツから出来て\nいます。",
-   "en": "",
+   "en": "Um, weeell, the so-called Holy Shell is made up of three parts.",
    "layout": [
     [
      1,
@@ -9933,7 +9933,7 @@
    "scene": "#SS_57",
    "speaker": "ネリー",
    "jp": "そしてそれは、すべて別の場所に\nありますです。",
-   "en": "",
+   "en": "And they are all in different places, they are indeed.",
    "layout": [
     [
      1,
@@ -9958,7 +9958,7 @@
    "scene": "#SS_57",
    "speaker": "レシオン",
    "jp": "ふんふん。",
-   "en": "",
+   "en": "Uh-huh.",
    "layout": [
     [
      1,
@@ -9983,7 +9983,7 @@
    "scene": "#SS_57",
    "speaker": "ネリー",
    "jp": "一つは元老院が保管することに\nなってます。",
-   "en": "",
+   "en": "One is supposed to be in the keeping of the Senate.",
    "layout": [
     [
      1,
@@ -10008,7 +10008,7 @@
    "scene": "#SS_57",
    "speaker": "シルファーナ",
    "jp": "それ、エルセリオ時代の話ですよ\nね。となると……今なら枢機卿会っ\nてことかしら？",
-   "en": "",
+   "en": "That was in the age of Elserio, wasn't it? So today... would it be the College of Cardinals?",
    "layout": [
     [
      1,
@@ -10033,7 +10033,7 @@
    "scene": "#SS_57",
    "speaker": "ネリー",
    "jp": "もう一つは大神官が保管していま\nす。",
-   "en": "",
+   "en": "Another is in the keeping of the High Priest.",
    "layout": [
     [
      1,
@@ -10058,7 +10058,7 @@
    "scene": "#SS_57",
    "speaker": "セシル",
    "jp": "大神官って？",
-   "en": "",
+   "en": "What's a High Priest?",
    "layout": [
     [
      1,
@@ -10083,7 +10083,7 @@
    "scene": "#SS_57",
    "speaker": "ヒースクリフ",
    "jp": "今で言う教皇だ。",
-   "en": "",
+   "en": "What we would now call the Pope.",
    "layout": [
     [
      1,
@@ -10108,7 +10108,7 @@
    "scene": "#SS_57",
    "speaker": "ヒースクリフ",
    "jp": "仮に、前教皇から受け継いだとす\nれば、フィレネスの奴が持っている\nことになるな。",
-   "en": "",
+   "en": "If it was handed down from the previous Pope, then that wretch Philenes has it now.",
    "layout": [
     [
      1,
@@ -10133,7 +10133,7 @@
    "scene": "#SS_57",
    "speaker": "ネリー",
    "jp": "そして残りの一つは、ガネス島の\n王立文書庫に保管されてまーす。",
-   "en": "",
+   "en": "And the last one is kept in the Royal Library on Ganes Islaaand!",
    "layout": [
     [
      1,
@@ -10158,7 +10158,7 @@
    "scene": "#SS_57",
    "speaker": "パティ",
    "jp": "なーんだ。全部わかってんじゃな\nい。",
-   "en": "",
+   "en": "Oh, is that aaall? Then we know where everything is!",
    "layout": [
     [
      1,
@@ -10183,7 +10183,7 @@
    "scene": "#SS_57",
    "speaker": "パティ",
    "jp": "それじゃ、フィレネスと枢機卿を\nやっつけて、そのなんとか図書館に\n行けば万事解決よ。",
-   "en": "",
+   "en": "So we beat up Philenes and the Cardinals, go to that whatsit library, and it's all solved!",
    "layout": [
     [
      1,
@@ -10208,7 +10208,7 @@
    "scene": "#SS_57",
    "speaker": "チロル",
    "jp": "ありゃりゃー、そりゃやばいわ。",
-   "en": "",
+   "en": "Uh-ohhh. Now that's a problem.",
    "layout": [
     [
      1,
@@ -10233,7 +10233,7 @@
    "scene": "#SS_57",
    "speaker": "レシオン",
    "jp": "チロルさん、どうかしたんです\nか？",
-   "en": "",
+   "en": "Is something wrong, Tirol-san?",
    "layout": [
     [
      1,
@@ -10258,7 +10258,7 @@
    "scene": "#SS_57",
    "speaker": "ヒースクリフ",
    "jp": "ガネス島の文書庫は海底に沈んで\nいるんだ。",
-   "en": "",
+   "en": "The library on Ganes Island lies at the bottom of the sea.",
    "layout": [
     [
      1,
@@ -10283,7 +10283,7 @@
    "scene": "#SS_57",
    "speaker": "チロル",
    "jp": "そう。公国暦１３２年、ガネス\n島付近で海底火山の爆発が起こっ\nてね。",
-   "en": "",
+   "en": "Right. In Principality year 132, an undersea volcano erupted near Ganes Island.",
    "layout": [
     [
      1,
@@ -10308,7 +10308,7 @@
    "scene": "#SS_57",
    "speaker": "チロル",
    "jp": "一瞬にしてガネス島は海に沈んだ\nの。文書庫もろともね。",
-   "en": "",
+   "en": "Ganes Island sank into the sea in an instant. And the library went down with it.",
    "layout": [
     [
      1,
@@ -10333,7 +10333,7 @@
    "scene": "#SS_57",
    "speaker": "セシル",
    "jp": "そんな……いくらなんでもこの\n箱船、海に潜れないんでしょ？",
-   "en": "",
+   "en": "Oh no... I mean, even this ark can't go underwater, can it?",
    "layout": [
     [
      1,
@@ -10358,7 +10358,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "はい……でも、乗組員だけなら、\n船内の移転装置を使って、セラ上の\nどこへでも送ることができます。",
-   "en": "",
+   "en": "No... But if it's only the crew, the ship's transfer device can send us anywhere on Cera.",
    "layout": [
     [
      1,
@@ -10383,7 +10383,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "で、でも……",
-   "en": "",
+   "en": "B-but...",
    "layout": [
     [
      1,
@@ -10408,7 +10408,7 @@
    "scene": "#SS_57",
    "speaker": "シルファーナ",
    "jp": "……どうしたの？　ルルちゃん、\n……泣いてるの？",
-   "en": "",
+   "en": "...What's wrong? Lulu-chan... are you crying?",
    "layout": [
     [
      1,
@@ -10433,7 +10433,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "私、分かったんです。今までの\nこと全部分かったし思い出したんで\nす。",
-   "en": "",
+   "en": "I understand now. Everything that's happened. I understand it all, and I remember it all.",
    "layout": [
     [
      1,
@@ -10458,7 +10458,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "今頃になって遅いですけど……",
-   "en": "",
+   "en": "I know it's much too late now...",
    "layout": [
     [
      1,
@@ -10483,7 +10483,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "もっと早く分かっていれば……\nごめんなさい……",
-   "en": "",
+   "en": "If only I'd understood sooner... I'm sorry...",
    "layout": [
     [
      1,
@@ -10508,7 +10508,7 @@
    "scene": "#SS_57",
    "speaker": "レシオン",
    "jp": "ルルちゃん、どういうことなん\nだ？",
-   "en": "",
+   "en": "Lulu-chan, what do you mean?",
    "layout": [
     [
      1,
@@ -10533,7 +10533,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "装置が故障してるんです。",
-   "en": "",
+   "en": "The device is broken.",
    "layout": [
     [
      1,
@@ -10558,7 +10558,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "一番安全なＹ軸のみの移送でも、\n正しく移送される確率は９０パーセ\nント……",
-   "en": "",
+   "en": "Even the safest transfer, along the Y-axis alone, has a 90 percent chance of going right...",
    "layout": [
     [
      1,
@@ -10583,7 +10583,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "ひょっとしたら、別の場所や全然\n知らない世界に飛ばされるかもしれ\nないんです。",
-   "en": "",
+   "en": "We might be thrown somewhere else, or into a world we don't know at all.",
    "layout": [
     [
      1,
@@ -10608,7 +10608,7 @@
    "scene": "#SS_57",
    "speaker": "パティ",
    "jp": "９０パーセント？　余裕じゃな\nい！",
-   "en": "",
+   "en": "90 percent? That's a piece of caaake!",
    "layout": [
     [
      1,
@@ -10633,7 +10633,7 @@
    "scene": "#SS_57",
    "speaker": "ヒースクリフ",
    "jp": "確率論的には、全員成功しても、\n一人か二人失敗してもおかしくない\nな。",
-   "en": "",
+   "en": "Statistically, we may all succeed, or one or two of us may fail. Neither would be odd.",
    "layout": [
     [
      1,
@@ -10658,7 +10658,7 @@
    "scene": "#SS_57",
    "speaker": "パティ",
    "jp": "えー？　てことは……余裕じゃな\nいんだね。",
-   "en": "",
+   "en": "Huuuh? So that means... it's not a piece of cake.",
    "layout": [
     [
      1,
@@ -10683,7 +10683,7 @@
    "scene": "#SS_57",
    "speaker": "セシル",
    "jp": "どうする？　隊長さん。あなたの\n決断に任せるわよ。",
-   "en": "",
+   "en": "What'll it be, Captain? I'm leaving the decision to you.",
    "layout": [
     [
      1,
@@ -10708,7 +10708,7 @@
    "scene": "#SS_57",
    "speaker": "レシオン",
    "jp": "俺はやるに決まってるだろ。で\nも、みんなに強制することは出来\nないよ。各自の意志に任せるさ。",
-   "en": "",
+   "en": "I'm going, of course. But I can't force anyone else. I'll leave it up to each of you.",
    "layout": [
     [
      1,
@@ -10733,7 +10733,7 @@
    "scene": "#SS_57",
    "speaker": "シルファーナ",
    "jp": "あなたが行くなら、私も行きま\nす。",
-   "en": "",
+   "en": "If you're going, then I'm going too.",
    "layout": [
     [
      1,
@@ -10758,7 +10758,7 @@
    "scene": "#SS_57",
    "speaker": "パティ",
    "jp": "仕方ないよね。おっかないけど\n行くしかないよね。",
-   "en": "",
+   "en": "Guess there's no way around it. It's scary, but we've just gotta go, huh?",
    "layout": [
     [
      1,
@@ -10783,7 +10783,7 @@
    "scene": "#SS_57",
    "speaker": "チロル",
    "jp": "みんな結論は出てるらしいわね。",
-   "en": "",
+   "en": "Looks like everybody's made up their minds.",
    "layout": [
     [
      1,
@@ -10808,7 +10808,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "すみません……私……",
-   "en": "",
+   "en": "I'm sorry... I...",
    "layout": [
     [
      1,
@@ -10833,7 +10833,7 @@
    "scene": "#SS_57",
    "speaker": "アリシア",
    "jp": "ルルちゃん。全部自分で背負い込\nもうとしちゃだめよ。子供は大人に\n甘える権利があるんだから。",
-   "en": "",
+   "en": "Lulu-chan, you mustn't try to shoulder it all. A child has every right to lean on adults.",
    "layout": [
     [
      1,
@@ -10858,7 +10858,7 @@
    "scene": "#SS_57",
    "speaker": "ルル",
    "jp": "……ありがとうございます。\nアリシアさん。",
-   "en": "",
+   "en": "...Thank you very much, Alicia-san.",
    "layout": [
     [
      1,
@@ -10883,7 +10883,7 @@
    "scene": "#SS_57",
    "speaker": "ヒースクリフ",
    "jp": "すると行き先は、ゼルトサークル\nだな。",
-   "en": "",
+   "en": "Then our destination is Zelt Circle.",
    "layout": [
     [
      1,
@@ -10908,7 +10908,7 @@
    "scene": "#SS_58",
    "speaker": "パティ",
    "jp": "だけど随分面倒な話になっちゃっ\nたね。",
-   "en": "",
+   "en": "This sure turned into a biiig pain, though, huh?",
    "layout": [
     [
      1,
@@ -10933,7 +10933,7 @@
    "scene": "#SS_58",
    "speaker": "セシル",
    "jp": "それもこれも公国軍や教会が天球\nを破壊するからよ。",
-   "en": "",
+   "en": "All because the Principality's army and the church go around destroying Spheres.",
    "layout": [
     [
      1,
@@ -10958,7 +10958,7 @@
    "scene": "#SS_58",
    "speaker": "セシル",
    "jp": "自分の首をしめてるってことが、\n分からないのかしらね、あの連中。",
-   "en": "",
+   "en": "Doesn't that bunch realize they're digging their own graves?",
    "layout": [
     [
      1,
@@ -10983,7 +10983,7 @@
    "scene": "#SS_58",
    "speaker": "アリシア",
    "jp": "天球の破壊が、自分たちの行った\n偉業になるってことしか考えてない\nのよ。",
-   "en": "",
+   "en": "All they can think of is that destroying the Spheres will be their great achievement.",
    "layout": [
     [
      1,
@@ -11008,7 +11008,7 @@
    "scene": "#SS_58",
    "speaker": "アリシア",
    "jp": "名誉欲の亡者だから、彼らは。",
-   "en": "",
+   "en": "They'll do anything for glory, you see.",
    "layout": [
     [
      1,
@@ -11033,7 +11033,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "本当にそうかしら。本当に、\nフィレネスは頭が悪いのかしら。",
-   "en": "",
+   "en": "Is that really all it is? Is Philenes really that stupid?",
    "layout": [
     [
      1,
@@ -11058,7 +11058,7 @@
    "scene": "#SS_58",
    "speaker": "レシオン",
    "jp": "どういうことですか、チロルさ\nん？",
-   "en": "",
+   "en": "What do you mean, Tirol-san?",
    "layout": [
     [
      1,
@@ -11083,7 +11083,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "あのね。実はあたし、凄く恐ろし\nい考えにずっと取りつかれてたの。",
-   "en": "",
+   "en": "You see, the truth is, there's a really terrifying idea I haven't been able to shake.",
    "layout": [
     [
      1,
@@ -11108,7 +11108,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "でもね。今回の事件でその疑惑、\n確信に近づいてる。",
-   "en": "",
+   "en": "And after what just happened, that suspicion's getting close to a certainty.",
    "layout": [
     [
      1,
@@ -11133,7 +11133,7 @@
    "scene": "#SS_58",
    "speaker": "パティ",
    "jp": "だからー、どういうことなのよ？",
-   "en": "",
+   "en": "Come ooon, what do you mean?",
    "layout": [
     [
      1,
@@ -11158,7 +11158,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "『ゼルアザ』がベルガで復活しつ\nつあるっていう話に、フィレネスが\n本当に耳を傾けなかったのかしら？",
-   "en": "",
+   "en": "They told Philenes that 'Zelaza' was coming back to life on Belga. Did he really not listen?",
    "layout": [
     [
      1,
@@ -11183,7 +11183,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "あの、恐ろしく悪知恵が働く\nタヌキが、今回だけは不用意に\n闇の天球を破壊したのかしら？",
-   "en": "",
+   "en": "Would that fiendishly cunning old fox get careless just this once, and destroy a Dark Sphere?",
    "layout": [
     [
      1,
@@ -11208,7 +11208,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "もし、そうでなかったら。",
-   "en": "",
+   "en": "And if that's not what happened...",
    "layout": [
     [
      1,
@@ -11233,7 +11233,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "奴が『ゼルアザ』の復活を百も\n承知で天球を破壊したのだとした\nら……",
-   "en": "",
+   "en": "If he destroyed the Sphere knowing full well that 'Zelaza' was coming back...",
    "layout": [
     [
      1,
@@ -11258,7 +11258,7 @@
    "scene": "#SS_58",
    "speaker": "セシル",
    "jp": "まっさかー。それじゃフィレネス\nは『死』の復活を野放しにしようと\nしてるってこと？",
-   "en": "",
+   "en": "Oh, come ooon. You mean Philenes is going to let 'Death' come back and run loose?",
    "layout": [
     [
      1,
@@ -11283,7 +11283,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "違うの。あたしが考えてるのは、\nもっとはるかに恐ろしいことなの。",
-   "en": "",
+   "en": "No. What I'm thinking of is something far, far more terrifying.",
    "layout": [
     [
      1,
@@ -11308,7 +11308,7 @@
    "scene": "#SS_58",
    "speaker": "レシオン",
    "jp": "どういうことですか、チロルさ\nん。",
-   "en": "",
+   "en": "What do you mean, Tirol-san?",
    "layout": [
     [
      1,
@@ -11333,7 +11333,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "みんな、今までに起こったこと、\n何かおかしいと思わない？",
-   "en": "",
+   "en": "Everybody, doesn't something strike you as odd about all that's happened so far?",
    "layout": [
     [
      1,
@@ -11358,7 +11358,7 @@
    "scene": "#SS_58",
    "speaker": "シルファーナ",
    "jp": "何がですか。",
-   "en": "",
+   "en": "What would that be?",
    "layout": [
     [
      1,
@@ -11383,7 +11383,7 @@
    "scene": "#SS_58",
    "speaker": "ヒースクリフ",
    "jp": "君が言っているのは、闇の天球に\nついてのことだね。",
-   "en": "",
+   "en": "You are speaking of the Dark Spheres, are you not?",
    "layout": [
     [
      1,
@@ -11408,7 +11408,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "そうなんです。",
-   "en": "",
+   "en": "That's right.",
    "layout": [
     [
      1,
@@ -11433,7 +11433,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "いい？　闇の天球の役割がベルガ\nの軌道を、楕円に歪めるためのもの\nだってことは実証済みよね。",
-   "en": "",
+   "en": "Okay? We've proven what the Dark Spheres are for: bending Belga's orbit into an ellipse.",
    "layout": [
     [
      1,
@@ -11458,7 +11458,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "現にどんどんベルガは、セラから\n離れていっているわ。",
-   "en": "",
+   "en": "And sure enough, Belga's moving farther and farther away from Cera.",
    "layout": [
     [
      1,
@@ -11483,7 +11483,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "それでは、ここで質問。",
-   "en": "",
+   "en": "So now, here's a question.",
    "layout": [
     [
      1,
@@ -11508,7 +11508,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "ベルガの軌道はいつ、誰が、何の\nために、楕円に歪めたのかしら？",
-   "en": "",
+   "en": "When was Belga's orbit bent into an ellipse, who did it, and what for?",
    "layout": [
     [
      1,
@@ -11533,7 +11533,7 @@
    "scene": "#SS_58",
    "speaker": "セシル",
    "jp": "はいっ！",
-   "en": "",
+   "en": "Ooh, me!",
    "layout": [
     [
      1,
@@ -11558,7 +11558,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "それではセシルさん、答えてくだ\nさい。まずは『いつ』？",
-   "en": "",
+   "en": "All right, Cecile-san, your answers, please. First of all, 'when'?",
    "layout": [
     [
      1,
@@ -11583,7 +11583,7 @@
    "scene": "#SS_58",
    "speaker": "セシル",
    "jp": "『大破局』の前、公国暦マイナス\n４、５０年頃です。",
-   "en": "",
+   "en": "Before the 'Great Catastrophe', around Principality year minus 40 or 50.",
    "layout": [
     [
      1,
@@ -11608,7 +11608,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "それでは『誰が』？",
-   "en": "",
+   "en": "Next, 'who'?",
    "layout": [
     [
      1,
@@ -11633,7 +11633,7 @@
    "scene": "#SS_58",
    "speaker": "セシル",
    "jp": "ベルガに住む、ベルガードたちで\nす。",
-   "en": "",
+   "en": "The Belgards, who lived on Belga.",
    "layout": [
     [
      1,
@@ -11658,7 +11658,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "『何のために』？",
-   "en": "",
+   "en": "'What for'?",
    "layout": [
     [
      1,
@@ -11683,7 +11683,7 @@
    "scene": "#SS_58",
    "speaker": "セシル",
    "jp": "ベルガから、セラを侵略するため\nです。",
-   "en": "",
+   "en": "To invade Cera from Belga.",
    "layout": [
     [
      1,
@@ -11708,7 +11708,7 @@
    "scene": "#SS_58",
    "speaker": "アリシア",
    "jp": "移住よ。",
-   "en": "",
+   "en": "To migrate.",
    "layout": [
     [
      1,
@@ -11733,7 +11733,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "ま、それはどっちでもいいけど…",
-   "en": "",
+   "en": "Well, either one's fine, but...",
    "layout": [
     [
      1,
@@ -11758,7 +11758,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "だとしたらね、何でベルガの軌道\nを楕円に歪める天球が、セラ側にあ\nるの？",
-   "en": "",
+   "en": "If that's so, why are the Spheres that bend Belga's orbit here on Cera?",
    "layout": [
     [
      1,
@@ -11783,7 +11783,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "当時、空の彼方の、ベルガにいた\nベルガードたちがどうやればセラの\n大地に闇の天球を作れるの？",
-   "en": "",
+   "en": "Back then, the Belgards were on Belga, way out beyond the sky.[p]So how could they build Dark Spheres on the soil of Cera?",
    "layout": [
     [
      1,
@@ -11808,7 +11808,7 @@
    "scene": "#SS_58",
    "speaker": "ルル",
    "jp": "言われてみれば……確かにおかし\nいですね。",
-   "en": "",
+   "en": "Now that you mention it... that certainly is strange.",
    "layout": [
     [
      1,
@@ -11833,7 +11833,7 @@
    "scene": "#SS_58",
    "speaker": "パティ",
    "jp": "わ、分かるよ。いっとくけど、\nパティにも分かるからね！",
-   "en": "",
+   "en": "I-I get it! Just so you know, Patty gets it too, okaaay!?",
    "layout": [
     [
      1,
@@ -11858,7 +11858,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "それだけじゃないわ。今、モン\nスターの活動が各地で活発化して\nいるのはなぜ？",
-   "en": "",
+   "en": "And that's not all. Why are monsters getting more active all over the place right now?",
    "layout": [
     [
      1,
@@ -11883,7 +11883,7 @@
    "scene": "#SS_58",
    "speaker": "レシオン",
    "jp": "『死』が復活しようとしているか\nら、だと思う。",
-   "en": "",
+   "en": "Because 'Death' is coming back to life, I think.",
    "layout": [
     [
      1,
@@ -11908,7 +11908,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "あたしもそう思う。仮に、それを\n正しいとしましょ。",
-   "en": "",
+   "en": "I think so too. Let's say, for now, that that's correct.",
    "layout": [
     [
      1,
@@ -11933,7 +11933,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "それじゃ、毎年ベルガが接近する\nたびに、セラに災害が起こるのは、\nなぜ？",
-   "en": "",
+   "en": "Then why do disasters strike Cera every year when Belga comes close?",
    "layout": [
     [
      1,
@@ -11958,7 +11958,7 @@
    "scene": "#SS_58",
    "speaker": "セシル",
    "jp": "うーんと、それも『死』の仕業で\nしょ。",
-   "en": "",
+   "en": "Ummm, that's the work of 'Death' too, right?",
    "layout": [
     [
      1,
@@ -11983,7 +11983,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "あたしもそう教えられてきた。",
-   "en": "",
+   "en": "That's what I was always taught, too.",
    "layout": [
     [
      1,
@@ -12008,7 +12008,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "じゃあ、その災害が今、例年に\n比べて、めっきり少なくなってき\nているのはなぜ？",
-   "en": "",
+   "en": "Then why are there so many fewer of those disasters now than in other years?",
    "layout": [
     [
      1,
@@ -12033,7 +12033,7 @@
    "scene": "#SS_58",
    "speaker": "レシオン",
    "jp": "確かに……ちぐはぐだよな。",
-   "en": "",
+   "en": "You're right... It doesn't add up.",
    "layout": [
     [
      1,
@@ -12058,7 +12058,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "ベルガが遠ざかってるのに、モン\nスターの活動は活発になってる。",
-   "en": "",
+   "en": "Belga's moving away, and yet the monsters are getting more active.",
    "layout": [
     [
      1,
@@ -12083,7 +12083,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "だったら、津波や竜巻も激しく\nなってなきゃおかしいでしょ。",
-   "en": "",
+   "en": "In that case, the tidal waves and tornadoes ought to be getting worse too, right?",
    "layout": [
     [
      1,
@@ -12108,7 +12108,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "考えてみれば、モンスターはとも\nかく津波や竜巻は自然現象でしょ。",
-   "en": "",
+   "en": "Come to think of it, monsters aside, tidal waves and tornadoes are natural phenomena.",
    "layout": [
     [
      1,
@@ -12133,7 +12133,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "それを、『ゼルアザ』の仕業だと\n考える必要は全く無いのよ。",
-   "en": "",
+   "en": "There's no need whatsoever to think they're the work of 'Zelaza'.",
    "layout": [
     [
      1,
@@ -12158,7 +12158,7 @@
    "scene": "#SS_58",
    "speaker": "ヒースクリフ",
    "jp": "災害については、単純にベルガが\n接近することによる物理現象だとい\nうことだね。",
-   "en": "",
+   "en": "So the disasters are simply a physical effect of Belga drawing near. Is that it?",
    "layout": [
     [
      1,
@@ -12183,7 +12183,7 @@
    "scene": "#SS_58",
    "speaker": "セシル",
    "jp": "『死』の仕業だってのは迷信だっ\nてこと？",
-   "en": "",
+   "en": "You mean it's just a superstition that they're the work of 'Death'?",
    "layout": [
     [
      1,
@@ -12208,7 +12208,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "迷信だったらいいのよ。迷信じゃ\nなくて……嘘だったら。",
-   "en": "",
+   "en": "Superstition would be fine. But if it's not superstition... What if it's a lie?",
    "layout": [
     [
      1,
@@ -12233,7 +12233,7 @@
    "scene": "#SS_58",
    "speaker": "シルファーナ",
    "jp": "嘘……？",
-   "en": "",
+   "en": "A lie...?",
    "layout": [
     [
      1,
@@ -12258,7 +12258,7 @@
    "scene": "#SS_58",
    "speaker": "ヒースクリフ",
    "jp": "聞かせてもらおうじゃないか。\nチロル君には考えがあるようだね。",
-   "en": "",
+   "en": "Let us hear it, then. You seem to have an idea, Tirol-kun.",
    "layout": [
     [
      1,
@@ -12283,7 +12283,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "それがなんなのか、正直言って\n分かりません、ヒースクリフさん。",
-   "en": "",
+   "en": "To be honest, I don't know what it is, Heathcliff-san.",
    "layout": [
     [
      1,
@@ -12308,7 +12308,7 @@
    "scene": "#SS_58",
    "speaker": "チロル",
    "jp": "でも、それは多分、私たちには\n想像も出来ないようなことだと、\n思うんです。",
-   "en": "",
+   "en": "But I think it's probably something we can't even begin to imagine.",
    "layout": [
     [
      1,
@@ -12333,7 +12333,7 @@
    "scene": "#SS_58",
    "speaker": "パティ",
    "jp": "チロルさん、怖いよ……マジに\nなんないでよ。",
-   "en": "",
+   "en": "You're scaring me, Tirol-san... Don't get so serious, okay?",
    "layout": [
     [
      1,
@@ -12358,7 +12358,7 @@
    "scene": "#SS_59AR",
    "speaker": "レシオン",
    "jp": "はい、開いてます。",
-   "en": "",
+   "en": "Come in, it's open.",
    "layout": [
     [
      1,
@@ -12383,7 +12383,7 @@
    "scene": "#SS_59AR",
    "speaker": "レシオン",
    "jp": "アリシア……",
-   "en": "",
+   "en": "Alicia...",
    "layout": [
     [
      1,
@@ -12408,7 +12408,7 @@
    "scene": "#SS_59AR",
    "speaker": "アリシア",
    "jp": "それ、厄介な奴が来たなって顔？",
-   "en": "",
+   "en": "Is that your 'oh, here comes trouble' face?",
    "layout": [
     [
      1,
@@ -12433,7 +12433,7 @@
    "scene": "#SS_59AR",
    "speaker": "レシオン",
    "jp": "そう見えるか？",
-   "en": "",
+   "en": "Does it look like that?",
    "layout": [
     [
      1,
@@ -12458,7 +12458,7 @@
    "scene": "#SS_59AR",
    "speaker": "アリシア",
    "jp": "そうも取れるわ。",
-   "en": "",
+   "en": "It could be taken that way.",
    "layout": [
     [
      1,
@@ -12483,7 +12483,7 @@
    "scene": "#SS_59AR",
    "speaker": "レシオン",
    "jp": "相変わらず毒舌だな。",
-   "en": "",
+   "en": "Sharp-tongued as ever, huh?",
    "layout": [
     [
      1,
@@ -12508,7 +12508,7 @@
    "scene": "#SS_59AR",
    "speaker": "アリシア",
    "jp": "でもね。人から好かれないって、\n時には役に立つものよ。",
-   "en": "",
+   "en": "You know, though, not being liked does have its uses at times.",
    "layout": [
     [
      1,
@@ -12533,7 +12533,7 @@
    "scene": "#SS_59AR",
    "speaker": "レシオン",
    "jp": "そうか？",
-   "en": "",
+   "en": "Does it?",
    "layout": [
     [
      1,
@@ -12558,7 +12558,7 @@
    "scene": "#SS_59AR",
    "speaker": "アリシア",
    "jp": "私が転移の時にどこか別の世界に\n飛ばされても、人が悲しむこともな\nいでしょ。",
-   "en": "",
+   "en": "If the transfer throws me into some other world, nobody will have to grieve over it.",
    "layout": [
     [
      1,
@@ -12583,7 +12583,7 @@
    "scene": "#SS_59AR",
    "speaker": "レシオン",
    "jp": "そんなことないだろ。君がいい人\nだって事はもうみんなにばれてる\nよ。",
-   "en": "",
+   "en": "That's not true. By now everybody's figured out that you're a good person.",
    "layout": [
     [
      1,
@@ -12608,7 +12608,7 @@
    "scene": "#SS_59AR",
    "speaker": "アリシア",
    "jp": "いい人だって思われるのと、好か\nれてるってのは別の次元の話よ。",
-   "en": "",
+   "en": "Being thought a good person and being liked are two entirely different matters.",
    "layout": [
     [
      1,
@@ -12633,7 +12633,7 @@
    "scene": "#SS_59AR",
    "speaker": "レシオン",
    "jp": "何だか今日はいつにもまして、\nすてばちな物のいい方するんだな。",
-   "en": "",
+   "en": "You sound like you've given up on everything. Even more than usual today.",
    "layout": [
     [
      1,
@@ -12658,7 +12658,7 @@
    "scene": "#SS_59AR",
    "speaker": "アリシア",
    "jp": "元々の性分よ。",
-   "en": "",
+   "en": "It's simply my nature.",
    "layout": [
     [
      1,
@@ -12683,7 +12683,7 @@
    "scene": "#SS_59AR",
    "speaker": "レシオン",
    "jp": "要するに、自分がいなくなったら\n人から悲しまれたいんだろ。",
-   "en": "",
+   "en": "What it comes down to is, you want people to be sad if you're gone, right?",
    "layout": [
     [
      1,
@@ -12708,7 +12708,7 @@
    "scene": "#SS_59AR",
    "speaker": "アリシア",
    "jp": "何よ！　分かったようなこと言わ\nないでよ！",
-   "en": "",
+   "en": "What!? Don't talk as if you understand me!",
    "layout": [
     [
      1,
@@ -12733,7 +12733,7 @@
    "scene": "#SS_59AR",
    "speaker": "レシオン",
    "jp": "あ、ごめん……",
-   "en": "",
+   "en": "Oh, sorry...",
    "layout": [
     [
      1,
@@ -12758,7 +12758,7 @@
    "scene": "#SS_59AR",
    "speaker": "アリシア",
    "jp": "いえ……ごめんなさい、素直じゃ\nなくて。あなたには、何でも見透か\nされちゃうみたいね。",
-   "en": "",
+   "en": "No... I'm sorry. I can't seem to be honest. You always see right through me, don't you?",
    "layout": [
     [
      1,
@@ -12783,7 +12783,7 @@
    "scene": "#SS_59AR",
    "speaker": "レシオン",
    "jp": "そうなのか？",
-   "en": "",
+   "en": "Really?",
    "layout": [
     [
      1,
@@ -12808,7 +12808,7 @@
    "scene": "#SS_59AR",
    "speaker": "アリシア",
    "jp": "そうよ。だから怖いの……あなた\nと話すのは。",
-   "en": "",
+   "en": "You do. That's why I'm scared... of talking to you.",
    "layout": [
     [
      1,
@@ -12833,7 +12833,7 @@
    "scene": "#SS_59AR",
    "speaker": "レシオン",
    "jp": "怖い？　それを言ったら、俺だっ\nてアリシアと話すのはおっかないけ\nどな。",
-   "en": "",
+   "en": "Scared? If it comes to that, I'm pretty scared of talking to you too, Alicia.",
    "layout": [
     [
      1,
@@ -12858,7 +12858,7 @@
    "scene": "#SS_59AR",
    "speaker": "アリシア",
    "jp": "フフ……それじゃあ、怖い女の子\nはそろそろ退散するわね。お休みな\nさい。",
-   "en": "",
+   "en": "Heh heh... Then this scary girl had better be on her way. Good night.",
    "layout": [
     [
      1,
@@ -12883,7 +12883,7 @@
    "scene": "#SS_59AR",
    "speaker": "レシオン",
    "jp": "お休み。",
-   "en": "",
+   "en": "Good night.",
    "layout": [
     [
      1,
@@ -12908,7 +12908,7 @@
    "scene": "#SS_59AR",
    "speaker": "アリシア",
    "jp": "あ、そうだ。一応、今のうちに\nお別れしておいたほうがいいわね。",
-   "en": "",
+   "en": "Oh, yes. I suppose I'd better say my goodbyes now, just in case.",
    "layout": [
     [
      1,
@@ -12933,7 +12933,7 @@
    "scene": "#SS_59AR",
    "speaker": "アリシア",
    "jp": "ありがとう……今まで優しくして\nくれて……さよなら。",
-   "en": "",
+   "en": "Thank you... for being so kind to me all this time... Goodbye.",
    "layout": [
     [
      1,
@@ -12958,7 +12958,7 @@
    "scene": "#SS_59PA",
    "speaker": "レシオン",
    "jp": "はい、開いてます。",
-   "en": "",
+   "en": "Come in, it's open.",
    "layout": [
     [
      1,
@@ -12983,7 +12983,7 @@
    "scene": "#SS_59PA",
    "speaker": "レシオン",
    "jp": "パティ……どうしたんだ？",
-   "en": "",
+   "en": "Patty... What's wrong?",
    "layout": [
     [
      1,
@@ -13008,7 +13008,7 @@
    "scene": "#SS_59PA",
    "speaker": "パティ",
    "jp": "眠れないんだ……少年眠れる？",
-   "en": "",
+   "en": "I can't sleep... Can you sleep, Kid?",
    "layout": [
     [
      1,
@@ -13033,7 +13033,7 @@
    "scene": "#SS_59PA",
    "speaker": "レシオン",
    "jp": "まだ眠ってないからこうして起き\nてるんだけど。……怖いんだろ。",
-   "en": "",
+   "en": "I'm up because I'm not asleep yet, you know. ...You're scared, aren't you?",
    "layout": [
     [
      1,
@@ -13058,7 +13058,7 @@
    "scene": "#SS_59PA",
    "speaker": "パティ",
    "jp": "うん……ほんとは、パティ行きた\nくないんだ。",
-   "en": "",
+   "en": "Yeah... To tell the truth, Patty doesn't wanna go.",
    "layout": [
     [
      1,
@@ -13083,7 +13083,7 @@
    "scene": "#SS_59PA",
    "speaker": "レシオン",
    "jp": "ひょっとしたら、団長と離れ離れ\nになるかもしれないんだもんな。",
-   "en": "",
+   "en": "You might end up separated from the Commander, after all.",
    "layout": [
     [
      1,
@@ -13108,7 +13108,7 @@
    "scene": "#SS_59PA",
    "speaker": "パティ",
    "jp": "あのね。考えたんだ。手をつない\nでいれば、絶対に離れ離れにならな\nいってこと無いかなって。",
-   "en": "",
+   "en": "You know what? I was thinking. If we hold hands, maybe we'd never, ever get separated?",
    "layout": [
     [
      1,
@@ -13133,7 +13133,7 @@
    "scene": "#SS_59PA",
    "speaker": "レシオン",
    "jp": "どうなんだろうね。でも、一応\n団長と手をつないでいればいいよ。",
-   "en": "",
+   "en": "I wonder. But sure, just in case, you should hold hands with the Commander.",
    "layout": [
     [
      1,
@@ -13158,7 +13158,7 @@
    "scene": "#SS_59PA",
    "speaker": "パティ",
    "jp": "あ、そうだ。どうせならみんなで\n輪になって手をつなげばいいかも。",
-   "en": "",
+   "en": "Oh, I know! Maybe we could aaall get in a circle and hold hands!",
    "layout": [
     [
      1,
@@ -13183,7 +13183,7 @@
    "scene": "#SS_59PA",
    "speaker": "レシオン",
    "jp": "それ、名案だな。",
-   "en": "",
+   "en": "Hey, that's a great idea.",
    "layout": [
     [
      1,
@@ -13208,7 +13208,7 @@
    "scene": "#SS_59PA",
    "speaker": "パティ",
    "jp": "ううんと……それで……もう片方\nの手、少年が握るのって、駄目？",
-   "en": "",
+   "en": "Ummm... and then... could you hold my other hand, Kid? Would that be okay?",
    "layout": [
     [
      1,
@@ -13233,7 +13233,7 @@
    "scene": "#SS_59PA",
    "speaker": "レシオン",
    "jp": "え……駄目ってことは無いけど。",
-   "en": "",
+   "en": "Huh...? Well, that'd be okay with me, but...",
    "layout": [
     [
      1,
@@ -13258,7 +13258,7 @@
    "scene": "#SS_59PA",
    "speaker": "パティ",
    "jp": "男の人の手のほうが力強いし……\n駄目？",
-   "en": "",
+   "en": "A guy's got a stronger grip, so... is it okay?",
    "layout": [
     [
      1,
@@ -13283,7 +13283,7 @@
    "scene": "#SS_59PA",
    "speaker": "レシオン",
    "jp": "うん、分かった。俺はパティの\n手を握るよ。",
-   "en": "",
+   "en": "Okay, got it. I'll hold your hand, Patty.",
    "layout": [
     [
      1,
@@ -13308,7 +13308,7 @@
    "scene": "#SS_59PA",
    "speaker": "パティ",
    "jp": "絶対、手、離さないでね。約束だ\nよ。",
-   "en": "",
+   "en": "Don't ever, ever let go of my hand, okay? It's a promise.",
    "layout": [
     [
      1,
@@ -13333,7 +13333,7 @@
    "scene": "#SS_59PA",
    "speaker": "レシオン",
    "jp": "うん。約束する。",
-   "en": "",
+   "en": "Yeah. I promise.",
    "layout": [
     [
      1,
@@ -13358,7 +13358,7 @@
    "scene": "#SS_59PA",
    "speaker": "パティ",
    "jp": "実はね。それ言いたかったの。\nお休み。",
-   "en": "",
+   "en": "Actually, that's what I wanted to say. Good night.",
    "layout": [
     [
      1,
@@ -13383,7 +13383,7 @@
    "scene": "#SS_59PA",
    "speaker": "レシオン",
    "jp": "お休み。",
-   "en": "",
+   "en": "Good night.",
    "layout": [
     [
      1,
@@ -13408,7 +13408,7 @@
    "scene": "#SS_59PA",
    "speaker": "パティ",
    "jp": "あのさ、思いついたんだ……少年\nがあたしの体に両腕でしがみつくっ\nていうの……",
-   "en": "",
+   "en": "Um, I just thought of something... What if you hang on to me with both arms, Kid...?",
    "layout": [
     [
      1,
@@ -13433,7 +13433,7 @@
    "scene": "#SS_59PA",
    "speaker": "パティ",
    "jp": "その方が確実だと思うんだけど、\nやっぱり駄目？",
-   "en": "",
+   "en": "I think that'd be even safer, but... is that asking too much?",
    "layout": [
     [
      1,
@@ -13458,7 +13458,7 @@
    "scene": "#SS_59PA",
    "speaker": "レシオン",
    "jp": "そ、それはー。",
-   "en": "",
+   "en": "Th-that's, uhhh...",
    "layout": [
     [
      1,
@@ -13483,7 +13483,7 @@
    "scene": "#SS_59PA",
    "speaker": "パティ",
    "jp": "あ、駄目だよね……それは。やっ\nぱりー。",
-   "en": "",
+   "en": "Oh, that's asking too much, huh... Yeah, I figuuured.",
    "layout": [
     [
      1,
@@ -13508,7 +13508,7 @@
    "scene": "#SS_59RU",
    "speaker": "レシオン",
    "jp": "はい、開いてます。",
-   "en": "",
+   "en": "Come in, it's open.",
    "layout": [
     [
      1,
@@ -13533,7 +13533,7 @@
    "scene": "#SS_59RU",
    "speaker": "レシオン",
    "jp": "ええと、君は……",
-   "en": "",
+   "en": "Um, let's see, you're...",
    "layout": [
     [
      1,
@@ -13558,7 +13558,7 @@
    "scene": "#SS_59RU",
    "speaker": "ルル",
    "jp": "ルルのほうです。あの、お別れに\n来たんです。",
-   "en": "",
+   "en": "I'm the one called Lulu. Um, I've come to say goodbye.",
    "layout": [
     [
      1,
@@ -13583,7 +13583,7 @@
    "scene": "#SS_59RU",
    "speaker": "レシオン",
    "jp": "ええ！　何でまた！？",
-   "en": "",
+   "en": "What!? Why would you do that!?",
    "layout": [
     [
      1,
@@ -13608,7 +13608,7 @@
    "scene": "#SS_59RU",
    "speaker": "ルル",
    "jp": "だって……ひょっとしたら私……\nみなさんと別の世界に行っちゃうか\nもしれないから……",
-   "en": "",
+   "en": "Because... I might... end up in a different world from everyone else...",
    "layout": [
     [
      1,
@@ -13633,7 +13633,7 @@
    "scene": "#SS_59RU",
    "speaker": "レシオン",
    "jp": "そんな事は今は考えないようにし\nようよ。きっと大丈夫だって。",
-   "en": "",
+   "en": "Let's try not to think about that right now. I'm sure it'll be fine.",
    "layout": [
     [
      1,
@@ -13658,7 +13658,7 @@
    "scene": "#SS_59RU",
    "speaker": "ルル",
    "jp": "だって……ルルルさんはきっと、\nいなくなってしまうんです。",
-   "en": "",
+   "en": "But... Lululu-san is going to be gone. I'm sure of it.",
    "layout": [
     [
      1,
@@ -13683,7 +13683,7 @@
    "scene": "#SS_59RU",
    "speaker": "ルル",
    "jp": "だったら私だってどこに飛ばされ\nるか……",
-   "en": "",
+   "en": "So there's no telling where I might be thrown, either...",
    "layout": [
     [
      1,
@@ -13708,7 +13708,7 @@
    "scene": "#SS_59RU",
    "speaker": "レシオン",
    "jp": "？？　分かったよ。お別れを言う\nことで気が晴れるなら……",
-   "en": "",
+   "en": "?? Well, okay. If saying goodbye makes you feel better...",
    "layout": [
     [
      1,
@@ -13733,7 +13733,7 @@
    "scene": "#SS_59RU",
    "speaker": "ルル",
    "jp": "はい。私、みなさんに……隊長さ\nんにお礼を言いたかったんです。",
-   "en": "",
+   "en": "Yes. I wanted to thank everyone... to thank you, Captain-san.",
    "layout": [
     [
      1,
@@ -13758,7 +13758,7 @@
    "scene": "#SS_59RU",
    "speaker": "ルル",
    "jp": "突然空から降ってきた私に、凄く\n優しくしてくれて……",
-   "en": "",
+   "en": "I fell out of the sky all of a sudden, and you were so very kind to me...",
    "layout": [
     [
      1,
@@ -13783,7 +13783,7 @@
    "scene": "#SS_59RU",
    "speaker": "ルル",
    "jp": "隊長さんがいなかったら、私一人\nぼっちになってた……",
-   "en": "",
+   "en": "If you hadn't been there, Captain-san, I would have been all alone...",
    "layout": [
     [
      1,
@@ -13808,7 +13808,7 @@
    "scene": "#SS_59RU",
    "speaker": "レシオン",
    "jp": "お礼なんていうことないよ。僕ら\nだってルルちゃんと出会えて良かっ\nたよ。",
-   "en": "",
+   "en": "You don't have to thank us. We're glad we met you too, Lulu-chan.",
    "layout": [
     [
      1,
@@ -13833,7 +13833,7 @@
    "scene": "#SS_59RU",
    "speaker": "レシオン",
    "jp": "君は僕らの仲間じゃないか。",
-   "en": "",
+   "en": "You're one of us, aren't you?",
    "layout": [
     [
      1,
@@ -13858,7 +13858,7 @@
    "scene": "#SS_59RU",
    "speaker": "ルル",
    "jp": "そう……ですか？",
-   "en": "",
+   "en": "Am I... really?",
    "layout": [
     [
      1,
@@ -13883,7 +13883,7 @@
    "scene": "#SS_59RU",
    "speaker": "レシオン",
    "jp": "本当に優しいんだね。みんなに\nそれを言って回ってるんだ。",
-   "en": "",
+   "en": "You really are kind. So you're going around telling everyone that.",
    "layout": [
     [
      1,
@@ -13908,7 +13908,7 @@
    "scene": "#SS_59RU",
    "speaker": "ルル",
    "jp": "え……？　そ、そうです。みなさ\nんに……あ、聞いてくださってあり\nがとうございます。",
-   "en": "",
+   "en": "Huh...? Y-yes, that's right. Everyone... Oh, thank you very much for listening.",
    "layout": [
     [
      1,
@@ -13933,7 +13933,7 @@
    "scene": "#SS_59RU",
    "speaker": "ルル",
    "jp": "おやすみなさい……",
-   "en": "",
+   "en": "Good night...",
    "layout": [
     [
      1,
@@ -13958,7 +13958,7 @@
    "scene": "#SS_59RU",
    "speaker": "レシオン",
    "jp": "うん。お休み。……ん？　どうし\nたの？",
-   "en": "",
+   "en": "Yeah, good night. ...Hm? What's the matter?",
    "layout": [
     [
      1,
@@ -13983,7 +13983,7 @@
    "scene": "#SS_59RU",
    "speaker": "ルル",
    "jp": "あの、私……隊長さんと会ったこ\nと、絶対忘れません。",
-   "en": "",
+   "en": "Um, I... I'll never forget that I met you, Captain-san.",
    "layout": [
     [
      1,
@@ -14008,7 +14008,7 @@
    "scene": "#SS_59RU",
    "speaker": "レシオン",
    "jp": "僕もルルちゃんのことは忘れない\nよ。",
-   "en": "",
+   "en": "I won't forget you either, Lulu-chan.",
    "layout": [
     [
      1,
@@ -14033,7 +14033,7 @@
    "scene": "#SS_59SE",
    "speaker": "レシオン",
    "jp": "はい、開いてます。",
-   "en": "",
+   "en": "Come in, it's open.",
    "layout": [
     [
      1,
@@ -14058,7 +14058,7 @@
    "scene": "#SS_59SE",
    "speaker": "レシオン",
    "jp": "なんだ、セシルか。",
-   "en": "",
+   "en": "Oh, it's just you, Cecile.",
    "layout": [
     [
      1,
@@ -14083,7 +14083,7 @@
    "scene": "#SS_59SE",
    "speaker": "セシル",
    "jp": "『なんだ』って随分な言い方ね。\n暇つぶしに来てやったのにー。",
-   "en": "",
+   "en": "'Just you'? That's a fine way to put it. And I was nice enough to come kill time with youuu!",
    "layout": [
     [
      1,
@@ -14108,7 +14108,7 @@
    "scene": "#SS_59SE",
    "speaker": "レシオン",
    "jp": "『来てやった』ってのも随分な\n言い方だよなー。来てくれって頼ん\nだ覚えはないぞ。",
-   "en": "",
+   "en": "'Nice enough to come' is a fine way to put it too. I don't remember asking you to.",
    "layout": [
     [
      1,
@@ -14133,7 +14133,7 @@
    "scene": "#SS_59SE",
    "speaker": "セシル",
    "jp": "フフ……あたしたちって、進歩\n無いよね。",
-   "en": "",
+   "en": "Heh heh... We never make any progress, do we?",
    "layout": [
     [
      1,
@@ -14158,7 +14158,7 @@
    "scene": "#SS_59SE",
    "speaker": "レシオン",
    "jp": "ああ、そうだな。確かに進歩無い\nな、俺たち。",
-   "en": "",
+   "en": "Yeah, you're right. No progress at all, the two of us.",
    "layout": [
     [
      1,
@@ -14183,7 +14183,7 @@
    "scene": "#SS_59SE",
    "speaker": "セシル",
    "jp": "あたしたち、こんなやりとりずっ\nと繰り返してきたもんね。でも、こ\nれで最後かも……",
-   "en": "",
+   "en": "We've been going back and forth like this forever. But this might be the last time...",
    "layout": [
     [
      1,
@@ -14208,7 +14208,7 @@
    "scene": "#SS_59SE",
    "speaker": "レシオン",
    "jp": "何でだよ。……あ、そうか。転送\nに失敗するかもしれないんだっけ。",
-   "en": "",
+   "en": "How come? ...Oh, right. The transfer might fail, huh?",
    "layout": [
     [
      1,
@@ -14233,7 +14233,7 @@
    "scene": "#SS_59SE",
    "speaker": "セシル",
    "jp": "もしもよ、あなたとシルファが\n別の世界に一緒に飛ばされたらさ、",
-   "en": "",
+   "en": "Just suppose, okay? If you and Silfa got thrown into another world together...",
    "layout": [
     [
      1,
@@ -14258,7 +14258,7 @@
    "scene": "#SS_59SE",
    "speaker": "セシル",
    "jp": "身分の違いを越えて、晴れて結ば\nれる……なーんてこと考えてない？",
-   "en": "",
+   "en": "You could finally be together, rank or no rank... Is thaaat what you're thinking?",
    "layout": [
     [
      1,
@@ -14283,7 +14283,7 @@
    "scene": "#SS_59SE",
    "speaker": "レシオン",
    "jp": "何言ってんだよ。彼女は……関係\nないよ。",
-   "en": "",
+   "en": "What are you talking about? She's... got nothing to do with it.",
    "layout": [
     [
      1,
@@ -14308,7 +14308,7 @@
    "scene": "#SS_59SE",
    "speaker": "セシル",
    "jp": "それじゃね、仮にあたしが別の\n世界に飛ばされたとしてよ。",
-   "en": "",
+   "en": "Okay, then suppose I'm the one who gets thrown into another world.",
    "layout": [
     [
      1,
@@ -14333,7 +14333,7 @@
    "scene": "#SS_59SE",
    "speaker": "セシル",
    "jp": "あたしみたいな女の子がいたっ\nて、時々は思い出してくれるのか\nな？",
-   "en": "",
+   "en": "Would you remember, now and then, that there used to be a girl like me?",
    "layout": [
     [
      1,
@@ -14358,7 +14358,7 @@
    "scene": "#SS_59SE",
    "speaker": "レシオン",
    "jp": "さーどうだろうなー。３日で忘れ\nるかもね。",
-   "en": "",
+   "en": "Hmmm, who knows? I might forget you in three days.",
    "layout": [
     [
      1,
@@ -14383,7 +14383,7 @@
    "scene": "#SS_59SE",
    "speaker": "セシル",
    "jp": "ひっどーい。それじゃあたしは\n２日で忘れてあげるわ。",
-   "en": "",
+   "en": "You're so meeean! Then I'll forget you in two days.",
    "layout": [
     [
      1,
@@ -14408,7 +14408,7 @@
    "scene": "#SS_59SE",
    "speaker": "レシオン",
    "jp": "ハハハ……",
-   "en": "",
+   "en": "Hahaha...",
    "layout": [
     [
      1,
@@ -14433,7 +14433,7 @@
    "scene": "#SS_59SE",
    "speaker": "セシル",
    "jp": "オチが付いたみたいね。それじゃ\nお休み。",
-   "en": "",
+   "en": "Well, there's our punch line. Good night, then.",
    "layout": [
     [
      1,
@@ -14458,7 +14458,7 @@
    "scene": "#SS_59SE",
    "speaker": "レシオン",
    "jp": "お休み。……あ、セシル。\n腐れ縁って……ずっと続くもんだよ\nきっと。",
-   "en": "",
+   "en": "Good night. ...Oh, Cecile. Being stuck with each other... I'm sure it goes on forever.",
    "layout": [
     [
      1,
@@ -14483,7 +14483,7 @@
    "scene": "#SS_59SE",
    "speaker": "セシル",
    "jp": "……有り難う。",
-   "en": "",
+   "en": "...Thank you.",
    "layout": [
     [
      1,
@@ -14508,7 +14508,7 @@
    "scene": "#SS_59SI",
    "speaker": "レシオン",
    "jp": "はい、開いてます。",
-   "en": "",
+   "en": "Come in, it's open.",
    "layout": [
     [
      1,
@@ -14533,7 +14533,7 @@
    "scene": "#SS_59SI",
    "speaker": "レシオン",
    "jp": "シルファ？　どうしたんだい？",
-   "en": "",
+   "en": "Silfa? What's the matter?",
    "layout": [
     [
      1,
@@ -14558,7 +14558,7 @@
    "scene": "#SS_59SI",
    "speaker": "シルファーナ",
    "jp": "ええと……別に用事がある訳じゃ\nないんだけど。",
-   "en": "",
+   "en": "Um... It's not that I need anything in particular...",
    "layout": [
     [
      1,
@@ -14583,7 +14583,7 @@
    "scene": "#SS_59SI",
    "speaker": "レシオン",
    "jp": "あ、いいよ。何か、俺に話したい\n事あるんじゃないかい？……あれ、\n震えてるのか。",
-   "en": "",
+   "en": "Oh, that's fine. Isn't there something you want to tell me? ...Huh, are you shaking?",
    "layout": [
     [
      1,
@@ -14608,7 +14608,7 @@
    "scene": "#SS_59SI",
    "speaker": "シルファーナ",
    "jp": "怖いの。",
-   "en": "",
+   "en": "I'm scared.",
    "layout": [
     [
      1,
@@ -14633,7 +14633,7 @@
    "scene": "#SS_59SI",
    "speaker": "レシオン",
    "jp": "どうしたんだよ……君らしくない\nな。",
-   "en": "",
+   "en": "What's wrong...? That's not like you.",
    "layout": [
     [
      1,
@@ -14658,7 +14658,7 @@
    "scene": "#SS_59SI",
    "speaker": "レシオン",
    "jp": "アリシアの組織に誘拐されたとき\nだって堂々としていたのに。",
-   "en": "",
+   "en": "You held your head high even when Alicia's group kidnapped you.",
    "layout": [
     [
      1,
@@ -14683,7 +14683,7 @@
    "scene": "#SS_59SI",
    "speaker": "シルファーナ",
    "jp": "あの時は怖くなかったの。",
-   "en": "",
+   "en": "I wasn't scared then.",
    "layout": [
     [
      1,
@@ -14708,7 +14708,7 @@
    "scene": "#SS_59SI",
    "speaker": "シルファーナ",
    "jp": "私、修道院にいた頃、カーサ教徒\nは神の元に永遠の命を授かってるっ\nて教えられて来たから。",
-   "en": "",
+   "en": "At the convent, they taught me that Carsa believers are given eternal life at God's side.",
    "layout": [
     [
      1,
@@ -14733,7 +14733,7 @@
    "scene": "#SS_59SI",
    "speaker": "シルファーナ",
    "jp": "でも今は怖い、地底文書の内容を\n知るのが怖いの。",
-   "en": "",
+   "en": "But now I'm scared. I'm scared to learn what's in the Buried Text.",
    "layout": [
     [
      1,
@@ -14758,7 +14758,7 @@
    "scene": "#SS_59SI",
    "speaker": "レシオン",
    "jp": "でもさ、仮に世界中の人間にだま\nされていたのだとしても、俺は自分\nの仲間だけは絶対に信じられるよ。",
-   "en": "",
+   "en": "Even if the whole world's been fooling us, I know I can always believe in my friends.",
    "layout": [
     [
      1,
@@ -14783,7 +14783,7 @@
    "scene": "#SS_59SI",
    "speaker": "レシオン",
    "jp": "シルファもそう考えてみなよ。",
-   "en": "",
+   "en": "Try thinking of it that way too, Silfa.",
    "layout": [
     [
      1,
@@ -14808,7 +14808,7 @@
    "scene": "#SS_59SI",
    "speaker": "シルファーナ",
    "jp": "それは、私も同じ。でもね、その\n仲間は同じ世界にとどまってくれる\nとは限らないのよ。",
-   "en": "",
+   "en": "I feel the same. But there's no guarantee those friends will stay in the same world as us.",
    "layout": [
     [
      1,
@@ -14833,7 +14833,7 @@
    "scene": "#SS_59SI",
    "speaker": "シルファーナ",
    "jp": "二人が同時に、世界にとどまれる\n確率は８１％しかないのよ。",
-   "en": "",
+   "en": "The chance that two people will both stay in this world is only 81 percent.",
    "layout": [
     [
      1,
@@ -14858,7 +14858,7 @@
    "scene": "#SS_59SI",
    "speaker": "レシオン",
    "jp": "…そうか、９×９＝８１だから、\nそうなるね。",
-   "en": "",
+   "en": "...Oh, I see. Nine times nine is 81, so that's how it works out.",
    "layout": [
     [
      1,
@@ -14883,7 +14883,7 @@
    "scene": "#SS_59SI",
    "speaker": "シルファーナ",
    "jp": "そんなのいや……離れ離れになる\nなんて怖い、死ぬのより怖い。",
-   "en": "",
+   "en": "I don't want that... I'm scared we'll be torn apart. That scares me more than dying.",
    "layout": [
     [
      1,
@@ -14908,7 +14908,7 @@
    "scene": "#SS_59SI",
    "speaker": "シルファーナ",
    "jp": "だから……今のうちに、言って\nほしいの。",
-   "en": "",
+   "en": "So... while there's still time, I want you to say it.",
    "layout": [
     [
      1,
@@ -14933,7 +14933,7 @@
    "scene": "#SS_59SI",
    "speaker": "シルファーナ",
    "jp": "例え離れ離れになっても、私は\nみんなのこと絶対忘れない。",
-   "en": "",
+   "en": "Even if we're torn apart, I'll never forget any of you.",
    "layout": [
     [
      1,
@@ -14958,7 +14958,7 @@
    "scene": "#SS_59SI",
    "speaker": "シルファーナ",
    "jp": "だから、私のことを忘れないって\n言って欲しいの。",
-   "en": "",
+   "en": "So I want you to say that you won't forget me.",
    "layout": [
     [
      1,
@@ -14983,7 +14983,7 @@
    "scene": "#SS_59SI",
    "speaker": "レシオン",
    "jp": "シルファ……",
-   "en": "",
+   "en": "Silfa...",
    "layout": [
     [
      1,
@@ -15008,7 +15008,7 @@
    "scene": "#SS_59SI",
    "speaker": "シルファーナ",
    "jp": "お願い……",
-   "en": "",
+   "en": "Please...",
    "layout": [
     [
      1,
@@ -15033,7 +15033,7 @@
    "scene": "#SS_59SI",
    "speaker": "レシオン",
    "jp": "当たり前だよ。俺は絶対に忘れな\nいよ。",
-   "en": "",
+   "en": "Of course I won't. I'll never forget you.",
    "layout": [
     [
      1,
@@ -15058,7 +15058,7 @@
    "scene": "#SS_59SI",
    "speaker": "シルファーナ",
    "jp": "その言葉、信じていいのよね。",
-   "en": "",
+   "en": "I can believe those words, can't I?",
    "layout": [
     [
      1,
@@ -15083,7 +15083,7 @@
    "scene": "#SS_59SI",
    "speaker": "レシオン",
    "jp": "ああ。",
-   "en": "",
+   "en": "Yeah.",
    "layout": [
     [
      1,
@@ -15108,7 +15108,7 @@
    "scene": "#SS_59SI",
    "speaker": "シルファーナ",
    "jp": "ありがとう……私も、絶対に忘れ\nない。",
-   "en": "",
+   "en": "Thank you... I'll never forget, either.",
    "layout": [
     [
      1,
@@ -15133,7 +15133,7 @@
    "scene": "#SS_59TI",
    "speaker": "レシオン",
    "jp": "はい、開いてます。",
-   "en": "",
+   "en": "Come in, it's open.",
    "layout": [
     [
      1,
@@ -15158,7 +15158,7 @@
    "scene": "#SS_59TI",
    "speaker": "レシオン",
    "jp": "ああ、チロルさん。どうしたんで\nすか。",
-   "en": "",
+   "en": "Oh, Tirol-san. What's the matter?",
    "layout": [
     [
      1,
@@ -15183,7 +15183,7 @@
    "scene": "#SS_59TI",
    "speaker": "チロル",
    "jp": "うーんとね。眠れなくってさ。",
-   "en": "",
+   "en": "Weeell, you see, I can't sleep.",
    "layout": [
     [
      1,
@@ -15208,7 +15208,7 @@
    "scene": "#SS_59TI",
    "speaker": "レシオン",
    "jp": "地底書庫に行けるってことで興奮\nしてるんじゃないですか？",
-   "en": "",
+   "en": "Aren't you just excited about getting to go to the Buried Library?",
    "layout": [
     [
      1,
@@ -15233,7 +15233,7 @@
    "scene": "#SS_59TI",
    "speaker": "チロル",
    "jp": "アハハ…何割かは正解。でもね、\n不安もあるのよ。",
-   "en": "",
+   "en": "Ahaha... That's a few points out of ten. But I'm uneasy, too, you know.",
    "layout": [
     [
      1,
@@ -15258,7 +15258,7 @@
    "scene": "#SS_59TI",
    "speaker": "レシオン",
    "jp": "ああ、内容が余りに重大なものか\nもしれないってことですか。",
-   "en": "",
+   "en": "Oh, you mean because what's in there might be far too serious?",
    "layout": [
     [
      1,
@@ -15283,7 +15283,7 @@
    "scene": "#SS_59TI",
    "speaker": "チロル",
    "jp": "ええとーそのことじゃないんだけ\nど……ああ、そのこともあるわね。",
-   "en": "",
+   "en": "Um, weeell, that's not what I meant... Oh, but yes, there's that, too.",
    "layout": [
     [
      1,
@@ -15308,7 +15308,7 @@
    "scene": "#SS_59TI",
    "speaker": "レシオン",
    "jp": "そうですよね。教会がやっきに\nなって処分しようとした本ですか\nらね。",
-   "en": "",
+   "en": "There is, isn't there? It's a book the church was desperate to get rid of, after all.",
    "layout": [
     [
      1,
@@ -15333,7 +15333,7 @@
    "scene": "#SS_59TI",
    "speaker": "チロル",
    "jp": "そうなのよ、そもそも教会が禁書\nを指定したこと自体……って。",
-   "en": "",
+   "en": "Exactly! For a start, the very fact that the church went and banned books... wait.",
    "layout": [
     [
      1,
@@ -15358,7 +15358,7 @@
    "scene": "#SS_59TI",
    "speaker": "チロル",
    "jp": "そんなことじゃなくって。あの\nさ、転送が失敗する確率が１０％\nあるってことでね。",
-   "en": "",
+   "en": "No, that's not it! Listen, there's a 10 percent chance that the transfer will fail, so...",
    "layout": [
     [
      1,
@@ -15383,7 +15383,7 @@
    "scene": "#SS_59TI",
    "speaker": "レシオン",
    "jp": "確かに不安ですよね。みんなバラ\nバラになるかもしれないし。",
-   "en": "",
+   "en": "That sure is a worry. We might all end up scattered.",
    "layout": [
     [
      1,
@@ -15408,7 +15408,7 @@
    "scene": "#SS_59TI",
    "speaker": "チロル",
    "jp": "そうよ。せっかくみんなと知り合\nえたのに……って、いや、そういう\nことでもなくってー、つまりぃ……",
-   "en": "",
+   "en": "Right! Just when I've gotten to know everybody... Wait, that's not it either. I meeean...",
    "layout": [
     [
      1,
@@ -15433,7 +15433,7 @@
    "scene": "#SS_59TI",
    "speaker": "レシオン",
    "jp": "どうしたんですか。チロルさん、\n何かおかしいですよ？",
-   "en": "",
+   "en": "What's wrong? You're acting kind of strange, Tirol-san.",
    "layout": [
     [
      1,
@@ -15458,7 +15458,7 @@
    "scene": "#SS_59TI",
    "speaker": "チロル",
    "jp": "えーとだからさー。つまり、あた\nしと君がはなればなれになるってこ\nともあり得る訳よね。",
-   "en": "",
+   "en": "Ummm, so, you see... I mean, it's possible that you and I could be separated, right?",
    "layout": [
     [
      1,
@@ -15483,7 +15483,7 @@
    "scene": "#SS_59TI",
    "speaker": "チロル",
    "jp": "だ、だからさ。万が一の為にね、\nお別れしておこうって思ったの。",
-   "en": "",
+   "en": "S-so, you know. Just in case, I thought I'd say goodbye now.",
    "layout": [
     [
      1,
@@ -15508,7 +15508,7 @@
    "scene": "#SS_59TI",
    "speaker": "レシオン",
    "jp": "ああ、なるほど。",
-   "en": "",
+   "en": "Oh, I see.",
    "layout": [
     [
      1,
@@ -15533,7 +15533,7 @@
    "scene": "#SS_59TI",
    "speaker": "チロル",
    "jp": "それとね、色々お礼も言いたいの\nよ。君と知り合ったおかげで……",
-   "en": "",
+   "en": "And also, I want to thank you for all sorts of things. Because I met you...",
    "layout": [
     [
      1,
@@ -15558,7 +15558,7 @@
    "scene": "#SS_59TI",
    "speaker": "レシオン",
    "jp": "ああ、そうですね。遺跡に行けた\nりしましたからね。",
-   "en": "",
+   "en": "Oh, that's right. You got to visit those ruins and everything.",
    "layout": [
     [
      1,
@@ -15583,7 +15583,7 @@
    "scene": "#SS_59TI",
    "speaker": "チロル",
    "jp": "そうそう、『闇の塔』にも行けた\nし……ってそういうことでもなくっ\nてー。",
-   "en": "",
+   "en": "Yes, yes, I even got to go to the 'Dark Tower'... No, that's not it eitherrr!",
    "layout": [
     [
      1,
@@ -15608,7 +15608,7 @@
    "scene": "#SS_59TI",
    "speaker": "チロル",
    "jp": "だから、凄く色々楽しいこともあ\nったってことでー……",
-   "en": "",
+   "en": "I mean, there were all sorts of really fun things, tooo, and so...",
    "layout": [
     [
      1,
@@ -15633,7 +15633,7 @@
    "scene": "#SS_59TI",
    "speaker": "レシオン",
    "jp": "僕もチロルさんと会えて凄く楽し\nかったですよ。",
-   "en": "",
+   "en": "I've had a lot of fun since I met you too, Tirol-san.",
    "layout": [
     [
      1,
@@ -15658,7 +15658,7 @@
    "scene": "#SS_59TI",
    "speaker": "チロル",
    "jp": "あ……そうなの？",
-   "en": "",
+   "en": "Oh... you have?",
    "layout": [
     [
      1,
@@ -15683,7 +15683,7 @@
    "scene": "#SS_59TI",
    "speaker": "レシオン",
    "jp": "そうですよ。離れ離れになりたく\nないですよね。",
-   "en": "",
+   "en": "I have. We don't want to be separated, do we?",
    "layout": [
     [
      1,
@@ -15708,7 +15708,7 @@
    "scene": "#SS_59TI",
    "speaker": "チロル",
    "jp": "なっ、何言ってんのよ！　へ、変\nなこと言わないでよ。ちょっと……\n困るわよ、そんなの……",
-   "en": "",
+   "en": "Wh-what are you saying!? D-don't say weird things. That's just... I can't handle that...",
    "layout": [
     [
      1,
@@ -15733,7 +15733,7 @@
    "scene": "#SS_59TI",
    "speaker": "レシオン",
    "jp": "？？？？？？",
-   "en": "",
+   "en": "??????",
    "layout": [
     [
      1,
@@ -15758,7 +15758,7 @@
    "scene": "#SS_59TI",
    "speaker": "チロル",
    "jp": "まいったなー、こりゃ。ええと、\nどうしよう……ごめん、お休み！",
-   "en": "",
+   "en": "Oh, boyyy, I'm in trouble. Um, what do I do...? Sorry, good night!",
    "layout": [
     [
      1,
@@ -15783,7 +15783,7 @@
    "scene": "#SS_59TI",
    "speaker": "レシオン",
    "jp": "（行ってしまった……何をあわてて\nたんだろう？）",
-   "en": "",
+   "en": "(She's gone... What was she so flustered about?)",
    "layout": [
     [
      0,
@@ -15808,7 +15808,7 @@
    "scene": "#SS_60",
    "speaker": "レシオン",
    "jp": "（ゼルトサークルに着いたとたん、\nチロルさんの目が輝きだした。さす\nがは考古学者の卵だ）",
-   "en": "",
+   "en": "(At Zelt Circle, Tirol-san's eyes lit up at once. A budding archaeologist, all right.)",
    "layout": [
     [
      0,
@@ -15833,7 +15833,7 @@
    "scene": "#SS_60",
    "speaker": "チロル",
    "jp": "ねえみんな。前に『ハルトマンの\n偽書』は別名『地底文書』って呼ば\nれてるって言ったの覚えてる？",
-   "en": "",
+   "en": "Hey, everybody. Remember I said the 'Hartmann Apocrypha' is also called the 'Buried Text'?",
    "layout": [
     [
      1,
@@ -15858,7 +15858,7 @@
    "scene": "#SS_60",
    "speaker": "レシオン",
    "jp": "ああ。",
-   "en": "",
+   "en": "Yeah.",
    "layout": [
     [
      1,
@@ -15883,7 +15883,7 @@
    "scene": "#SS_60",
    "speaker": "チロル",
    "jp": "ガネス島の地底文書庫には、\n『ハルトマンの偽書』も所蔵\nされていたのよ。",
-   "en": "",
+   "en": "Well, the Buried Library on Ganes Island had a copy of the 'Hartmann Apocrypha', too.",
    "layout": [
     [
      1,
@@ -15908,7 +15908,7 @@
    "scene": "#SS_60",
    "speaker": "チロル",
    "jp": "でも文書庫は、海底に沈んでし\nまった。禁書によって、焼かれる\n前にね。",
-   "en": "",
+   "en": "But the library sank to the sea floor before the church could burn that banned book.",
    "layout": [
     [
      1,
@@ -15933,7 +15933,7 @@
    "scene": "#SS_60",
    "speaker": "チロル",
    "jp": "だからそこには、セラに現存する\n『ハルトマンの偽書』最後の一冊が\n存在しているはずなの……",
-   "en": "",
+   "en": "So the last copy of the 'Hartmann Apocrypha' left on Cera should be down there...",
    "layout": [
     [
      1,
@@ -15958,7 +15958,7 @@
    "scene": "#SS_60",
    "speaker": "チロル",
    "jp": "それが、『地底文書』とも呼ばれ\nる由来なの。",
-   "en": "",
+   "en": "And that's where the name 'Buried Text' comes from.",
    "layout": [
     [
      1,
@@ -15983,7 +15983,7 @@
    "scene": "#SS_60",
    "speaker": "セシル",
    "jp": "それじゃ、文書庫に行けば読める\nの？",
-   "en": "",
+   "en": "So if we go to the library, we can read it?",
    "layout": [
     [
      1,
@@ -16008,7 +16008,7 @@
    "scene": "#SS_60",
    "speaker": "チロル",
    "jp": "今になってこんなこと言うの何だ\nけど、あたし、何だか読む勇気無い\nの。",
-   "en": "",
+   "en": "It's a bit late to be saying this, but somehow I don't have the courage to read it.",
    "layout": [
     [
      1,
@@ -16033,7 +16033,7 @@
    "scene": "#SS_60",
    "speaker": "チロル",
    "jp": "恐らくそこに書いてあることって\n素人考古学者にはとても手に負えな\nいほどの秘密だと思うから。",
-   "en": "",
+   "en": "What's written there is probably a secret far too big for an amateur archaeologist to handle.",
    "layout": [
     [
      1,
@@ -16058,7 +16058,7 @@
    "scene": "#SS_60",
    "speaker": "シルファーナ",
    "jp": "でも、読まなきゃいけませんね。",
-   "en": "",
+   "en": "But we have to read it, don't we?",
    "layout": [
     [
      1,
@@ -16083,7 +16083,7 @@
    "scene": "#SS_60",
    "speaker": "ヒースクリフ",
    "jp": "そうだ。そのためにも、地底書庫\nに行かなくてはならん。",
-   "en": "",
+   "en": "Indeed. For that reason too, we must go to the Buried Library.",
    "layout": [
     [
      1,
@@ -16108,7 +16108,7 @@
    "scene": "#SS_60",
    "speaker": "ルル",
    "jp": "でも凄いモンスターの数ですね。",
-   "en": "",
+   "en": "But there are an awful lot of monsters, aren't there?",
    "layout": [
     [
      1,
@@ -16133,7 +16133,7 @@
    "scene": "#SS_60",
    "speaker": "アリシア",
    "jp": "私たちが地底書庫のホーリー\nシェルを手に入れたら、",
-   "en": "",
+   "en": "Once we get our hands on the Holy Shell in the Buried Library,",
    "layout": [
     [
      1,
@@ -16158,7 +16158,7 @@
    "scene": "#SS_60",
    "speaker": "アリシア",
    "jp": "自分たちがやばいって、分かって\nんのかしらね。こいつら。",
-   "en": "",
+   "en": "these things are in trouble. I wonder if they know it.",
    "layout": [
     [
      1,
@@ -16183,7 +16183,7 @@
    "scene": "#SS_60",
    "speaker": "レシオン",
    "jp": "さぁ、みんな。さっさと掃除を\n済ませようぜ！",
-   "en": "",
+   "en": "Come on, everyone. Let's hurry up and get this cleaning done!",
    "layout": [
     [
      1,
@@ -16208,7 +16208,7 @@
    "scene": "#SS_61",
    "speaker": "レシオン",
    "jp": "さてと、掃除がすんだところで…\nルルちゃん、次はどうするんだい？",
-   "en": "",
+   "en": "Right, now that the cleaning's done... Lulu-chan, what do we do next?",
    "layout": [
     [
      1,
@@ -16233,7 +16233,7 @@
    "scene": "#SS_61",
    "speaker": "ルル",
    "jp": "箱船に戻って、船をこのサークル\nの中央に着陸させてください。",
-   "en": "",
+   "en": "Please go back to the ark, and land it in the center of this circle.",
    "layout": [
     [
      1,
@@ -16258,7 +16258,7 @@
    "scene": "#SS_61",
    "speaker": "ルル",
    "jp": "そこで、この箱船のチェックを\n行います。",
-   "en": "",
+   "en": "Then I'll run a check on the ark.",
    "layout": [
     [
      1,
@@ -16283,7 +16283,7 @@
    "scene": "#SS_61",
    "speaker": "ルル",
    "jp": "（ルルちゃんの指示どうり、俺たち\nは船を動かした）",
-   "en": "",
+   "en": "(We moved the ship, just as Lulu-chan told us to.)",
    "layout": [
     [
      0,
@@ -16308,7 +16308,7 @@
    "scene": "#SS_61",
    "speaker": "ルル",
    "jp": "（さっそくルルちゃんのチェックが\nはじまり、俺たちは固唾を飲んで、\nその作業を見守っていた）",
-   "en": "",
+   "en": "(Lulu-chan started her check right away. We held our breath and watched her work.)",
    "layout": [
     [
      0,
@@ -16333,7 +16333,7 @@
    "scene": "#SS_61",
    "speaker": "一同",
    "jp": "……",
-   "en": "",
+   "en": "...",
    "layout": [
     [
      1,
@@ -16358,7 +16358,7 @@
    "scene": "#SS_61",
    "speaker": "ルル",
    "jp": "…や、やっぱり駄目みたいです。",
-   "en": "",
+   "en": "...I-it looks like it's no good after all.",
    "layout": [
     [
      1,
@@ -16383,7 +16383,7 @@
    "scene": "#SS_61",
    "speaker": "レシオン",
    "jp": "ルルちゃん？",
-   "en": "",
+   "en": "Lulu-chan?",
    "layout": [
     [
      1,
@@ -16408,7 +16408,7 @@
    "scene": "#SS_61",
    "speaker": "セシル",
    "jp": "だ、駄目……って、転移できな\nいってこと！？",
-   "en": "",
+   "en": "N-no good...? You mean we can't transfer!?",
    "layout": [
     [
      1,
@@ -16433,7 +16433,7 @@
    "scene": "#SS_61",
    "speaker": "ルル",
    "jp": "いえ装置は一応動くと思います。",
-   "en": "",
+   "en": "No, I think the device itself will work.",
    "layout": [
     [
      1,
@@ -16458,7 +16458,7 @@
    "scene": "#SS_61",
    "speaker": "ルル",
    "jp": "地底書庫の座標もここに記録され\nていたので、船で上空まで行っても\nらえば、",
-   "en": "",
+   "en": "The Buried Library's coordinates were stored here, so if you fly the ark over it,",
    "layout": [
     [
      1,
@@ -16483,7 +16483,7 @@
    "scene": "#SS_61",
    "speaker": "ルル",
    "jp": "可能な限り安全に転移できると\n思います。でも……",
-   "en": "",
+   "en": "I think we can transfer as safely as possible. But...",
    "layout": [
     [
      1,
@@ -16508,7 +16508,7 @@
    "scene": "#SS_61",
    "speaker": "パティ",
    "jp": "まーまー、それはやって見てから\n悩むということで……",
-   "en": "",
+   "en": "Now, nowww, let's worry about that after we've tried it, okay?",
    "layout": [
     [
      1,
@@ -16533,7 +16533,7 @@
    "scene": "#SS_62",
    "speaker": "レシオン",
    "jp": "（俺たちは、ルルちゃんたちの指示\nどおりに箱船を動かし、上空で転送\n準備が整うのを待っていた）",
-   "en": "",
+   "en": "(We flew the ark as Lulu-chan and Lululu-chan told us,[p]then waited up in the sky for the transfer to be ready.)",
    "layout": [
     [
      0,
@@ -16558,7 +16558,7 @@
    "scene": "#SS_62",
    "speaker": "レシオン",
    "jp": "……いよいよだな。",
-   "en": "",
+   "en": "...This is it.",
    "layout": [
     [
      1,
@@ -16583,7 +16583,7 @@
    "scene": "#SS_62",
    "speaker": "ルル",
    "jp": "ルルルさん、そこのゲージが\n１００になったら、左のレバー\nを下げてください。",
-   "en": "",
+   "en": "Lululu-san, when that gauge reaches 100, please pull down the left lever.",
    "layout": [
     [
      1,
@@ -16608,7 +16608,7 @@
    "scene": "#SS_62",
    "speaker": "ルルル",
    "jp": "あ……はい。わかりました。",
-   "en": "",
+   "en": "Oh... yes. I understand.",
    "layout": [
     [
      1,
@@ -16633,7 +16633,7 @@
    "scene": "#SS_62",
    "speaker": "ルル",
    "jp": "ルルルさん。今までのこと、ちゃ\nんと覚えて、ちゃんと分かってます\nか。",
-   "en": "",
+   "en": "Lululu-san. Do you remember everything that's happened? Do you really understand it?",
    "layout": [
     [
      1,
@@ -16658,7 +16658,7 @@
    "scene": "#SS_62",
    "speaker": "ルル",
    "jp": "二度と同じ間違いを繰り返さない\nでくださいね。",
-   "en": "",
+   "en": "Please don't ever make the same mistake again.",
    "layout": [
     [
      1,
@@ -16683,7 +16683,7 @@
    "scene": "#SS_62",
    "speaker": "ルルル",
    "jp": "あ……はい。一応、大丈夫だと\n思います……",
-   "en": "",
+   "en": "Oh... yes. I think I'll be all right...",
    "layout": [
     [
      1,
@@ -16708,7 +16708,7 @@
    "scene": "#SS_62",
    "speaker": "ルルル",
    "jp": "まず、最初に人に出会ったら場所\nを聞くんですよね。それから、ええ\nと……",
-   "en": "",
+   "en": "First, when I meet someone, I ask them where I am, right? And then, um...",
    "layout": [
     [
      1,
@@ -16733,7 +16733,7 @@
    "scene": "#SS_62",
    "speaker": "パティ",
    "jp": "ルルちゃん、早くしてー。パティ\n怖いよー。",
-   "en": "",
+   "en": "Lulu-chan, hurryyy! Patty's scared!",
    "layout": [
     [
      1,
@@ -16758,7 +16758,7 @@
    "scene": "#SS_62",
    "speaker": "ルル",
    "jp": "もうカウントダウンは始まって\nいます。なるべく動かないでくだ\nさい。",
-   "en": "",
+   "en": "The countdown has already started. Please try not to move.",
    "layout": [
     [
      1,
@@ -16783,7 +16783,7 @@
    "scene": "#SS_62",
    "speaker": "ルル",
    "jp": "みなさん……短い間でしたが、\nお世話になりました。みなさんの\nことは決して……",
-   "en": "",
+   "en": "Everyone... It hasn't been long, but thank you for everything. I'll never forget...",
    "layout": [
     [
      1,
@@ -16808,7 +16808,7 @@
    "scene": "#SS_62",
    "speaker": "セシル",
    "jp": "もう、そんなことは言わないの。\nお互い覚悟は出来てるんだから。",
-   "en": "",
+   "en": "Hey, no talking like that. We're all ready for this, every one of us.",
    "layout": [
     [
      1,
@@ -16833,7 +16833,7 @@
    "scene": "#SS_62",
    "speaker": "レシオン",
    "jp": "よし！　いくぞ！！",
-   "en": "",
+   "en": "All right! Here we go!!",
    "layout": [
     [
      1,

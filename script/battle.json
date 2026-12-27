@@ -6,7 +6,7 @@
    "box": "menu",
    "off": 3040,
    "jp": "装備説明",
-   "en": "",
+   "en": "Gear Info",
    "layout": [
     [
      0,
@@ -21,7 +21,7 @@
    "box": "msg",
    "off": 4400,
    "jp": "レシオンは外せません",
-   "en": "",
+   "en": "Resion can't be removed.",
    "layout": [
     [
      0,
@@ -36,7 +36,7 @@
    "box": "msg",
    "off": 4424,
    "jp": "出撃しますか？",
-   "en": "",
+   "en": "Deploy now?",
    "layout": [
     [
      0,
@@ -51,7 +51,7 @@
    "box": "msg",
    "off": 4528,
    "jp": "を外してもいいですか？",
-   "en": "",
+   "en": ": remove this unit?",
    "layout": [
     [
      0,
@@ -66,7 +66,7 @@
    "box": "msg",
    "off": 4552,
    "jp": "~c888は　い　~c444いいえ",
-   "en": "",
+   "en": "~c888Yes  ~c444No",
    "layout": [
     [
      0,
@@ -81,7 +81,7 @@
    "box": "msg",
    "off": 4580,
    "jp": "~c444は　い　~c888いいえ",
-   "en": "",
+   "en": "~c444Yes  ~c888No",
    "layout": [
     [
      0,
@@ -96,7 +96,7 @@
    "box": "msg",
    "off": 4632,
    "jp": "武器は外せません",
-   "en": "",
+   "en": "Weapons can't be removed.",
    "layout": [
     [
      0,
@@ -111,7 +111,7 @@
    "box": "msg",
    "off": 4652,
    "jp": "装備していません",
-   "en": "",
+   "en": "Nothing equipped.",
    "layout": [
     [
      0,
@@ -126,7 +126,7 @@
    "box": "msg",
    "off": 4836,
    "jp": "装備編成を終了してもいいですか？",
-   "en": "",
+   "en": "Finish changing equipment?",
    "layout": [
     [
      0,
@@ -141,7 +141,7 @@
    "box": "msg",
    "off": 6852,
    "jp": "使用できるオーブがありません",
-   "en": "",
+   "en": "You have no Orbs you can use.",
    "layout": [
     [
      0,
@@ -156,7 +156,7 @@
    "box": "msg",
    "off": 6996,
    "jp": "撤退しますか？",
-   "en": "",
+   "en": "Retreat?",
    "layout": [
     [
      0,
@@ -171,7 +171,7 @@
    "box": "class",
    "off": 7668,
    "jp": "大司教",
-   "en": "",
+   "en": "Archbishop",
    "layout": [
     [
      0,
@@ -186,7 +186,7 @@
    "box": "class",
    "off": 7680,
    "jp": "教皇",
-   "en": "",
+   "en": "Pope",
    "layout": [
     [
      0,
@@ -201,7 +201,7 @@
    "box": "class",
    "off": 7692,
    "jp": "聖騎士",
-   "en": "",
+   "en": "Paladin",
    "layout": [
     [
      0,
@@ -216,7 +216,7 @@
    "box": "class",
    "off": 7704,
    "jp": "混沌の獣",
-   "en": "",
+   "en": "Chaosbeast",
    "layout": [
     [
      0,
@@ -231,7 +231,7 @@
    "box": "class",
    "off": 7716,
    "jp": "破戒神",
-   "en": "",
+   "en": "Fallen God",
    "layout": [
     [
      0,
@@ -246,7 +246,7 @@
    "box": "class",
    "off": 7728,
    "jp": "邪神",
-   "en": "",
+   "en": "Evil God",
    "layout": [
     [
      0,
@@ -261,7 +261,7 @@
    "box": "class",
    "off": 7740,
    "jp": "枢機卿",
-   "en": "",
+   "en": "Cardinal",
    "layout": [
     [
      0,
@@ -276,7 +276,7 @@
    "box": "class",
    "off": 7752,
    "jp": "魔導師",
-   "en": "",
+   "en": "Magus",
    "layout": [
     [
      0,
@@ -291,7 +291,7 @@
    "box": "class",
    "off": 7764,
    "jp": "騎士",
-   "en": "",
+   "en": "Knight",
    "layout": [
     [
      0,
@@ -306,7 +306,7 @@
    "box": "class",
    "off": 7776,
    "jp": "戦士",
-   "en": "",
+   "en": "Warrior",
    "layout": [
     [
      0,
@@ -321,7 +321,7 @@
    "box": "class",
    "off": 7788,
    "jp": "兵士",
-   "en": "",
+   "en": "Soldier",
    "layout": [
     [
      0,
@@ -336,7 +336,7 @@
    "box": "class",
    "off": 7800,
    "jp": "人型兵器",
-   "en": "",
+   "en": "Automaton",
    "layout": [
     [
      0,
@@ -351,7 +351,7 @@
    "box": "class",
    "off": 7812,
    "jp": "球状兵器",
-   "en": "",
+   "en": "Weapon Orb",
    "layout": [
     [
      0,
@@ -366,7 +366,7 @@
    "box": "class",
    "off": 7824,
    "jp": "竜族",
-   "en": "",
+   "en": "Dragon",
    "layout": [
     [
      0,
@@ -381,7 +381,7 @@
    "box": "class",
    "off": 7836,
    "jp": "海竜族",
-   "en": "",
+   "en": "Sea Dragon",
    "layout": [
     [
      0,
@@ -396,7 +396,7 @@
    "box": "class",
    "off": 7848,
    "jp": "スライム",
-   "en": "",
+   "en": "Slime",
    "layout": [
     [
      0,
@@ -411,7 +411,7 @@
    "box": "class",
    "off": 7860,
    "jp": "魔狼族",
-   "en": "",
+   "en": "Hellwolf",
    "layout": [
     [
      0,
@@ -426,7 +426,7 @@
    "box": "class",
    "off": 7872,
    "jp": "妖精族",
-   "en": "",
+   "en": "Fairy",
    "layout": [
     [
      0,
@@ -441,7 +441,7 @@
    "box": "class",
    "off": 7884,
    "jp": "魔鳥族",
-   "en": "",
+   "en": "Demon Bird",
    "layout": [
     [
      0,
@@ -456,7 +456,7 @@
    "box": "class",
    "off": 7896,
    "jp": "死神族",
-   "en": "",
+   "en": "Reaper",
    "layout": [
     [
      0,
@@ -471,7 +471,7 @@
    "box": "class",
    "off": 7908,
    "jp": "聖騎士かも",
-   "en": "",
+   "en": "Paladin?",
    "layout": [
     [
      0,
@@ -486,7 +486,7 @@
    "box": "class",
    "off": 7920,
    "jp": "団長",
-   "en": "",
+   "en": "Commander",
    "layout": [
     [
      0,
@@ -501,7 +501,7 @@
    "box": "class",
    "off": 7932,
    "jp": "飛銃士",
-   "en": "",
+   "en": "Sky Gunner",
    "layout": [
     [
      0,
@@ -516,7 +516,7 @@
    "box": "class",
    "off": 7944,
    "jp": "魔戦士",
-   "en": "",
+   "en": "Spellblade",
    "layout": [
     [
      0,
@@ -531,7 +531,7 @@
    "box": "class",
    "off": 7956,
    "jp": "召喚士",
-   "en": "",
+   "en": "Summoner",
    "layout": [
     [
      0,
@@ -546,7 +546,7 @@
    "box": "class",
    "off": 7968,
    "jp": "格闘家",
-   "en": "",
+   "en": "Brawler",
    "layout": [
     [
      0,
@@ -561,7 +561,7 @@
    "box": "class",
    "off": 7980,
    "jp": "弓術士",
-   "en": "",
+   "en": "Archer",
    "layout": [
     [
      0,
@@ -576,7 +576,7 @@
    "box": "class",
    "off": 7992,
    "jp": "司祭",
-   "en": "",
+   "en": "Priest",
    "layout": [
     [
      0,
@@ -591,7 +591,7 @@
    "box": "class",
    "off": 8004,
    "jp": "勇者",
-   "en": "",
+   "en": "Hero",
    "layout": [
     [
      0,
@@ -606,7 +606,7 @@
    "box": "objective",
    "off": 9776,
    "jp": "カターユ監獄駐屯騎士分隊の全滅",
-   "en": "",
+   "en": "Defeat Cataille's Knight Squad",
    "layout": [
     [
      0,
@@ -621,7 +621,7 @@
    "box": "objective",
    "off": 9808,
    "jp": "教会前広場",
-   "en": "",
+   "en": "Church Plaza",
    "layout": [
     [
      0,
@@ -636,7 +636,7 @@
    "box": "objective",
    "off": 9820,
    "jp": "森林地帯",
-   "en": "",
+   "en": "Woodland",
    "layout": [
     [
      0,
@@ -651,7 +651,7 @@
    "box": "objective",
    "off": 9832,
    "jp": "平原地帯",
-   "en": "",
+   "en": "Open Plain",
    "layout": [
     [
      0,
@@ -666,7 +666,7 @@
    "box": "objective",
    "off": 9844,
    "jp": "中央街路",
-   "en": "",
+   "en": "Main Street",
    "layout": [
     [
      0,
@@ -681,7 +681,7 @@
    "box": "objective",
    "off": 9856,
    "jp": "消失湖跡",
-   "en": "",
+   "en": "Vanished Lake",
    "layout": [
     [
      0,
@@ -696,7 +696,7 @@
    "box": "objective",
    "off": 9868,
    "jp": "活火山火口付近",
-   "en": "",
+   "en": "Near the Active Crater",
    "layout": [
     [
      0,
@@ -711,7 +711,7 @@
    "box": "objective",
    "off": 9884,
    "jp": "間欠泉密集地帯",
-   "en": "",
+   "en": "Geyser Field",
    "layout": [
     [
      0,
@@ -726,7 +726,7 @@
    "box": "objective",
    "off": 9900,
    "jp": "呪われた地",
-   "en": "",
+   "en": "Cursed Land",
    "layout": [
     [
      0,
@@ -741,7 +741,7 @@
    "box": "objective",
    "off": 9912,
    "jp": "敵集団の全滅",
-   "en": "",
+   "en": "Defeat the Enemy Group",
    "layout": [
     [
      0,
@@ -756,7 +756,7 @@
    "box": "objective",
    "off": 9928,
    "jp": "カノセパーロ島",
-   "en": "",
+   "en": "Canosepalo Island",
    "layout": [
     [
      0,
@@ -771,7 +771,7 @@
    "box": "objective",
    "off": 9944,
    "jp": "野党集団の全滅",
-   "en": "",
+   "en": "Defeat the Bandit Gang",
    "layout": [
     [
      0,
@@ -786,7 +786,7 @@
    "box": "objective",
    "off": 9960,
    "jp": "ルセナ村",
-   "en": "",
+   "en": "Lucena Village",
    "layout": [
     [
      0,
@@ -801,7 +801,7 @@
    "box": "objective",
    "off": 9972,
    "jp": "ガラサバ高地",
-   "en": "",
+   "en": "Galasava Heights",
    "layout": [
     [
      0,
@@ -816,7 +816,7 @@
    "box": "objective",
    "off": 9988,
    "jp": "反公国軍兵士の全滅",
-   "en": "",
+   "en": "Defeat the Rebel Soldiers",
    "layout": [
     [
      0,
@@ -831,7 +831,7 @@
    "box": "objective",
    "off": 10008,
    "jp": "王都リセルカーサ",
-   "en": "",
+   "en": "Liselcarsa, the Capital",
    "layout": [
     [
      0,
@@ -846,7 +846,7 @@
    "box": "objective",
    "off": 10028,
    "jp": "混沌の獣 聖魔神ベルガの封印",
-   "en": "",
+   "en": "Seal Belga, the Beast of Chaos",
    "layout": [
     [
      0,
@@ -861,7 +861,7 @@
    "box": "objective",
    "off": 10056,
    "jp": "永劫の歪み",
-   "en": "",
+   "en": "Eternal Distortion",
    "layout": [
     [
      0,
@@ -876,7 +876,7 @@
    "box": "objective",
    "off": 10068,
    "jp": "聖騎士ヒースクリフの打倒",
-   "en": "",
+   "en": "Defeat the Paladin Heathcliff",
    "layout": [
     [
      0,
@@ -891,7 +891,7 @@
    "box": "objective",
    "off": 10096,
    "jp": "神のくさび",
-   "en": "",
+   "en": "God's Wedge",
    "layout": [
     [
      0,
@@ -906,7 +906,7 @@
    "box": "objective",
    "off": 10108,
    "jp": "第一破戒神ゼルアザの復活阻止",
-   "en": "",
+   "en": "Stop Fallen God Zelaza's Return",
    "layout": [
     [
      0,
@@ -921,7 +921,7 @@
    "box": "objective",
    "off": 10140,
    "jp": "機械の塔",
-   "en": "",
+   "en": "Machine Tower",
    "layout": [
     [
      0,
@@ -936,7 +936,7 @@
    "box": "objective",
    "off": 10152,
    "jp": "邪神フィレネスの撃破",
-   "en": "",
+   "en": "Destroy the Evil God Philenes",
    "layout": [
     [
      0,
@@ -951,7 +951,7 @@
    "box": "objective",
    "off": 10176,
    "jp": "教皇フィレネスの打倒",
-   "en": "",
+   "en": "Defeat Pope Philenes",
    "layout": [
     [
      0,
@@ -966,7 +966,7 @@
    "box": "objective",
    "off": 10200,
    "jp": "真聖教会礼拝堂",
-   "en": "",
+   "en": "True Holy Church Chapel",
    "layout": [
     [
      0,
@@ -981,7 +981,7 @@
    "box": "objective",
    "off": 10216,
    "jp": "枢機卿ウベニケスの打倒",
-   "en": "",
+   "en": "Defeat Cardinal Ubenikes",
    "layout": [
     [
      0,
@@ -996,7 +996,7 @@
    "box": "objective",
    "off": 10240,
    "jp": "イーダ聖協会",
-   "en": "",
+   "en": "Ida Cathedral",
    "layout": [
     [
      0,
@@ -1011,7 +1011,7 @@
    "box": "objective",
    "off": 10256,
    "jp": "イーダ聖教会",
-   "en": "",
+   "en": "Ida Cathedral",
    "layout": [
     [
      0,
@@ -1026,7 +1026,7 @@
    "box": "objective",
    "off": 10272,
    "jp": "ガネス島地底書庫",
-   "en": "",
+   "en": "Buried Library, Ganes Island",
    "layout": [
     [
      0,
@@ -1041,7 +1041,7 @@
    "box": "objective",
    "off": 10292,
    "jp": "ゼルトサークル",
-   "en": "",
+   "en": "Zelt Circle",
    "layout": [
     [
      0,
@@ -1056,7 +1056,7 @@
    "box": "objective",
    "off": 10308,
    "jp": "狂信者集団の全滅",
-   "en": "",
+   "en": "Defeat the Fanatics",
    "layout": [
     [
      0,
@@ -1071,7 +1071,7 @@
    "box": "objective",
    "off": 10328,
    "jp": "ククル神殿",
-   "en": "",
+   "en": "Kukul Temple",
    "layout": [
     [
      0,
@@ -1086,7 +1086,7 @@
    "box": "objective",
    "off": 10340,
    "jp": "ガーディアンの破壊",
-   "en": "",
+   "en": "Destroy the Guardians",
    "layout": [
     [
      0,
@@ -1101,7 +1101,7 @@
    "box": "objective",
    "off": 10360,
    "jp": "ルードガルド遺跡",
-   "en": "",
+   "en": "Rudgard Ruins",
    "layout": [
     [
      0,
@@ -1116,7 +1116,7 @@
    "box": "objective",
    "off": 10380,
    "jp": "大司教マドロヌスの打倒",
-   "en": "",
+   "en": "Defeat Archbishop Madronus",
    "layout": [
     [
      0,
@@ -1131,7 +1131,7 @@
    "box": "objective",
    "off": 10404,
    "jp": "教会警護隊の全滅",
-   "en": "",
+   "en": "Defeat the Church Guards",
    "layout": [
     [
      0,
@@ -1146,7 +1146,7 @@
    "box": "objective",
    "off": 10424,
    "jp": "クラハ教会",
-   "en": "",
+   "en": "Kraha Church",
    "layout": [
     [
      0,
@@ -1161,7 +1161,7 @@
    "box": "objective",
    "off": 10436,
    "jp": "魔戦士アリシアの奪還　敵の全滅",
-   "en": "",
+   "en": "Retake Alicia; Defeat All Foes",
    "layout": [
     [
      0,
@@ -1176,7 +1176,7 @@
    "box": "objective",
    "off": 10468,
    "jp": "カターユ監獄",
-   "en": "",
+   "en": "Cataille Prison",
    "layout": [
     [
      0,
@@ -1191,7 +1191,7 @@
    "box": "objective",
    "off": 10484,
    "jp": "貿易都市クレイゾン",
-   "en": "",
+   "en": "Crazon, City of Trade",
    "layout": [
     [
      0,
@@ -1206,7 +1206,7 @@
    "box": "objective",
    "off": 10504,
    "jp": "闇の天球の破壊",
-   "en": "",
+   "en": "Destroy the Dark Sphere",
    "layout": [
     [
      0,
@@ -1221,7 +1221,7 @@
    "box": "objective",
    "off": 10520,
    "jp": "アリスト神殿",
-   "en": "",
+   "en": "Arist Temple",
    "layout": [
     [
      0,
@@ -1236,7 +1236,7 @@
    "box": "objective",
    "off": 10536,
    "jp": "飛銃士チロルの救出　敵の全滅",
-   "en": "",
+   "en": "Rescue Tirol; Defeat All Foes",
    "layout": [
     [
      0,
@@ -1251,7 +1251,7 @@
    "box": "objective",
    "off": 10568,
    "jp": "リュッツオーの森",
-   "en": "",
+   "en": "Lutzow Forest",
    "layout": [
     [
      0,
@@ -1266,7 +1266,7 @@
    "box": "objective",
    "off": 10588,
    "jp": "王女シルファーナの救出　敵の全滅",
-   "en": "",
+   "en": "Save Silfana; Defeat All Foes",
    "layout": [
     [
      0,
@@ -1281,7 +1281,7 @@
    "box": "objective",
    "off": 10624,
    "jp": "テオドール平原",
-   "en": "",
+   "en": "Theodor Plain",
    "layout": [
     [
      0,
@@ -1296,7 +1296,7 @@
    "box": "objective",
    "off": 10640,
    "jp": "魔物の群れの全滅",
-   "en": "",
+   "en": "Defeat the Monster Horde",
    "layout": [
     [
      0,
@@ -1311,7 +1311,7 @@
    "box": "objective",
    "off": 10660,
    "jp": "ボドニーの森",
-   "en": "",
+   "en": "Bodny Forest",
    "layout": [
     [
      0,
@@ -1326,7 +1326,7 @@
    "box": "objective",
    "off": 10676,
    "jp": "魔物の掃討",
-   "en": "",
+   "en": "Clear Out the Monsters",
    "layout": [
     [
      0,
@@ -1341,7 +1341,7 @@
    "box": "objective",
    "off": 10688,
    "jp": "カーラント市内",
-   "en": "",
+   "en": "Inside Carlant",
    "layout": [
     [
      0,
@@ -1356,7 +1356,7 @@
    "box": "objective",
    "off": 10704,
    "jp": "反公国軍兵士の掃討",
-   "en": "",
+   "en": "Clear Out the Rebel Soldiers",
    "layout": [
     [
      0,
@@ -1371,7 +1371,7 @@
    "box": "objective",
    "off": 10724,
    "jp": "マサラク平原",
-   "en": "",
+   "en": "Masarak Plain",
    "layout": [
     [
      0,
@@ -1386,7 +1386,7 @@
    "box": "desc",
    "off": 10740,
    "jp": "ヤルクート山から採掘される\n極めて上質の金塊。\n（売値：１０００Ｓ）",
-   "en": "",
+   "en": "An ingot of the finest gold, mined on Mt. Yarkut. (Sells for 1000S)",
    "layout": [
     [
      1,
@@ -1409,7 +1409,7 @@
    "box": "desc",
    "off": 10828,
    "jp": "使用者の時間の流れを一時的\nに速めて、素早い行動を可能に\nする秘薬。　（ＡＴ＋５０％）",
-   "en": "",
+   "en": "Secret potion that briefly speeds up the user's time for swift action. (AT +50%)",
    "layout": [
     [
      1,
@@ -1432,7 +1432,7 @@
    "box": "desc",
    "off": 10916,
    "jp": "かつての剣聖や賢者の残した\n修行の記録。修練に役立てる事\nができる。（ＥＸＰ＋１００）",
-   "en": "",
+   "en": "Study the training notes of sword saints and sages of old. (EXP +100)",
    "layout": [
     [
      1,
@@ -1455,7 +1455,7 @@
    "box": "desc",
    "off": 11004,
    "jp": "恐慌をきたした者に落ち着き\nを取り戻させ、平常状態に戻す\n精神安定剤。（混乱状態回復）",
-   "en": "",
+   "en": "Sedative that calms the panicked and restores their senses. (Cures confusion)",
    "layout": [
     [
      1,
@@ -1478,7 +1478,7 @@
    "box": "desc",
    "off": 11092,
    "jp": "即効性の汎用解毒剤。様々な\n種類の毒を即座に中和させる事\nが可能。　　　（毒状態回復）",
-   "en": "",
+   "en": "Fast universal antidote. Neutralizes many poisons instantly. (Cures poison)",
    "layout": [
     [
      1,
@@ -1501,7 +1501,7 @@
    "box": "desc",
    "off": 11180,
    "jp": "ハッカ油を材料にして作った\n目覚まし薬。さわやかな目覚め\nを約束する。（睡眠状態回復）",
-   "en": "",
+   "en": "Wake-up drug made from mint oil. Promises a refreshing awakening. (Cures sleep)",
    "layout": [
     [
      1,
@@ -1524,7 +1524,7 @@
    "box": "desc",
    "off": 11268,
    "jp": "因果律を歪め失われた生命を\n呼び戻す、絶対回復能力を持つ\n聖宝。（全ステータス全回復）",
-   "en": "",
+   "en": "Holy relic. Warps causality to revive the dead. (Fully restores all stats)",
    "layout": [
     [
      1,
@@ -1547,7 +1547,7 @@
    "box": "desc",
    "off": 11356,
    "jp": "冥界より死者の魂を引きずり\n出し、更に心身を回復する蘇生\n薬。　（全ステータス半回復）",
-   "en": "",
+   "en": "Revival tonic. Drags souls out of the underworld. (Restores all stats by half)",
    "layout": [
     [
      1,
@@ -1570,7 +1570,7 @@
    "box": "desc",
    "off": 11444,
    "jp": "戦闘不能になった者に今一度\n活力を与える、秘術を尽くした\n復活薬。（戦闘不能状態回復）",
-   "en": "",
+   "en": "Secret arts went into this tonic that gives the fallen new vigor. (Cures KO)",
    "layout": [
     [
      1,
@@ -1593,7 +1593,7 @@
    "box": "desc",
    "off": 11532,
    "jp": "不思議な回復力を持つ粉薬。\n服用者を心身共にリフレッシュ\nさせる。　（ＨＰＭＰ全回復）",
-   "en": "",
+   "en": "Powder with a strange power to heal. Refreshes body and mind. (Restores all HP/MP)",
    "layout": [
     [
      1,
@@ -1616,7 +1616,7 @@
    "box": "desc",
    "off": 11620,
    "jp": "かつての聖人を火葬にした際\nに残った灰。強力な力を持つ聖\n遺物。（ＨＰＭＰ５０％回復）",
-   "en": "",
+   "en": "Ashes from a saint's pyre. A holy relic of great power. (Restores 50% HP/MP)",
    "layout": [
     [
      1,
@@ -1639,7 +1639,7 @@
    "box": "desc",
    "off": 11708,
    "jp": "教会に清められ、聖別された\n塩。祈りの言葉により力を解き\n放つ。（ＨＰＭＰ３０％回復）",
-   "en": "",
+   "en": "Salt purified and blessed by the church. Prayer frees its power. (Restores 30% HP/MP)",
    "layout": [
     [
      1,
@@ -1662,7 +1662,7 @@
    "box": "desc",
    "off": 11796,
    "jp": "使用者の脳を刺激し、強制的\nに精神力を回復させるキュアー\nの特上品。　　（ＭＰ全回復）",
-   "en": "",
+   "en": "The finest Cure. Jolts the brain to force the mind to recover. (Restores all MP)",
    "layout": [
     [
      1,
@@ -1685,7 +1685,7 @@
    "box": "desc",
    "off": 11884,
    "jp": "一度蒸留する事により不純物\nを除去、純度を上げたキュアー\nの高級品。（ＭＰ５０％回復）",
-   "en": "",
+   "en": "High-grade Cure, distilled once to remove impurities. (Restores 50% MP)",
    "layout": [
     [
      1,
@@ -1708,7 +1708,7 @@
    "box": "desc",
    "off": 11972,
    "jp": "精神安定効果のあるハーブを\n使用した、精神力を回復できる\n特殊な薬。（ＭＰ３０％回復）",
-   "en": "",
+   "en": "Special medicine that uses calming herbs to restore the mind. (Restores 30% MP)",
    "layout": [
     [
      1,
@@ -1731,7 +1731,7 @@
    "box": "desc",
    "off": 12060,
    "jp": "使用者の新陳代謝能力を一時\n暴走させて治癒をはかるヒール\nの特上品。　　（ＨＰ全回復）",
-   "en": "",
+   "en": "The finest Heal. Sends metabolism into overdrive briefly. (Restores all HP)",
    "layout": [
     [
      1,
@@ -1754,7 +1754,7 @@
    "box": "desc",
    "off": 12148,
    "jp": "数種類のハーブが調合された\n物を触媒として作る、ヒールの\n高級品。　（ＨＰ５０％回復）",
-   "en": "",
+   "en": "High-grade Heal, made with a blend of several herbs as catalyst. (Restores 50% HP)",
    "layout": [
     [
      1,
@@ -1777,7 +1777,7 @@
    "box": "desc",
    "off": 12236,
    "jp": "傷を癒す効果のあるハーブを\n使用した、体力の回復をはかる\n魔法の薬。（ＨＰ３０％回復）",
-   "en": "",
+   "en": "Magic medicine that uses healing herbs to restore health. (Restores 30% HP)",
    "layout": [
     [
      1,
@@ -1800,7 +1800,7 @@
    "box": "desc",
    "off": 12324,
    "jp": "脳内共鳴振動を制御し、強力\nな暗示能力で味方全体の精神力\nを全快させる。",
-   "en": "",
+   "en": "Tunes brain resonance into a strong suggestion that fully restores all allies' MP.",
    "layout": [
     [
      1,
@@ -1823,7 +1823,7 @@
    "box": "desc",
    "off": 12412,
    "jp": "時間の流れを無視して一気に\n跳躍し、味方全体を瞬時に行動\n可能とする。",
-   "en": "",
+   "en": "Leaps in one bound past the flow of time, so that all allies can act at once.",
    "layout": [
     [
      1,
@@ -1846,7 +1846,7 @@
    "box": "desc",
    "off": 12500,
    "jp": "物体を活性化させる第五元素\nの雨を呼び、味方全体の体力の\n全快をはかる。",
-   "en": "",
+   "en": "Calls down the fifth element as life-giving rain to fully restore all allies' HP.",
    "layout": [
     [
      1,
@@ -1869,7 +1869,7 @@
    "box": "desc",
    "off": 12588,
    "jp": "大地を伝わる重力波が装甲に\nダメージを与える事で、敵全体\nの防御力が低下する。",
-   "en": "",
+   "en": "Gravity waves run through the earth and crack armor, lowering all foes' defense.",
    "layout": [
     [
      1,
@@ -1892,7 +1892,7 @@
    "box": "desc",
    "off": 12676,
    "jp": "戦場を巨大な結界で包む事に\nより、味方全体の防御力に加護\nを得る。",
-   "en": "",
+   "en": "Wraps the battlefield in a vast barrier that blesses all allies' defense.",
    "layout": [
     [
      1,
@@ -1915,7 +1915,7 @@
    "box": "desc",
    "off": 12764,
    "jp": "みかづち。深い信仰心を持つ\n者の祈りに神が答え、敵全体を\n雷撃が攻撃する。",
-   "en": "",
+   "en": "Mikazuchi. God answers a devout prayer by striking all foes with lightning.",
    "layout": [
     [
      1,
@@ -1938,7 +1938,7 @@
    "box": "desc",
    "off": 12852,
    "jp": "味方全体の力を収束し、術者\n一人に注入することで攻撃力を\n強化する。",
-   "en": "",
+   "en": "Gathers all allies' strength and pours it into the caster alone, boosting attack.",
    "layout": [
     [
      1,
@@ -1961,7 +1961,7 @@
    "box": "desc",
    "off": 12940,
    "jp": "敵の魂を削り取り吸収、体力\n回復と敵のレベルダウンを同時\nに行う暗黒の奥儀。",
-   "en": "",
+   "en": "Dark art. Drains part of a foe's soul to restore HP and lower the foe's level.",
    "layout": [
     [
      1,
@@ -1984,7 +1984,7 @@
    "box": "desc",
    "off": 13028,
    "jp": "アストラル体を攻撃し、敵の\n肉体と精神に同時にダメージを\n与える暗黒の剣技。",
-   "en": "",
+   "en": "Dark sword skill. Hits the astral body to wound a foe's flesh and mind at once.",
    "layout": [
     [
      1,
@@ -2007,7 +2007,7 @@
    "box": "desc",
    "off": 13116,
    "jp": "第一破戒神ゼルアザの有する\n固有技。雷雲を作り出し敵全体\nを攻撃する。",
-   "en": "",
+   "en": "Unique skill of the First Fallen God, Zelaza. Its thunderclouds hit all foes.",
    "layout": [
     [
      1,
@@ -2030,7 +2030,7 @@
    "box": "desc",
    "off": 13204,
    "jp": "ウベニケスが用いる固有技。\n敵の持つ罪の重さに応じて強力\nな神罰を下す。",
-   "en": "",
+   "en": "Ubenikes's unique skill. Brings down mighty divine wrath to match a foe's sins.",
    "layout": [
     [
      1,
@@ -2053,7 +2053,7 @@
    "box": "desc",
    "off": 13292,
    "jp": "邪神フィレネスの放つ閃光を\n伴う固有技。この光を目にした\n者は体力を奪われる。",
-   "en": "",
+   "en": "Evil God Philenes's unique skill. The flash robs all who see its light of HP.",
    "layout": [
     [
      1,
@@ -2076,7 +2076,7 @@
    "box": "desc",
    "off": 13380,
    "jp": "フィレネスの使用する、竜を\n召喚する固有技。不完全な技の\n為に、攻撃範囲は狭い。",
-   "en": "",
+   "en": "Philenes's unique skill. An incomplete dragon summoning with a narrow attack area.",
    "layout": [
     [
      1,
@@ -2099,7 +2099,7 @@
    "box": "desc",
    "off": 13468,
    "jp": "マドロヌスの開発した、仲間\nを回復させる固有技。新陳代謝\n能力を強制的に活性化させる。",
-   "en": "",
+   "en": "Madronus's unique invention. Forces allies' metabolism to speed up and heal them.",
    "layout": [
     [
      1,
@@ -2122,7 +2122,7 @@
    "box": "desc",
    "off": 13556,
    "jp": "空中を剣撃で切り裂く事から\n生じる、空気の断層が敵を襲う\n基礎的な剣技。",
-   "en": "",
+   "en": "Basic sword skill. Slashing the air opens a rift that strikes at the enemy.",
    "layout": [
     [
      1,
@@ -2145,7 +2145,7 @@
    "box": "desc",
    "off": 13644,
    "jp": "闇の天球が生み出す瞬間最大\n２００万Ｖの指向性高圧電撃で\n敵を攻撃する固有技。",
-   "en": "",
+   "en": "Unique skill. Aims the Dark Sphere's high-voltage bolt, up to 2,000,000 V, at a foe.",
    "layout": [
     [
      1,
@@ -2168,7 +2168,7 @@
    "box": "desc",
    "off": 13732,
    "jp": "リバイアサンの周囲に大気中\nの水分を集め、一時的に巨大な\n渦潮を発生させる固有技。",
-   "en": "",
+   "en": "Unique skill. Leviathan draws water from the air for a brief, giant whirlpool.",
    "layout": [
     [
      1,
@@ -2191,7 +2191,7 @@
    "box": "desc",
    "off": 13820,
    "jp": "ヘルハウンド体内で精製する\n油脂を燃やし、流れる炎を敵へ\n放つ固有技。",
-   "en": "",
+   "en": "Unique skill. Hellhound burns oil refined in its body and spews liquid flame.",
    "layout": [
     [
      1,
@@ -2214,7 +2214,7 @@
    "box": "desc",
    "off": 13908,
    "jp": "生命力を元にした聖なる光を\n具現化し、不浄なる者への攻撃\nを行う汎用技。",
-   "en": "",
+   "en": "Common skill. Gives form to holy light born of life force to strike the unholy.",
    "layout": [
     [
      1,
@@ -2237,7 +2237,7 @@
    "box": "desc",
    "off": 13996,
    "jp": "大気を配列化させ、幾つもの\n衝撃波が敵へと襲いかかる上級\n剣技。",
-   "en": "",
+   "en": "Advanced sword skill. Aligns air currents to unleash a barrage of shock waves.",
    "layout": [
     [
      1,
@@ -2260,7 +2260,7 @@
    "box": "desc",
    "off": 14084,
    "jp": "使用者の精神力を光の輪へと\n変換して敵を攻撃する、光属性\n汎用技。",
-   "en": "",
+   "en": "Common light-element skill. Turns willpower into a ring of light to attack a foe.",
    "layout": [
     [
      1,
@@ -2283,7 +2283,7 @@
    "box": "desc",
    "off": 14172,
    "jp": "使用者の精神力を影の矢へと\n変換して敵を攻撃する、闇属性\n汎用技。",
-   "en": "",
+   "en": "Common dark-element skill. Turns willpower into shadow arrows to attack a foe.",
    "layout": [
     [
      1,
@@ -2306,7 +2306,7 @@
    "box": "desc",
    "off": 14260,
    "jp": "使用者の精神力を乱気流へと\n変換して敵を攻撃する、風属性\n汎用技。",
-   "en": "",
+   "en": "Common wind-element skill. Turns willpower into violent turbulence to attack a foe.",
    "layout": [
     [
      1,
@@ -2329,7 +2329,7 @@
    "box": "desc",
    "off": 14348,
    "jp": "使用者の精神力を火の玉へと\n変換して敵を攻撃する、火属性\n汎用技。",
-   "en": "",
+   "en": "Common fire-element skill. Turns willpower into a ball of fire to attack a foe.",
    "layout": [
     [
      1,
@@ -2352,7 +2352,7 @@
    "box": "desc",
    "off": 14436,
    "jp": "使用者の精神力を氷の塊へと\n変換して敵を攻撃する、水属性\n汎用技。",
-   "en": "",
+   "en": "Common water-element skill. Turns willpower into a block of ice to attack a foe.",
    "layout": [
     [
      1,
@@ -2375,7 +2375,7 @@
    "box": "desc",
    "off": 14524,
    "jp": "使用者の精神力を重力波へと\n変換して敵を攻撃する、地属性\n汎用技。",
-   "en": "",
+   "en": "Common earth-element skill. Turns willpower into gravity waves to attack a foe.",
    "layout": [
     [
      1,
@@ -2398,7 +2398,7 @@
    "box": "desc",
    "off": 14612,
    "jp": "使用者の精神力を衝撃波へと\n変換して敵を攻撃する、無属性\n汎用技。",
-   "en": "",
+   "en": "Common skill, no element. Turns willpower into a shock wave to attack a foe.",
    "layout": [
     [
      1,
@@ -2421,7 +2421,7 @@
    "box": "desc",
    "off": 14700,
    "jp": "照準マーカで捕捉した目標の\n座標へ、軌道上の攻撃衛星から\nレーザー照射を行う銃技。",
-   "en": "",
+   "en": "Gun skill. An orbital attack satellite fires a laser at the marked coordinates.",
    "layout": [
     [
      1,
@@ -2444,7 +2444,7 @@
    "box": "desc",
    "off": 14788,
    "jp": "弾丸装填の時間を補う為二丁\nの拳銃を時間差で使用し、連続\nで目標を射撃する銃技。",
-   "en": "",
+   "en": "Gun skill. Fires two pistols in turn to cover reloading and shoot without a pause.",
    "layout": [
     [
      1,
@@ -2467,7 +2467,7 @@
    "box": "desc",
    "off": 14876,
    "jp": "軟弾頭の特殊な弾丸が目標の\n体液中に異常物質を注入、状態\n異常を引き起こす銃技。",
-   "en": "",
+   "en": "Gun skill. Special soft-tip rounds taint the target's fluids and cause ailments.",
    "layout": [
     [
      1,
@@ -2490,7 +2490,7 @@
    "box": "desc",
    "off": 14964,
    "jp": "敵へと突き刺した槍を雷雲の\n電気とスパークさせ、内部から\n攻撃する槍技。",
-   "en": "",
+   "en": "Spear skill. Stabs a foe, then draws lightning to the spear to strike from within.",
    "layout": [
     [
      1,
@@ -2513,7 +2513,7 @@
    "box": "desc",
    "off": 15052,
    "jp": "槍の運動エネルギーを純粋な\n熱に変換し、穂先から真紅の炎\nを吹き出す槍技。",
-   "en": "",
+   "en": "Spear skill. Kinetic energy becomes pure heat, and the tip spouts crimson flames.",
    "layout": [
     [
      1,
@@ -2536,7 +2536,7 @@
    "box": "desc",
    "off": 15140,
    "jp": "槍に高速回転を与え、敵装甲\nへの貫通力を増す事に成功した\n槍技。",
-   "en": "",
+   "en": "Spear skill. A high-speed spin gives the spear greater power to pierce armor.",
    "layout": [
     [
      1,
@@ -2559,7 +2559,7 @@
    "box": "desc",
    "off": 15228,
    "jp": "翼持つ者等の王、不死の象徴\nたる火の鳥を天空から飛来させ\n邪悪を焼き払う召喚技。",
-   "en": "",
+   "en": "Summons the phoenix, undying king of all with wings, from the sky to burn away evil.",
    "layout": [
     [
      1,
@@ -2582,7 +2582,7 @@
    "box": "desc",
    "off": 15316,
    "jp": "大地の奥深く眠るといわれる\n伝説の竜を呼び覚まし、紅蓮の\n炎で敵を攻撃する召喚技。",
-   "en": "",
+   "en": "Summons the fabled dragon asleep deep in the earth to burn foes with crimson fire.",
    "layout": [
     [
      1,
@@ -2605,7 +2605,7 @@
    "box": "desc",
    "off": 15404,
    "jp": "土くれにかりそめの命を与え\n巨人とし、戦場を駆け抜けさせ\n敵を攻撃させる召喚技。",
-   "en": "",
+   "en": "Summons a giant, clay given brief life, to rush across the field and attack foes.",
    "layout": [
     [
      1,
@@ -2628,7 +2628,7 @@
    "box": "desc",
    "off": 15492,
    "jp": "物質を支える応力の集中点を\n一斉に攻撃する事で、敵身体を\n崩壊へと導く必殺の拳技",
-   "en": "",
+   "en": "Deadly fist skill. Strikes every stress point at once, making a foe's body crumble.",
    "layout": [
     [
      1,
@@ -2651,7 +2651,7 @@
    "box": "desc",
    "off": 15580,
    "jp": "素早い拳の動きにより空気の\n流れを制御、真空の竜巻を作り\n敵を攻撃する拳技。",
-   "en": "",
+   "en": "Fist skill. Swift punches steer the air into a vacuum tornado that hits the foe.",
    "layout": [
     [
      1,
@@ -2674,7 +2674,7 @@
    "box": "desc",
    "off": 15668,
    "jp": "瞬き一つの間に敵の直前へと\n移動し、逃げる暇を与えず無数\nの拳を打ち込む拳技。",
-   "en": "",
+   "en": "Fist skill. Closes in within a blink and lands countless punches. There is no escape.",
    "layout": [
     [
      1,
@@ -2697,7 +2697,7 @@
    "box": "desc",
    "off": 15756,
    "jp": "超振動する矢の一撃で大気圏\nに穴を空け、有害宇宙線と隕石\nで敵を攻撃する弓技。",
-   "en": "",
+   "en": "Bow skill. A vibrating arrow rips the sky open, raining meteors and cosmic rays.",
    "layout": [
     [
      1,
@@ -2720,7 +2720,7 @@
    "box": "desc",
    "off": 15844,
    "jp": "強烈な回転を矢に加えて気圧\n差を生じさせ、敵を中心に竜巻\nを発生させる弓技。",
-   "en": "",
+   "en": "Bow skill. An arrow's fierce spin shifts air pressure and wraps a foe in a tornado.",
    "layout": [
     [
      1,
@@ -2743,7 +2743,7 @@
    "box": "desc",
    "off": 15932,
    "jp": "空間を飛び交う光速粒子流に\n矢を乗せ、目にも止まらぬ速さ\nで敵を貫く弓技。",
-   "en": "",
+   "en": "Bow skill. An arrow too fast to see rides light-speed particles and pierces a foe.",
    "layout": [
     [
      1,
@@ -2766,7 +2766,7 @@
    "box": "desc",
    "off": 16020,
    "jp": "自らを依童として神を降ろす\n事で歌唱が可能になる、不浄を\n払う神々の歌。",
-   "en": "",
+   "en": "Song of the gods that purges the unclean. To sing it, one must be possessed by a god.",
    "layout": [
     [
      1,
@@ -2789,7 +2789,7 @@
    "box": "desc",
    "off": 16108,
    "jp": "神々の慈悲により、失われた\n仲間の魂を再び現世へ呼び戻す\n力を持つ歌。",
-   "en": "",
+   "en": "By the gods' mercy, this song calls the lost souls of allies back to this world.",
    "layout": [
     [
      1,
@@ -2812,7 +2812,7 @@
    "box": "desc",
    "off": 16196,
    "jp": "天に祈りを捧げ、仲間全員の\n体の汚れを浄化し、体力を回復\nする歌。",
-   "en": "",
+   "en": "A prayer in song to heaven. It cleanses all allies and restores their HP.",
    "layout": [
     [
      1,
@@ -2835,7 +2835,7 @@
    "box": "desc",
    "off": 16284,
    "jp": "惑星霊の力を利用し敵を拘束\nした後、敵の急所を狙い渾身の\n一撃を見舞う最強の剣技。",
-   "en": "",
+   "en": "Supreme sword skill. Planet spirits bind the foe for an all-out blow to the vitals.",
    "layout": [
     [
      1,
@@ -2858,7 +2858,7 @@
    "box": "desc",
    "off": 16372,
    "jp": "敵に反撃の隙を与える事無く\n強力な斬撃を連続して叩き込む\n剣技。",
-   "en": "",
+   "en": "Sword skill. Rains powerful slashes without a break, giving no chance to counter.",
    "layout": [
     [
      1,
@@ -2881,7 +2881,7 @@
    "box": "desc",
    "off": 16460,
    "jp": "剣を高速で繰り出す事により\n真空の刃を生み出し、敵に向け\n投げつける剣技。",
-   "en": "",
+   "en": "Sword skill. Swift swings create a blade of vacuum, hurled at the enemy.",
    "layout": [
     [
      1,
@@ -2904,7 +2904,7 @@
    "box": "desc",
    "off": 16548,
    "jp": "セシルからもらったお守り。\n所持者への呪いを全て吸収する\nといわれている。",
-   "en": "",
+   "en": "Charm from Cecile. Said to absorb every curse laid on its owner.",
    "layout": [
     [
      1,
@@ -2927,7 +2927,7 @@
    "box": "desc",
    "off": 16636,
    "jp": "シルファにもらったお守り。\nカーサ教信徒達が祈りの回数を\n数える為に用いる。",
-   "en": "",
+   "en": "Charm from Silfa. Carsa's faithful use it to count their prayers.",
    "layout": [
     [
      1,
@@ -2950,7 +2950,7 @@
    "box": "desc",
    "off": 16724,
    "jp": "アリシアにもらったお守り。\nレシオンの実父であるアランの\n手による物。",
-   "en": "",
+   "en": "Charm from Alicia, made by the hand of Alan, Resion's real father.",
    "layout": [
     [
      1,
@@ -2973,7 +2973,7 @@
    "box": "desc",
    "off": 16812,
    "jp": "偉大な錬金術の開祖が残した\nとされる、森羅万象ことごとく\nの秘密を解き明かした秘伝。",
-   "en": "",
+   "en": "Secret text said to be by alchemy's founder. Explains the whole of creation.",
    "layout": [
     [
      1,
@@ -2996,7 +2996,7 @@
    "box": "desc",
    "off": 16900,
    "jp": "自らにかみつく蛇をデザイン\nした指輪。使用者の潜在能力を\n増幅させる力を持つ。",
-   "en": "",
+   "en": "Ring shaped like a snake biting itself. Amplifies the wearer's latent abilities.",
    "layout": [
     [
      1,
@@ -3019,7 +3019,7 @@
    "box": "desc",
    "off": 16988,
    "jp": "水銀、硫黄、塩の三つの元素\nが完全に調和し結合した、万物\n変成のエキス。",
-   "en": "",
+   "en": "Essence that transmutes all things: mercury, sulfur and salt in perfect harmony.",
    "layout": [
     [
      1,
@@ -3042,7 +3042,7 @@
    "box": "desc",
    "off": 17076,
    "jp": "人間の霊、魂、体の三位一体\nを練成浄化させ、完成した存在\nへと高める神秘の象徴。",
-   "en": "",
+   "en": "Mystic symbol that refines a person's spirit, soul and body into one perfect being.",
    "layout": [
     [
      1,
@@ -3065,7 +3065,7 @@
    "box": "desc",
    "off": 17164,
    "jp": "聖水がこんこんと湧き出る、\n所持者の身体を治し精神を癒す\n聖なる杯。",
-   "en": "",
+   "en": "Sacred cup that wells up with holy water, healing its owner's body and mind.",
    "layout": [
     [
      1,
@@ -3088,7 +3088,7 @@
    "box": "desc",
    "off": 17252,
    "jp": "大破局を戦った大地母神セラ\nの化身が身につけていた使用者\nの精神集中を助ける指輪。",
-   "en": "",
+   "en": "Ring of earth mother Cera's avatar, who fought the Great Catastrophe. Aids focus.",
    "layout": [
     [
      1,
@@ -3111,7 +3111,7 @@
    "box": "desc",
    "off": 17340,
    "jp": "大破局の際に現れたカーサ神\nの化身が身につけていた使用者\nの身体能力を高める指輪。",
-   "en": "",
+   "en": "Ring of Carsa's avatar from the Great Catastrophe. Raises physical ability.",
    "layout": [
     [
      1,
@@ -3134,7 +3134,7 @@
    "box": "desc",
    "off": 17428,
    "jp": "カーサ神の加護を受ける事の\n出来る貴重なお守り。状態異常\n攻撃を防ぐ。",
-   "en": "",
+   "en": "Precious charm blessed by Carsa. Protects against status ailment attacks.",
    "layout": [
     [
      1,
@@ -3157,7 +3157,7 @@
    "box": "desc",
    "off": 17516,
    "jp": "魔力を持つ純銀製のチェスの\n駒。所持者の身を恐怖から守る\n力を持つ。",
-   "en": "",
+   "en": "Magic chess piece of pure silver. Protects its owner from fear.",
    "layout": [
     [
      1,
@@ -3180,7 +3180,7 @@
    "box": "desc",
    "off": 17604,
    "jp": "魔力を持つ水晶製のチェスの\n駒。所持者の身を睡魔から守る\n力を持つ。",
-   "en": "",
+   "en": "Magic chess piece of crystal. Protects its owner from drowsiness.",
    "layout": [
     [
      1,
@@ -3203,7 +3203,7 @@
    "box": "desc",
    "off": 17692,
    "jp": "魔力を持つ黒檀製のチェスの\n駒。所持者の身を猛毒から守る\n力を持つ。",
-   "en": "",
+   "en": "Magic chess piece of ebony. Protects its owner from deadly poison.",
    "layout": [
     [
      1,
@@ -3226,7 +3226,7 @@
    "box": "desc",
    "off": 17780,
    "jp": "空間を縮め使用者の移動距離\nを伸ばす魔法の羽。古代王国の\n遺産。",
-   "en": "",
+   "en": "Magic feather that shrinks space to extend movement. A relic of an ancient kingdom.",
    "layout": [
     [
      1,
@@ -3249,7 +3249,7 @@
    "box": "desc",
    "off": 17868,
    "jp": "履くと、何者でも宙を舞うか\nのように軽々と身動きが出来る\n俊足の靴。",
-   "en": "",
+   "en": "Swift shoes. Anyone who puts them on moves as lightly as if dancing on air.",
    "layout": [
     [
      1,
@@ -3272,7 +3272,7 @@
    "box": "desc",
    "off": 17956,
    "jp": "非常に分厚く丈夫な安全靴。\n貧弱な刃物では傷一つつかない\n程硬く作られている。",
-   "en": "",
+   "en": "Very thick, sturdy safety shoes, so hard that a feeble blade won't leave a scratch.",
    "layout": [
     [
      1,
@@ -3295,7 +3295,7 @@
    "box": "desc",
    "off": 18044,
    "jp": "歴史学者グラフ・ハルトマン\nの記した書物。現存する最後の\n二組四冊のうちの一冊。",
-   "en": "",
+   "en": "Book by the historian Graf Hartmann. One of the last four left, two sets of two.",
    "layout": [
     [
      1,
@@ -3318,7 +3318,7 @@
    "box": "desc",
    "off": 18132,
    "jp": "深い蒼色が冴えわたる、所持\n者の素早さを大幅に上げる力を\n持つ魔法の首飾り。",
-   "en": "",
+   "en": "Magic pendant of clear, deep blue. Greatly raises its owner's speed.",
    "layout": [
     [
      1,
@@ -3341,7 +3341,7 @@
    "box": "desc",
    "off": 18220,
    "jp": "鮮やかな紅色が美しい、所持\n者の素早さを上げる力を持った\n魔法の首飾り。",
-   "en": "",
+   "en": "Magic pendant of lovely, vivid crimson. Raises its owner's speed.",
    "layout": [
     [
      1,
@@ -3364,7 +3364,7 @@
    "box": "desc",
    "off": 18308,
    "jp": "神秘的なデザインをした魔法\nの王冠。使用者の知性、精神力\nを大幅にアップさせる。",
-   "en": "",
+   "en": "Magic crown with a mystic design. Greatly raises intellect and willpower.",
    "layout": [
     [
      1,
@@ -3387,7 +3387,7 @@
    "box": "desc",
    "off": 18396,
    "jp": "美しいフォルムを持つ魔法の\n王冠。使用者の知性、精神力を\nアップさせる力をもつ。",
-   "en": "",
+   "en": "Magic tiara of elegant form. Raises intellect and willpower.",
    "layout": [
     [
      1,
@@ -3410,7 +3410,7 @@
    "box": "desc",
    "off": 18484,
    "jp": "所有者の腕力、強靭さを大幅\nに向上させる腕輪。漆黒の御影\n石をちりばめてある。",
-   "en": "",
+   "en": "Bracelet that greatly raises strength and toughness, set with jet-black granite.",
    "layout": [
     [
      1,
@@ -3433,7 +3433,7 @@
    "box": "desc",
    "off": 18572,
    "jp": "所有者の腕力、強靭さを向上\nさせる腕輪。純白の真珠が埋め\n込まれている。",
-   "en": "",
+   "en": "Bracelet that raises strength and toughness, set with pure white pearls.",
    "layout": [
     [
      1,
@@ -3456,7 +3456,7 @@
    "box": "desc",
    "off": 18660,
    "jp": "所有者の魔力、知性、精神力\nを大幅に向上させる、千年余を\n生きた黄竜の眼。",
-   "en": "",
+   "en": "Thousand-year yellow dragon eye. Greatly raises magic, intellect and willpower.",
    "layout": [
     [
      1,
@@ -3479,7 +3479,7 @@
    "box": "desc",
    "off": 18748,
    "jp": "所有者の魔力を向上させる事\nが出来る、数百年を生き延びた\n青竜の鱗。",
-   "en": "",
+   "en": "Scale of a blue dragon that lived for centuries. Raises its owner's magic.",
    "layout": [
     [
      1,
@@ -3502,7 +3502,7 @@
    "box": "desc",
    "off": 18836,
    "jp": "所有者の体力、腕力、強靭さ\nを大幅に向上させる、千年余を\n生きた赤竜の牙。",
-   "en": "",
+   "en": "Thousand-year red dragon fang. Greatly raises HP, strength and toughness.",
    "layout": [
     [
      1,
@@ -3525,7 +3525,7 @@
    "box": "desc",
    "off": 18924,
    "jp": "所有者の体力を向上させる事\nが出来る、数百年を生き延びた\n緑竜の爪。",
-   "en": "",
+   "en": "Claw of a green dragon that lived for centuries. Raises its owner's HP.",
    "layout": [
     [
      1,
@@ -3548,7 +3548,7 @@
    "box": "desc",
    "off": 19012,
    "jp": "強力な磁気を発生させる事に\nより力場を生成し、敵の攻撃を\n防ぐ防御機構。",
-   "en": "",
+   "en": "Defense system that makes a field of strong magnetism to block enemy attacks.",
    "layout": [
     [
      1,
@@ -3571,7 +3571,7 @@
    "box": "desc",
    "off": 19100,
    "jp": "魔法金属バリアンを使用した\n部分鎧。教会警備隊に試験的に\n投入されたもの。",
-   "en": "",
+   "en": "Partial armor of the magic metal Varian. Given to the Church Guard as a trial.",
    "layout": [
     [
      1,
@@ -3594,7 +3594,7 @@
    "box": "desc",
    "off": 19188,
    "jp": "軽量化に成功したホウバーク\nの改良品。しかし改良した所で\n所詮ホウバークでしかない。",
-   "en": "",
+   "en": "A new and lighter Hauberk. Still, however improved, a Hauberk is just a Hauberk.",
    "layout": [
     [
      1,
@@ -3617,7 +3617,7 @@
    "box": "desc",
    "off": 19276,
    "jp": "死神の身につける混沌の衣。\n見た目に反して、金属鎧並みの\n防御力を持つ。",
-   "en": "",
+   "en": "The reaper's robe of chaos. For all its looks, it guards as well as metal armor.",
    "layout": [
     [
      1,
@@ -3640,7 +3640,7 @@
    "box": "desc",
    "off": 19364,
    "jp": "闇の星ベルガの波動を受け、\n防御力に変えている宵闇の鎧。\n破戒神が身につける。",
-   "en": "",
+   "en": "Twilight mail of a Fallen God. Turns the dark star Belga's waves into defense.",
    "layout": [
     [
      1,
@@ -3663,7 +3663,7 @@
    "box": "desc",
    "off": 19452,
    "jp": "古代王国時代、箱船の搭乗員\nが身につけていた防護服。様々\nな加護をもたらす。",
-   "en": "",
+   "en": "Ark crew's suit from the ancient kingdom. Grants its wearer many protections.",
    "layout": [
     [
      1,
@@ -3686,7 +3686,7 @@
    "box": "desc",
    "off": 19540,
    "jp": "あらゆる特殊攻撃を防ぐ防御\n力を持つが、使用者の魔力を封\nじてしまう煉獄の鎧。",
-   "en": "",
+   "en": "Armor of purgatory. Blocks all special attacks, but seals the wearer's magic.",
    "layout": [
     [
      1,
@@ -3709,7 +3709,7 @@
    "box": "desc",
    "off": 19628,
    "jp": "トリスタン公国の初代国王が\n建国の戦いの際に身につけたと\nいう疾風の甲冑。",
-   "en": "",
+   "en": "Gale armor the Principality of Tristan's first king wore in the war that founded it.",
    "layout": [
     [
      1,
@@ -3732,7 +3732,7 @@
    "box": "desc",
    "off": 19716,
    "jp": "ガネス島付近の海底火山爆発\nの際に発見された、マグマの中\nにたゆたう烈火の鎧。",
-   "en": "",
+   "en": "Blazing armor found adrift in magma when a seabed volcano off Ganes erupted.",
    "layout": [
     [
      1,
@@ -3755,7 +3755,7 @@
    "box": "desc",
    "off": 19804,
    "jp": "人魚の鱗を使用したスケイル\nメイル。水の属性に対して高い\n防御力を誇ると言われている。",
-   "en": "",
+   "en": "Scale mail of mermaid scales. Said to give high defense against water.",
    "layout": [
     [
      1,
@@ -3778,7 +3778,7 @@
    "box": "desc",
    "off": 19892,
    "jp": "クルヤート山洞窟寺院跡から\n大量に発掘された鎧。大地母神\nセラの姿が刻み込まれている。",
-   "en": "",
+   "en": "Armor found in bulk in Mt. Kruyart's cave temple ruins, bearing earth mother Cera.",
    "layout": [
     [
      1,
@@ -3801,7 +3801,7 @@
    "box": "desc",
    "off": 19980,
    "jp": "膝までを守る、金属のリング\nを連ねて作った鎖鎧。使用者の\n動きを妨げないのが特徴。",
-   "en": "",
+   "en": "Knee-length mail of linked metal rings that does not hinder movement.",
    "layout": [
     [
      1,
@@ -3824,7 +3824,7 @@
    "box": "desc",
    "off": 20068,
    "jp": "タリスマンＬｖ４。使用者の\n防御属性を光属性に変え、敵の\n攻撃から守る最強のお守り。",
-   "en": "",
+   "en": "Lv 4 Talisman, the strongest charm. Sets defense element to light and blocks attacks.",
    "layout": [
     [
      1,
@@ -3847,7 +3847,7 @@
    "box": "desc",
    "off": 20156,
    "jp": "タリスマンＬｖ３。使用者の\n防御属性を闇属性に変え、敵の\n攻撃から守る強力なお守り。",
-   "en": "",
+   "en": "Lv 3 Talisman, a powerful charm. Sets defense element to dark and blocks attacks.",
    "layout": [
     [
      1,
@@ -3870,7 +3870,7 @@
    "box": "desc",
    "off": 20244,
    "jp": "タリスマンＬｖ２。使用者の\n防御属性を風属性に変え、敵の\n攻撃から守るお守り。",
-   "en": "",
+   "en": "Lv 2 Talisman, a charm. Sets defense element to wind and blocks enemy attacks.",
    "layout": [
     [
      1,
@@ -3893,7 +3893,7 @@
    "box": "desc",
    "off": 20332,
    "jp": "タリスマンＬｖ２。使用者の\n防御属性を火属性に変え、敵の\n攻撃から守るお守り。",
-   "en": "",
+   "en": "Lv 2 Talisman, a charm. Sets defense element to fire and blocks enemy attacks.",
    "layout": [
     [
      1,
@@ -3916,7 +3916,7 @@
    "box": "desc",
    "off": 20420,
    "jp": "タリスマンＬｖ２。使用者の\n防御属性を水属性に変え、敵の\n攻撃から守るお守り。",
-   "en": "",
+   "en": "Lv 2 Talisman, a charm. Sets defense element to water and blocks enemy attacks.",
    "layout": [
     [
      1,
@@ -3939,7 +3939,7 @@
    "box": "desc",
    "off": 20508,
    "jp": "タリスマンＬｖ２。使用者の\n防御属性を地属性に変え、敵の\n攻撃から守るお守り。",
-   "en": "",
+   "en": "Lv 2 Talisman, a charm. Sets defense element to earth and blocks enemy attacks.",
    "layout": [
     [
      1,
@@ -3962,7 +3962,7 @@
    "box": "desc",
    "off": 20596,
    "jp": "攻撃エネルギーを受け流す為\n作られたお守り。使用者の周囲\nに空間断層の壁を作り出す。",
-   "en": "",
+   "en": "Charm made to deflect attack energy. Walls its wearer in with rifts in space.",
    "layout": [
     [
      1,
@@ -3985,7 +3985,7 @@
    "box": "desc",
    "off": 20684,
    "jp": "アミュレット＋３。使用者の\n防御属性を光属性に変え、敵の\n攻撃から守る最強のお守り。",
-   "en": "",
+   "en": "+3 Amulet, the strongest charm. Sets defense element to light and blocks attacks.",
    "layout": [
     [
      1,
@@ -4008,7 +4008,7 @@
    "box": "desc",
    "off": 20772,
    "jp": "アミュレット＋２。使用者の\n防御属性を闇属性に変え、敵の\n攻撃から守る強力なお守り。",
-   "en": "",
+   "en": "+2 Amulet, a powerful charm. Sets defense element to dark and blocks attacks.",
    "layout": [
     [
      1,
@@ -4031,7 +4031,7 @@
    "box": "desc",
    "off": 20860,
    "jp": "アミュレット＋１。使用者の\n防御属性を風属性に変え、敵の\n攻撃から守るお守り。",
-   "en": "",
+   "en": "+1 Amulet, a charm. Sets defense element to wind and blocks enemy attacks.",
    "layout": [
     [
      1,
@@ -4054,7 +4054,7 @@
    "box": "desc",
    "off": 20948,
    "jp": "アミュレット＋１。使用者の\n防御属性を火属性に変え、敵の\n攻撃から守るお守り。",
-   "en": "",
+   "en": "+1 Amulet, a charm. Sets defense element to fire and blocks enemy attacks.",
    "layout": [
     [
      1,
@@ -4077,7 +4077,7 @@
    "box": "desc",
    "off": 21036,
    "jp": "アミュレット＋１。使用者の\n防御属性を水属性に変え、敵の\n攻撃から守るお守り。",
-   "en": "",
+   "en": "+1 Amulet, a charm. Sets defense element to water and blocks enemy attacks.",
    "layout": [
     [
      1,
@@ -4100,7 +4100,7 @@
    "box": "desc",
    "off": 21124,
    "jp": "アミュレット＋１。使用者の\n防御属性を地属性に変え、敵の\n攻撃から守るお守り。",
-   "en": "",
+   "en": "+1 Amulet, a charm. Sets defense element to earth and blocks enemy attacks.",
    "layout": [
     [
      1,
@@ -4123,7 +4123,7 @@
    "box": "desc",
    "off": 21212,
    "jp": "攻撃エネルギーを受け止める\n目的で作られたお守り。目前に\n空間位相差の壁を作り出す。",
-   "en": "",
+   "en": "Charm made to stop attack energy. Puts a wall of phase-shifted space ahead.",
    "layout": [
     [
      1,
@@ -4146,7 +4146,7 @@
    "box": "desc",
    "off": 21300,
    "jp": "Ｘ",
-   "en": "",
+   "en": "X",
    "layout": [
     [
      0,
@@ -4169,7 +4169,7 @@
    "box": "desc",
    "off": 21388,
    "jp": "一切が不明。",
-   "en": "",
+   "en": "Nothing is known about it.",
    "layout": [
     [
      1,
@@ -4192,7 +4192,7 @@
    "box": "desc",
    "off": 21476,
    "jp": "斬りつけた敵の狂気をあおる\n刀身にびっしりと細かいルーン\nの彫ってある魔剣。",
-   "en": "",
+   "en": "Demon sword whose blade is covered in fine runes that drive those it cuts mad.",
    "layout": [
     [
      1,
@@ -4215,7 +4215,7 @@
    "box": "desc",
    "off": 21564,
    "jp": "恐るべき威力を秘める邪神の\n魔爪。敵の体細胞を強制自己死\nさせる力を持つ。",
-   "en": "",
+   "en": "Evil God's claw of terrible power. Forces a foe's cells to destroy themselves.",
    "layout": [
     [
      1,
@@ -4238,7 +4238,7 @@
    "box": "desc",
    "off": 21652,
    "jp": "持つ者に神託を与えるという\n聖なる杖。フィレネスが富の力\nで手に入れたもの。",
-   "en": "",
+   "en": "Holy staff said to grant its owner oracles. Philenes got it with his wealth.",
    "layout": [
     [
      1,
@@ -4261,7 +4261,7 @@
    "box": "desc",
    "off": 21740,
    "jp": "儀式の失敗の為魔力が暴走し\n触る者すべてに破滅をもたらす\n魔杖。",
-   "en": "",
+   "en": "Cursed staff. A failed rite set its magic raging, and it ruins all who touch it.",
    "layout": [
     [
      1,
@@ -4284,7 +4284,7 @@
    "box": "desc",
    "off": 21828,
    "jp": "圧搾空気を利用して繰り出す\n打撃兵器。本来は無線誘導兵器\nだが、機構が故障している。",
-   "en": "",
+   "en": "Weapon that punches with compressed air. Its radio guidance is out of order.",
    "layout": [
     [
      1,
@@ -4307,7 +4307,7 @@
    "box": "desc",
    "off": 21916,
    "jp": "インフラソニックを伴い発射\nされるプラズマ放電。破壊力は\n長い年月を経て低下している。",
-   "en": "",
+   "en": "Plasma discharge fired with infrasound. Long years have sapped its power.",
    "layout": [
     [
      1,
@@ -4330,7 +4330,7 @@
    "box": "desc",
    "off": 22004,
    "jp": "古き竜のみが吐く暗黒の炎。\n焼かれた者は更に、猛毒の息吹\nによる被害を受ける。",
-   "en": "",
+   "en": "Dark fire only old dragons breathe. Its victims also face deadly poison breath.",
    "layout": [
     [
      1,
@@ -4353,7 +4353,7 @@
    "box": "desc",
    "off": 22092,
    "jp": "喉に溜めた紅蓮の炎を、灼熱\nの息吹で敵へと吐き出す必殺の\n一撃。",
-   "en": "",
+   "en": "Deadly attack. Crimson fire held in the throat bursts out as scorching breath.",
    "layout": [
     [
      1,
@@ -4376,7 +4376,7 @@
    "box": "desc",
    "off": 22180,
    "jp": "体内で精製された催眠ガスを\n内包した強酸性の泡。敵を昏睡\n状態に落とし入れる。",
-   "en": "",
+   "en": "Highly acidic bubbles carry sleeping gas made in the body and put foes in a coma.",
    "layout": [
     [
      1,
@@ -4399,7 +4399,7 @@
    "box": "desc",
    "off": 22268,
    "jp": "海竜の吐く美しい泡の乱舞。\nしかし実際には強酸性の非常に\n危険な物。",
-   "en": "",
+   "en": "A sea dragon's lovely dance of bubbles. In truth, highly dangerous strong acid.",
    "layout": [
     [
      1,
@@ -4422,7 +4422,7 @@
    "box": "desc",
    "off": 22356,
    "jp": "体内で精製するガス状の毒を\n打撃時に噴出して、敵を眠りに\n落とす特殊攻撃。",
-   "en": "",
+   "en": "Special attack. Its blows spray a poison gas made in the body that brings sleep.",
    "layout": [
     [
      1,
@@ -4445,7 +4445,7 @@
    "box": "desc",
    "off": 22444,
    "jp": "体表面から分泌する特殊な毒\nを、打撃時に敵の体内へと送り\n込む特殊攻撃。",
-   "en": "",
+   "en": "Special attack. Its blows inject a special poison secreted from the skin.",
    "layout": [
     [
      1,
@@ -4468,7 +4468,7 @@
    "box": "desc",
    "off": 22532,
    "jp": "体全体を使用した打撃攻撃。\n威力は低いが素早い為、回避は\n難しい。",
-   "en": "",
+   "en": "Blow using the whole body. Weak, but so quick that it's hard to dodge.",
    "layout": [
     [
      1,
@@ -4491,7 +4491,7 @@
    "box": "desc",
    "off": 22620,
    "jp": "淘汰されない為に進化した、\n猛毒を分泌する牙。哀れな獲物\nを捕らえる無慈悲な凶器。",
-   "en": "",
+   "en": "Venomous fangs evolved to survive selection. Pitiless weapons for wretched prey.",
    "layout": [
     [
      1,
@@ -4514,7 +4514,7 @@
    "box": "desc",
    "off": 22708,
    "jp": "野生の魔物達が生き残る為に\n発達させた鋭い牙。獲物を狩る\n為の生まれ持った武器。",
-   "en": "",
+   "en": "Sharp fangs wild monsters grew to survive. Weapons they were born with to hunt.",
    "layout": [
     [
      1,
@@ -4537,7 +4537,7 @@
    "box": "desc",
    "off": 22796,
    "jp": "食物である小動物を効率的に\n仕留める為に毒を分泌する事が\n可能になった爪。",
-   "en": "",
+   "en": "Claws that evolved to kill small prey quickly with a dose of venom.",
    "layout": [
     [
      1,
@@ -4560,7 +4560,7 @@
    "box": "desc",
    "off": 22884,
    "jp": "野生の魔物が自らを守る為に\n発達させた鋭い爪。意外なまで\nに器用に動かす事が可能。",
-   "en": "",
+   "en": "Sharp claws wild monsters grew to defend themselves. Surprisingly dexterous.",
    "layout": [
     [
      1,
@@ -4583,7 +4583,7 @@
    "box": "desc",
    "off": 22972,
    "jp": "人間の魂の緒を断ち切る死神\nの鎌。通常は寿命を計る時計と\n対になって使われる。",
-   "en": "",
+   "en": "Reaper's scythe that severs the soul's cord. Usually paired with a life clock.",
    "layout": [
     [
      1,
@@ -4606,7 +4606,7 @@
    "box": "desc",
    "off": 23060,
    "jp": "錬金術の作業を開始する際に\nるつぼの中で変成される、第一\n素材を基に作られた小型の杖。",
-   "en": "",
+   "en": "Small staff of prime matter, made in the crucible at the outset of alchemical work.",
    "layout": [
     [
      1,
@@ -4629,7 +4629,7 @@
    "box": "desc",
    "off": 23148,
    "jp": "高名な刀匠によって復元した\n伝説上の聖剣。鞘にまで使用者\nの身を守る魔力があるという。",
-   "en": "",
+   "en": "Legendary holy sword remade by a famed smith. Even its sheath is said to guard you.",
    "layout": [
     [
      1,
@@ -4652,7 +4652,7 @@
    "box": "desc",
    "off": 23236,
    "jp": "磁力と電力を使用して弾丸を\n超高速に加速させて発射する、\n古代王国時代の遺産。",
-   "en": "",
+   "en": "Ancient kingdom relic. Uses electromagnetism to launch bullets at extreme speed.",
    "layout": [
     [
      1,
@@ -4675,7 +4675,7 @@
    "box": "desc",
    "off": 23324,
    "jp": "永久機関を内蔵し、百発百中\nの命中率と比類無き威力を誇る\n最終兵器。",
-   "en": "",
+   "en": "Final weapon with a built-in perpetual engine. Unrivaled power, and it never misses.",
    "layout": [
     [
      1,
@@ -4698,7 +4698,7 @@
    "box": "desc",
    "off": 23412,
    "jp": "使用者の正気をむしばむ漆黒\nの拳銃。数多くの自殺者を生み\n続けている。",
-   "en": "",
+   "en": "Jet-black pistol that eats away the user's sanity and drives many to suicide.",
    "layout": [
     [
      1,
@@ -4721,7 +4721,7 @@
    "box": "desc",
    "off": 23500,
    "jp": "使用者と目標の間にイオンで\n弾丸軌道のガイドを作り誘導弾\nを撃ち出す特殊拳銃。",
-   "en": "",
+   "en": "Special pistol that fires guided rounds along an ion path drawn to the target.",
    "layout": [
     [
      1,
@@ -4744,7 +4744,7 @@
    "box": "desc",
    "off": 23588,
    "jp": "目標の持つ固有振動数に近い\n高周波振動を弾丸に与える事で\n破壊力を増す特殊拳銃。",
-   "en": "",
+   "en": "Special pistol. Its rounds vibrate near the target's natural frequency for power.",
    "layout": [
     [
      1,
@@ -4767,7 +4767,7 @@
    "box": "desc",
    "off": 23676,
    "jp": "空間位相差を生み弾丸の軌道\n上に存在する全質量エネルギー\nが目標へと流れ込む特殊拳銃。",
-   "en": "",
+   "en": "Special pistol. Phase-shifts space so all mass energy in its path floods the target.",
    "layout": [
     [
      1,
@@ -4790,7 +4790,7 @@
    "box": "desc",
    "off": 23764,
    "jp": "劣化ウラン弾の使用に耐える\n丈夫な構造を持った特殊拳銃。\n暗闇で青白く光る。",
-   "en": "",
+   "en": "Special pistol built tough enough for depleted uranium. Glows pale blue in the dark.",
    "layout": [
     [
      1,
@@ -4813,7 +4813,7 @@
    "box": "desc",
    "off": 23852,
    "jp": "魔法金属バリアンを使用し、\n弾丸ではなくソリトン波の発射\nを可能にした特殊拳銃。",
-   "en": "",
+   "en": "Special pistol that uses the magic metal Varian to fire soliton waves, not bullets.",
    "layout": [
     [
      1,
@@ -4836,7 +4836,7 @@
    "box": "desc",
    "off": 23940,
    "jp": "一度の操作で同時に三発の弾\nを発射する機構を備えた拳銃。\n弾丸は自動的に再装填される。",
-   "en": "",
+   "en": "Pistol that fires three rounds with a single pull and reloads by itself.",
    "layout": [
     [
      1,
@@ -4859,7 +4859,7 @@
    "box": "desc",
    "off": 24028,
    "jp": "特殊弾頭を使用できるように\n改良された拳銃。弾丸は目標を\n貫通せず内部組織を破壊する。",
-   "en": "",
+   "en": "Pistol modified for special rounds that stay in the target and destroy tissue.",
    "layout": [
     [
      1,
@@ -4882,7 +4882,7 @@
    "box": "desc",
    "off": 24116,
    "jp": "鉄製の弾丸を火薬の力で撃ち\n出す比較的単純な構造の拳銃。\nチロルが発掘したもの。",
-   "en": "",
+   "en": "Fairly simple pistol that fires iron bullets with gunpowder. Tirol dug it up.",
    "layout": [
     [
      1,
@@ -4905,7 +4905,7 @@
    "box": "desc",
    "off": 24204,
    "jp": "一度投げれば決して的を外す\n事は無く、敵を倒せばひとりで\nに手元に戻るという神槍。",
-   "en": "",
+   "en": "Divine spear. Once thrown it never misses, and it returns by itself after the kill.",
    "layout": [
     [
      1,
@@ -4928,7 +4928,7 @@
    "box": "desc",
    "off": 24292,
    "jp": "この槍の持つ力の叡智を理解\nする者は世界の運命を手にする\nという聖槍。",
-   "en": "",
+   "en": "Holy spear. It is said that whoever grasps its wisdom holds the fate of the world.",
    "layout": [
     [
      1,
@@ -4951,7 +4951,7 @@
    "box": "desc",
    "off": 24380,
    "jp": "あらゆる盾を突き通し全ての\n敵を突き刺す、親族殺しの罪を\n背負う破滅の槍。",
-   "en": "",
+   "en": "Spear of ruin that pierces every shield and foe. Bears the sin of kin-slaying.",
    "layout": [
     [
      1,
@@ -4974,7 +4974,7 @@
    "box": "desc",
    "off": 24468,
    "jp": "熟練者が操ると一薙ぎする毎\nに烈風が渦巻くと言う、簡素で\n無骨な作りの槍。",
-   "en": "",
+   "en": "Plain, rugged spear. In expert hands, every sweep is said to whirl up a gale.",
    "layout": [
     [
      1,
@@ -4997,7 +4997,7 @@
    "box": "desc",
    "off": 24556,
    "jp": "戦いの兆しを感じ取ると、火\nを噴き唸りながら勝手に戦場へ\n向かっていくという魔槍。",
-   "en": "",
+   "en": "Demon spear. At the scent of war, it's said to fly off to battle, roaring and aflame.",
    "layout": [
     [
      1,
@@ -5020,7 +5020,7 @@
    "box": "desc",
    "off": 24644,
    "jp": "沿岸部で発達した三叉の槍。\n水中での使用に適した作りで、\n穂先が三つに別れている。",
-   "en": "",
+   "en": "Three-pronged spear from the coast, its split tip made for use underwater.",
    "layout": [
     [
      1,
@@ -5043,7 +5043,7 @@
    "box": "desc",
    "off": 24732,
    "jp": "広い穂先の付け根から両側に\n翼のような刃が張り出した槍。\n高い攻撃力を誇る。",
-   "en": "",
+   "en": "Spear with blades like wings spreading from the base of its broad tip. High attack.",
    "layout": [
     [
      1,
@@ -5066,7 +5066,7 @@
    "box": "desc",
    "off": 24820,
    "jp": "魔法金属バリアンを蒸着塗布\nする事で強力な破壊力と鮮やか\nな切れ味を得た魔法の槍。",
-   "en": "",
+   "en": "Magic spear vapor-coated in the magic metal Varian for great power and a keen edge.",
    "layout": [
     [
      1,
@@ -5089,7 +5089,7 @@
    "box": "desc",
    "off": 24908,
    "jp": "槍の攻撃力を向上させる為に\nより長くなった槍。突く以外に\n斬る、はらう攻撃も可能。",
-   "en": "",
+   "en": "Spear lengthened for more attack power. Can slash and sweep as well as thrust.",
    "layout": [
     [
      1,
@@ -5112,7 +5112,7 @@
    "box": "desc",
    "off": 24996,
    "jp": "主に投射用に用いる、軽くて\n短い槍。その軽量さゆえ素早い\n攻撃が可能。",
-   "en": "",
+   "en": "Short, light spear, mainly for throwing. Its lightness allows quick attacks.",
    "layout": [
     [
      1,
@@ -5135,7 +5135,7 @@
    "box": "desc",
    "off": 25084,
    "jp": "長い木製の柄の先に金属製の\n尖った矛先を取り付けた、一般\n的な槍。",
-   "en": "",
+   "en": "Ordinary spear: a long wooden shaft with a pointed metal head.",
    "layout": [
     [
      1,
@@ -5158,7 +5158,7 @@
    "box": "desc",
    "off": 25172,
    "jp": "世界中の魔物が集まるという\n悪魔と魔女の夜宴で用いられる\n儀式用の小型の杖。",
-   "en": "",
+   "en": "Small ritual staff for the devils' and witches' sabbath of all the world's monsters.",
    "layout": [
     [
      1,
@@ -5181,7 +5181,7 @@
    "box": "desc",
    "off": 25260,
    "jp": "獅子、牡牛、鷲、人間の四つ\nを象徴する像が取り付けられて\nいる聖なる杖。",
-   "en": "",
+   "en": "Holy staff with figures that symbolize the lion, bull, eagle and man.",
    "layout": [
     [
      1,
@@ -5204,7 +5204,7 @@
    "box": "desc",
    "off": 25348,
    "jp": "先端に不気味な頭蓋骨を彫り\nこんである、まがまがしい妖気\nを放つ狂気の杖。",
-   "en": "",
+   "en": "Staff of madness with an eerie skull carved on its tip. Gives off an evil aura.",
    "layout": [
     [
      1,
@@ -5227,7 +5227,7 @@
    "box": "desc",
    "off": 25436,
    "jp": "敵を眠りへといざなう春風の\n力を秘めた魔法の杖。心地よい\nそよ風を生み出す。",
-   "en": "",
+   "en": "Magic staff with the power of spring wind. Its pleasant breeze lulls foes to sleep.",
    "layout": [
     [
      1,
@@ -5250,7 +5250,7 @@
    "box": "desc",
    "off": 25524,
    "jp": "呪文を唱える事で、先端に炎\nが灯る杖。打撃時には熱により\n攻撃力が向上する。",
-   "en": "",
+   "en": "A spell sets the staff's tip ablaze. The heat makes its blows more powerful.",
    "layout": [
     [
      1,
@@ -5273,7 +5273,7 @@
    "box": "desc",
    "off": 25612,
    "jp": "砂漠の民に作られた水の精霊\nの宿る杖。呪文を唱えると清水\nが染み出るという。",
-   "en": "",
+   "en": "Staff of the desert people, home to a water spirit. A spell brings out pure water.",
    "layout": [
     [
      1,
@@ -5296,7 +5296,7 @@
    "box": "desc",
    "off": 25700,
    "jp": "生命の魔力が込められ、植物\nの育成を促進する力を持つ、森\nに住む妖精の持つ杖。",
-   "en": "",
+   "en": "Staff of a forest fairy. Filled with life magic, it helps plants grow.",
    "layout": [
     [
      1,
@@ -5319,7 +5319,7 @@
    "box": "desc",
    "off": 25788,
    "jp": "魔法金属バリアンで杖全体を\nコーティングして魔法攻撃力を\n高めた杖。",
-   "en": "",
+   "en": "Staff coated all over in the magic metal Varian to raise magic attack power.",
    "layout": [
     [
      1,
@@ -5342,7 +5342,7 @@
    "box": "desc",
    "off": 25876,
    "jp": "純粋に戦闘用として作られた\n打撃用の杖。握りの部分に工夫\nが凝らされている。",
-   "en": "",
+   "en": "Striking staff made purely for combat. Its grip shows clever design.",
    "layout": [
     [
      1,
@@ -5365,7 +5365,7 @@
    "box": "desc",
    "off": 25964,
    "jp": "先端に微弱な電気を流して敵\nを一時的に麻痺させる、護身用\nの杖。",
-   "en": "",
+   "en": "Staff for self-defense. A weak current at its tip briefly paralyzes foes.",
    "layout": [
     [
      1,
@@ -5388,7 +5388,7 @@
    "box": "desc",
    "off": 26052,
    "jp": "聖別されたヤドリギから作る\n魔法の杖。触れたものに祝福を\n与える。",
-   "en": "",
+   "en": "Magic staff carved from holy mistletoe. Blesses whatever it touches.",
    "layout": [
     [
      1,
@@ -5411,7 +5411,7 @@
    "box": "desc",
    "off": 26140,
    "jp": "五十本の腕を持つ悪魔の名前\nを冠する、選ばれた者達にのみ\n所有が許される格闘用武器。",
-   "en": "",
+   "en": "Named for a demon with fifty arms. Only the chosen may own this fighting weapon.",
    "layout": [
     [
      1,
@@ -5434,7 +5434,7 @@
    "box": "desc",
    "off": 26228,
    "jp": "負の重量を持ち、空間を歪め\n想像を絶する攻撃を可能にする\n究極武器。",
-   "en": "",
+   "en": "Ultimate weapon of negative weight. Warps space for unimaginable attacks.",
    "layout": [
     [
      1,
@@ -5457,7 +5457,7 @@
    "box": "desc",
    "off": 26316,
    "jp": "ある狂戦士の使用した暗黒の\n手甲。数百人の返り血を浴びた\nといわれている。",
-   "en": "",
+   "en": "A berserker's gauntlet of darkness. Said to be bathed in the blood of hundreds.",
    "layout": [
     [
      1,
@@ -5480,7 +5480,7 @@
    "box": "desc",
    "off": 26404,
    "jp": "羽のように軽く、音速で拳を\n繰り出す事が可能になる、風の\n加護を受けた格闘用武器。",
-   "en": "",
+   "en": "Wind-blessed fighting weapon light as a feather. Punches fly at the speed of sound.",
    "layout": [
     [
      1,
@@ -5503,7 +5503,7 @@
    "box": "desc",
    "off": 26492,
    "jp": "その名の示す通り、まばゆい\n真紅の輝きを放つ、地獄の業火\nを思わせる手甲。",
-   "en": "",
+   "en": "True to its name, a gauntlet of dazzling crimson light, like the blaze of hell.",
    "layout": [
     [
      1,
@@ -5526,7 +5526,7 @@
    "box": "desc",
    "off": 26580,
    "jp": "装備した者が流れる水のよう\nに無駄の無い動きが取れるよう\n工夫されている格闘用武器。",
-   "en": "",
+   "en": "Fighting weapon made so its wearer moves like flowing water, with nothing wasted.",
    "layout": [
     [
      1,
@@ -5549,7 +5549,7 @@
    "box": "desc",
    "off": 26668,
    "jp": "巨人から伝えられた製造法を\n用いて作られた手甲。恐ろしい\nまでの頑強さを誇る。",
-   "en": "",
+   "en": "Gauntlet made by a method passed down from the giants. Fearsomely sturdy.",
    "layout": [
     [
      1,
@@ -5572,7 +5572,7 @@
    "box": "desc",
    "off": 26756,
    "jp": "魔法金属バリアンを使用して\n作製された手甲。従来の武器に\n無い硬さと軽さを併せ持つ。",
-   "en": "",
+   "en": "Gauntlet of the magic metal Varian. Harder and lighter than any weapon before it.",
    "layout": [
     [
      1,
@@ -5595,7 +5595,7 @@
    "box": "desc",
    "off": 26844,
    "jp": "鋼鉄製の格闘用武器。打撃の\n威力を増す為、拳にスパイクを\nつけた手甲。",
-   "en": "",
+   "en": "Steel fighting weapon. A gauntlet with spikes on the fist for harder blows.",
    "layout": [
     [
      1,
@@ -5618,7 +5618,7 @@
    "box": "desc",
    "off": 26932,
    "jp": "虎の爪という意味を持つ格闘\n用武器。隠すのが容易である為\nに暗殺者が好んで使用する。",
-   "en": "",
+   "en": "Its name means 'tiger claw'. Easy to hide, so assassins love this fighting weapon.",
    "layout": [
     [
      1,
@@ -5641,7 +5641,7 @@
    "box": "desc",
    "off": 27020,
    "jp": "使用者の動きを妨げずに攻撃\n力を上昇させる事が出来る、銅\n製の格闘用武器。",
-   "en": "",
+   "en": "Copper fighting weapon that raises attack power without hindering movement.",
    "layout": [
     [
      1,
@@ -5664,7 +5664,7 @@
    "box": "desc",
    "off": 27108,
    "jp": "その昔、放たれた矢が暴風雨\nを起こし、一つの島を滅ぼした\nという荒ぶる神の弓。",
-   "en": "",
+   "en": "Bow of a raging god. An arrow from it once raised a storm that ruined an island.",
    "layout": [
     [
      1,
@@ -5687,7 +5687,7 @@
    "box": "desc",
    "off": 27196,
    "jp": "古代王国の神話に登場する、\n白い星の女神が狩りに使用した\n神弓。",
-   "en": "",
+   "en": "Divine bow the goddess of the white star hunted with in ancient kingdom myth.",
    "layout": [
     [
      1,
@@ -5710,7 +5710,7 @@
    "box": "desc",
    "off": 27284,
    "jp": "この世に戦乱を巻き起こす為\n作られた忌むべき魔弓。混乱と\n不浄を撒き散らすという。",
-   "en": "",
+   "en": "Abhorrent demon bow made to bring war to the world. Said to spread chaos and filth.",
    "layout": [
     [
      1,
@@ -5733,7 +5733,7 @@
    "box": "desc",
    "off": 27372,
    "jp": "百の頭を持つ大蛇を倒すのに\n風神が用いたという伝承を持つ\n風切りの弓。",
-   "en": "",
+   "en": "Wind-cutting bow the wind god used, they say, to slay a hundred-headed serpent.",
    "layout": [
     [
      1,
@@ -5756,7 +5756,7 @@
    "box": "desc",
    "off": 27460,
    "jp": "火炎地獄に落ちた亡者を縛り\nつける車輪を材料として用いた\n業火の弓。",
-   "en": "",
+   "en": "Bow of hellfire, made from a wheel that bound the dead in the burning hell.",
    "layout": [
     [
      1,
@@ -5779,7 +5779,7 @@
    "box": "desc",
    "off": 27548,
    "jp": "漁師の男が手に入れた人魚の\n髪を弦に用いた弓。矢を射ると\n美しい音がする。",
-   "en": "",
+   "en": "Bow strung with mermaid hair a fisherman came by. It sings sweetly when fired.",
    "layout": [
     [
      1,
@@ -5802,7 +5802,7 @@
    "box": "desc",
    "off": 27636,
    "jp": "使用時にのみ大きくなる魔法\nの弓。携帯時は手のひらに乗る\nほどの大きさ。",
-   "en": "",
+   "en": "Magic bow that grows only when used. Otherwise it fits in the palm of your hand.",
    "layout": [
     [
      1,
@@ -5825,7 +5825,7 @@
    "box": "desc",
    "off": 27724,
    "jp": "魔法金属バリアンを特殊加工\nし、弦として使用する事で高い\n安定性を得た魔法の弓。",
-   "en": "",
+   "en": "Magic bow whose string of specially worked Varian, a magic metal, adds stability.",
    "layout": [
     [
      1,
@@ -5848,7 +5848,7 @@
    "box": "desc",
    "off": 27812,
    "jp": "有効射程距離の長い合成弓。\n木材に動物の角や腱などを張り\n合わせて作られる。",
-   "en": "",
+   "en": "Long-range composite bow made by bonding animal horn and sinew to wood.",
    "layout": [
     [
      1,
@@ -5871,7 +5871,7 @@
    "box": "desc",
    "off": 27900,
    "jp": "単弓を裏打ちし威力を増した\n強化弓。速射性を殺して攻撃力\nを取った戦闘用の弓。",
-   "en": "",
+   "en": "Reinforced battle bow with a backed stave. Trades rapid fire for attack power.",
    "layout": [
     [
      1,
@@ -5894,7 +5894,7 @@
    "box": "desc",
    "off": 27988,
    "jp": "狩猟用として、古くから使用\nされてきたシンプルで一般的な\n単弓。",
-   "en": "",
+   "en": "Simple, ordinary bow, used for hunting since long ago.",
    "layout": [
     [
      1,
@@ -5917,7 +5917,7 @@
    "box": "desc",
    "off": 28076,
    "jp": "生命の母たる海の深い蒼の色\nをたたえる、無から生命を生み\n出す唯一無二の至宝。",
-   "en": "",
+   "en": "Unique treasure, deep blue as the sea, mother of life. Creates life from nothing.",
    "layout": [
     [
      1,
@@ -5940,7 +5940,7 @@
    "box": "desc",
    "off": 28164,
    "jp": "数多くの聖職者によって代々\n清められた、聖なる光をまとう\n破邪の杖。",
-   "en": "",
+   "en": "Evil-banishing staff clad in holy light, purified by many clerics over the ages.",
    "layout": [
     [
      1,
@@ -5963,7 +5963,7 @@
    "box": "desc",
    "off": 28252,
    "jp": "いにしえの聖人を裏切った、\n十三番目の使徒が使っていたと\nされる魔杖。",
-   "en": "",
+   "en": "Demon staff said to belong to the thirteenth apostle, who betrayed a saint of old.",
    "layout": [
     [
      1,
@@ -5986,7 +5986,7 @@
    "box": "desc",
    "off": 28340,
    "jp": "振ると一陣の風を生み出す、\n使用者の周りの大気を制御する\n力を持つ杖。",
-   "en": "",
+   "en": "Staff that controls the air around its user. A swing raises a gust of wind.",
    "layout": [
     [
      1,
@@ -6009,7 +6009,7 @@
    "box": "desc",
    "off": 28428,
    "jp": "炎の精を封じ込めた赤い宝石\nが埋め込まれている魔法の杖。\n炎の力を秘める。",
-   "en": "",
+   "en": "Magic staff set with a red jewel. A fire spirit sealed inside gives it its power.",
    "layout": [
     [
      1,
@@ -6032,7 +6032,7 @@
    "box": "desc",
    "off": 28516,
    "jp": "魔力に長けた者が使用すると\n深い霧を生み出すとされる、水\nの加護を受けた杖。",
-   "en": "",
+   "en": "Water-blessed staff. Said to raise a deep fog in the hands of a skilled mage.",
    "layout": [
     [
      1,
@@ -6055,7 +6055,7 @@
    "box": "desc",
    "off": 28604,
    "jp": "森の賢者が大地の声を聞く為\n作られた杖。ふんだんに琥珀を\n使用した美しい一品。",
-   "en": "",
+   "en": "Forest sage's staff for hearing the earth's voice. A beauty rich in amber.",
    "layout": [
     [
      1,
@@ -6078,7 +6078,7 @@
    "box": "desc",
    "off": 28692,
    "jp": "魔法金属バリアンを使用し、\n精神の集中を助ける効果がある\n魔法の杖。",
-   "en": "",
+   "en": "Magic staff of the magic metal Varian. Helps the user to concentrate.",
    "layout": [
     [
      1,
@@ -6101,7 +6101,7 @@
    "box": "desc",
    "off": 28780,
    "jp": "全体を金属製にし、杖の中身\nを中空にする事で、扱いやすい\n軽さと丈夫さを両立させた杖。",
-   "en": "",
+   "en": "All-metal staff with a hollow core, both sturdy and light enough to handle well.",
    "layout": [
     [
      1,
@@ -6124,7 +6124,7 @@
    "box": "desc",
    "off": 28868,
    "jp": "打撃戦闘に使う事も想定して\n作られている為、部分的に金属\nが使用されている杖。",
-   "en": "",
+   "en": "Staff partly made of metal, since it is also meant for striking in battle.",
    "layout": [
     [
      1,
@@ -6147,7 +6147,7 @@
    "box": "desc",
    "off": 28956,
    "jp": "樫の木の枝から作られた杖。\nカーサ教の巡礼者が好んで使用\nする。",
-   "en": "",
+   "en": "Staff made from an oak branch. A favorite of Carsa faith pilgrims.",
    "layout": [
     [
      1,
@@ -6170,7 +6170,7 @@
    "box": "desc",
    "off": 29044,
    "jp": "宇宙の森羅万象を極めた錬金\n術の開祖をたたえ作られた偉大\nな聖宝。",
-   "en": "",
+   "en": "Great holy treasure made in honor of alchemy's founder, who mastered all creation.",
    "layout": [
     [
      1,
@@ -6193,7 +6193,7 @@
    "box": "desc",
    "off": 29132,
    "jp": "上級天使が持つとされる剣。\nその力は超新星爆発に匹敵する\nといわれる伝説の武器。",
-   "en": "",
+   "en": "Legendary sword said to be borne by high angels. Its power rivals a supernova.",
    "layout": [
     [
      1,
@@ -6216,7 +6216,7 @@
    "box": "desc",
    "off": 29220,
    "jp": "一度抜かれると、一人の人間\nを殺すまで再び鞘に収まらない\nという血塗られた魔剣。",
-   "en": "",
+   "en": "Bloodstained demon sword. Said to stay drawn until it kills a human.",
    "layout": [
     [
      1,
@@ -6239,7 +6239,7 @@
    "box": "desc",
    "off": 29308,
    "jp": "みごとな切れ味を誇る宝刀。\n刀身がさびつこうともその威力\nは変わらないという。",
-   "en": "",
+   "en": "Treasured sword of superb sharpness. They say even rust can't dull its power.",
    "layout": [
     [
      1,
@@ -6262,7 +6262,7 @@
    "box": "desc",
    "off": 29396,
    "jp": "世界を丸ごと焼き尽くす力を\n秘めるという、眩しい光を放ち\n燃えつづける火炎剣。",
-   "en": "",
+   "en": "Ever-burning sword of blinding light, said to hold power to burn the world.",
    "layout": [
     [
      1,
@@ -6285,7 +6285,7 @@
    "box": "desc",
    "off": 29484,
    "jp": "いかなる鎧をも貫き通す力を\n持つ銘剣。神々と巨人の戦いに\n使用された武器。",
-   "en": "",
+   "en": "Famed sword that can pierce any armor. Used in the war between gods and giants.",
    "layout": [
     [
      1,
@@ -6308,7 +6308,7 @@
    "box": "desc",
    "off": 29572,
    "jp": "高地民族の精鋭達が使用して\nいた大剣。独特な装飾が柄の先\nになされているのが特徴。",
-   "en": "",
+   "en": "Great sword of elite highland warriors, known for its ornate, unusual pommel.",
    "layout": [
     [
      1,
@@ -6331,7 +6331,7 @@
    "box": "desc",
    "off": 29660,
    "jp": "魔法金属バリアンを用いる事\nにより、使用者の知性を上げる\n効果をもたらす魔法の剣。",
-   "en": "",
+   "en": "Magic sword that uses the magic metal Varian to raise its wielder's intellect.",
    "layout": [
     [
      1,
@@ -6354,7 +6354,7 @@
    "box": "desc",
    "off": 29748,
    "jp": "柄を伸ばす事で両手での使用\nを可能にし、破壊力を増す事が\n出来る半片手剣。",
-   "en": "",
+   "en": "Hand-and-a-half sword. The longer hilt allows a two-handed grip, for power.",
    "layout": [
     [
      1,
@@ -6377,7 +6377,7 @@
    "box": "desc",
    "off": 29836,
    "jp": "刀身を伸ばす事で戦闘を有利\nに進める事を可能にした長剣。\n切れ味も良い。",
-   "en": "",
+   "en": "Sword with a longer blade that gives an edge in battle. It cuts well, too.",
    "layout": [
     [
      1,
@@ -6400,7 +6400,7 @@
    "box": "desc",
    "off": 29924,
    "jp": "構造が簡単な分、頑丈で実用\n的な幅広な刀身を持つ剣。騎士\n団員全員に支給される。",
-   "en": "",
+   "en": "Simple, so sturdy. A sword with a practical broad blade issued to every knight.",
    "layout": [
     [
      1,
@@ -6423,7 +6423,7 @@
    "box": "charname",
    "off": 30064,
    "jp": "アリシア",
-   "en": "",
+   "en": "Alicia",
    "layout": [
     [
      0,
@@ -6438,7 +6438,7 @@
    "box": "charname",
    "off": 30076,
    "jp": "シルファ",
-   "en": "",
+   "en": "Silfa",
    "layout": [
     [
      0,
@@ -6453,7 +6453,7 @@
    "box": "charname",
    "off": 30088,
    "jp": "レシオン",
-   "en": "",
+   "en": "Resion",
    "layout": [
     [
      0,
@@ -6468,7 +6468,7 @@
    "box": "msg",
    "off": 30136,
    "jp": "~c888は　い　~c444いいえ",
-   "en": "",
+   "en": "~c888Yes  ~c444No",
    "layout": [
     [
      0,
@@ -6483,7 +6483,7 @@
    "box": "msg",
    "off": 30164,
    "jp": "~c444は　い　~c888いいえ",
-   "en": "",
+   "en": "~c444Yes  ~c888No",
    "layout": [
     [
      0,
@@ -6498,7 +6498,7 @@
    "box": "shop",
    "off": 30356,
    "jp": "~c%s装備編成を行う",
-   "en": "",
+   "en": "~c%sChange Equipment",
    "layout": [
     [
      0,
@@ -6513,7 +6513,7 @@
    "box": "shop",
    "off": 30376,
    "jp": "~c%s買い物を終了する",
-   "en": "",
+   "en": "~c%sFinish Shopping",
    "layout": [
     [
      0,
@@ -6528,7 +6528,7 @@
    "box": "shop",
    "off": 30400,
    "jp": "~c%s金塊を売却する",
-   "en": "",
+   "en": "~c%sSell Gold Bars",
    "layout": [
     [
      0,
@@ -6543,7 +6543,7 @@
    "box": "shop",
    "off": 30472,
    "jp": "を%d個購入しますか？",
-   "en": "",
+   "en": ": buy %d?",
    "layout": [
     [
      0,
@@ -6558,7 +6558,7 @@
    "box": "shop",
    "off": 30496,
    "jp": "~c%sは　い　~c%sいいえ",
-   "en": "",
+   "en": "~c%sYes  ~c%sNo",
    "layout": [
     [
      0,
@@ -6573,7 +6573,7 @@
    "box": "shop",
    "off": 31000,
    "jp": "金塊が%d個あります。\n売却しますか？",
-   "en": "",
+   "en": "You have %d gold bars.\\nSell them?",
    "layout": [
     [
      0,
@@ -6592,7 +6592,7 @@
    "box": "shop",
    "off": 31036,
    "jp": "所持金が足りません",
-   "en": "",
+   "en": "You don't have enough money.",
    "layout": [
     [
      0,
@@ -6607,7 +6607,7 @@
    "box": "shop",
    "off": 31056,
    "jp": "これ以上持てません",
-   "en": "",
+   "en": "You can't carry any more.",
    "layout": [
     [
      0,
@@ -6622,7 +6622,7 @@
    "box": "shop",
    "off": 31076,
    "jp": "金塊がありません",
-   "en": "",
+   "en": "You have no gold bars.",
    "layout": [
     [
      0,
@@ -6637,7 +6637,7 @@
    "box": "unit",
    "off": 310416,
    "jp": "下級騎士ヤコブ",
-   "en": "",
+   "en": "Squire Jacob",
    "layout": [
     [
      0,
@@ -6652,7 +6652,7 @@
    "box": "unit",
    "off": 310464,
    "jp": "下級騎士マグテツ",
-   "en": "",
+   "en": "Squire Magtetsu",
    "layout": [
     [
      0,
@@ -6667,7 +6667,7 @@
    "box": "unit",
    "off": 310512,
    "jp": "分隊長サナダ",
-   "en": "",
+   "en": "Captain Sanada",
    "layout": [
     [
      0,
@@ -6682,7 +6682,7 @@
    "box": "unit",
    "off": 310560,
    "jp": "兵士アスカリド",
-   "en": "",
+   "en": "Soldier Ascarid",
    "layout": [
     [
      0,
@@ -6697,7 +6697,7 @@
    "box": "unit",
    "off": 310608,
    "jp": "兵士ファシオラ",
-   "en": "",
+   "en": "Soldier Fasciola",
    "layout": [
     [
      0,
@@ -6712,7 +6712,7 @@
    "box": "unit",
    "off": 310656,
    "jp": "兵士エキノ",
-   "en": "",
+   "en": "Soldier Echino",
    "layout": [
     [
      0,
@@ -6727,7 +6727,7 @@
    "box": "unit",
    "off": 310720,
    "jp": "ジャムＡ",
-   "en": "",
+   "en": "Jam A",
    "layout": [
     [
      0,
@@ -6742,7 +6742,7 @@
    "box": "unit",
    "off": 310768,
    "jp": "ジャムＢ",
-   "en": "",
+   "en": "Jam B",
    "layout": [
     [
      0,
@@ -6757,7 +6757,7 @@
    "box": "unit",
    "off": 310816,
    "jp": "ジャムＣ",
-   "en": "",
+   "en": "Jam C",
    "layout": [
     [
      0,
@@ -6772,7 +6772,7 @@
    "box": "unit",
    "off": 310864,
    "jp": "Ｂ－ジャムＡ",
-   "en": "",
+   "en": "B-Jam A",
    "layout": [
     [
      0,
@@ -6787,7 +6787,7 @@
    "box": "unit",
    "off": 310912,
    "jp": "Ｂ－ジャムＢ",
-   "en": "",
+   "en": "B-Jam B",
    "layout": [
     [
      0,
@@ -6802,7 +6802,7 @@
    "box": "unit",
    "off": 310988,
    "jp": "ヒースクリフ",
-   "en": "",
+   "en": "Heathcliff",
    "layout": [
     [
      0,
@@ -6817,7 +6817,7 @@
    "box": "unit",
    "off": 311036,
    "jp": "ハルピュイアＡ",
-   "en": "",
+   "en": "Harpy A",
    "layout": [
     [
      0,
@@ -6832,7 +6832,7 @@
    "box": "unit",
    "off": 311084,
    "jp": "ハルピュイアＢ",
-   "en": "",
+   "en": "Harpy B",
    "layout": [
     [
      0,
@@ -6847,7 +6847,7 @@
    "box": "unit",
    "off": 311132,
    "jp": "ジャッカルＡ",
-   "en": "",
+   "en": "Jackal A",
    "layout": [
     [
      0,
@@ -6862,7 +6862,7 @@
    "box": "unit",
    "off": 311180,
    "jp": "ジャッカルＢ",
-   "en": "",
+   "en": "Jackal B",
    "layout": [
     [
      0,
@@ -6877,7 +6877,7 @@
    "box": "unit",
    "off": 311228,
    "jp": "ジャッカルＣ",
-   "en": "",
+   "en": "Jackal C",
    "layout": [
     [
      0,
@@ -6892,7 +6892,7 @@
    "box": "unit",
    "off": 311276,
    "jp": "ジャムＡ",
-   "en": "",
+   "en": "Jam A",
    "layout": [
     [
      0,
@@ -6907,7 +6907,7 @@
    "box": "unit",
    "off": 311324,
    "jp": "ジャムＢ",
-   "en": "",
+   "en": "Jam B",
    "layout": [
     [
      0,
@@ -6922,7 +6922,7 @@
    "box": "unit",
    "off": 311372,
    "jp": "Ｂ－ジャム",
-   "en": "",
+   "en": "B-Jam",
    "layout": [
     [
      0,
@@ -6937,7 +6937,7 @@
    "box": "unit",
    "off": 311464,
    "jp": "王女シルファーナ",
-   "en": "",
+   "en": "Princess Silfana",
    "layout": [
     [
      0,
@@ -6952,7 +6952,7 @@
    "box": "unit",
    "off": 311512,
    "jp": "兵士フレイ",
-   "en": "",
+   "en": "Soldier Frey",
    "layout": [
     [
      0,
@@ -6967,7 +6967,7 @@
    "box": "unit",
    "off": 311560,
    "jp": "兵士パラゴニス",
-   "en": "",
+   "en": "Soldier Paragon",
    "layout": [
     [
      0,
@@ -6982,7 +6982,7 @@
    "box": "unit",
    "off": 311608,
    "jp": "伝令兵ティック",
-   "en": "",
+   "en": "Courier Tick",
    "layout": [
     [
      0,
@@ -6997,7 +6997,7 @@
    "box": "unit",
    "off": 311656,
    "jp": "弓術士ネマト",
-   "en": "",
+   "en": "Archer Nemato",
    "layout": [
     [
      0,
@@ -7012,7 +7012,7 @@
    "box": "unit",
    "off": 311704,
    "jp": "弓術士ディプロ",
-   "en": "",
+   "en": "Archer Diplo",
    "layout": [
     [
      0,
@@ -7027,7 +7027,7 @@
    "box": "unit",
    "off": 311752,
    "jp": "魔戦士アリシア",
-   "en": "",
+   "en": "Spellblade Alicia",
    "layout": [
     [
      0,
@@ -7042,7 +7042,7 @@
    "box": "unit",
    "off": 311844,
    "jp": "飛銃士チロル",
-   "en": "",
+   "en": "Sky Gunner Tirol",
    "layout": [
     [
      0,
@@ -7057,7 +7057,7 @@
    "box": "unit",
    "off": 311892,
    "jp": "ハルピュイアＡ",
-   "en": "",
+   "en": "Harpy A",
    "layout": [
     [
      0,
@@ -7072,7 +7072,7 @@
    "box": "unit",
    "off": 311940,
    "jp": "ハルピュイアＢ",
-   "en": "",
+   "en": "Harpy B",
    "layout": [
     [
      0,
@@ -7087,7 +7087,7 @@
    "box": "unit",
    "off": 311988,
    "jp": "セイレーン",
-   "en": "",
+   "en": "Siren",
    "layout": [
     [
      0,
@@ -7102,7 +7102,7 @@
    "box": "unit",
    "off": 312036,
    "jp": "Ｂ－ジャムＡ",
-   "en": "",
+   "en": "B-Jam A",
    "layout": [
     [
      0,
@@ -7117,7 +7117,7 @@
    "box": "unit",
    "off": 312084,
    "jp": "Ｂ－ジャムＢ",
-   "en": "",
+   "en": "B-Jam B",
    "layout": [
     [
      0,
@@ -7132,7 +7132,7 @@
    "box": "unit",
    "off": 312132,
    "jp": "ミューカス",
-   "en": "",
+   "en": "Mucus",
    "layout": [
     [
      0,
@@ -7147,7 +7147,7 @@
    "box": "unit",
    "off": 312224,
    "jp": "兵士アルゲン",
-   "en": "",
+   "en": "Soldier Argen",
    "layout": [
     [
      0,
@@ -7162,7 +7162,7 @@
    "box": "unit",
    "off": 312272,
    "jp": "兵士ゲルトネル",
-   "en": "",
+   "en": "Soldier Gertner",
    "layout": [
     [
      0,
@@ -7177,7 +7177,7 @@
    "box": "unit",
    "off": 312320,
    "jp": "偵察兵チオレート",
-   "en": "",
+   "en": "Scout Thiolate",
    "layout": [
     [
      0,
@@ -7192,7 +7192,7 @@
    "box": "unit",
    "off": 312368,
    "jp": "兵士パリトキス",
-   "en": "",
+   "en": "Soldier Palytox",
    "layout": [
     [
      0,
@@ -7207,7 +7207,7 @@
    "box": "unit",
    "off": 312416,
    "jp": "弓術士ムスカリア",
-   "en": "",
+   "en": "Archer Muscaria",
    "layout": [
     [
      0,
@@ -7222,7 +7222,7 @@
    "box": "unit",
    "off": 312464,
    "jp": "弓術士ルイサイト",
-   "en": "",
+   "en": "Archer Lewisite",
    "layout": [
     [
      0,
@@ -7237,7 +7237,7 @@
    "box": "unit",
    "off": 312512,
    "jp": "魔戦士アリシア",
-   "en": "",
+   "en": "Spellblade Alicia",
    "layout": [
     [
      0,
@@ -7252,7 +7252,7 @@
    "box": "unit",
    "off": 312560,
    "jp": "闇の天球",
-   "en": "",
+   "en": "Dark Sphere",
    "layout": [
     [
      0,
@@ -7267,7 +7267,7 @@
    "box": "unit",
    "off": 312664,
    "jp": "ファントムＡ",
-   "en": "",
+   "en": "Phantom A",
    "layout": [
     [
      0,
@@ -7282,7 +7282,7 @@
    "box": "unit",
    "off": 312712,
    "jp": "ファントムＢ",
-   "en": "",
+   "en": "Phantom B",
    "layout": [
     [
      0,
@@ -7297,7 +7297,7 @@
    "box": "unit",
    "off": 312760,
    "jp": "セイレーンＡ",
-   "en": "",
+   "en": "Siren A",
    "layout": [
     [
      0,
@@ -7312,7 +7312,7 @@
    "box": "unit",
    "off": 312808,
    "jp": "セイレーンＢ",
-   "en": "",
+   "en": "Siren B",
    "layout": [
     [
      0,
@@ -7327,7 +7327,7 @@
    "box": "unit",
    "off": 312856,
    "jp": "フェアリーＡ",
-   "en": "",
+   "en": "Fairy A",
    "layout": [
     [
      0,
@@ -7342,7 +7342,7 @@
    "box": "unit",
    "off": 312904,
    "jp": "フェアリーＢ",
-   "en": "",
+   "en": "Fairy B",
    "layout": [
     [
      0,
@@ -7357,7 +7357,7 @@
    "box": "unit",
    "off": 312952,
    "jp": "ヘルハウンドＡ",
-   "en": "",
+   "en": "Hellhound A",
    "layout": [
     [
      0,
@@ -7372,7 +7372,7 @@
    "box": "unit",
    "off": 313000,
    "jp": "ヘルハウンドＢ",
-   "en": "",
+   "en": "Hellhound B",
    "layout": [
     [
      0,
@@ -7387,7 +7387,7 @@
    "box": "unit",
    "off": 313104,
    "jp": "アリシア",
-   "en": "",
+   "en": "Alicia",
    "layout": [
     [
      0,
@@ -7402,7 +7402,7 @@
    "box": "unit",
    "off": 313152,
    "jp": "騎士ヤコブ",
-   "en": "",
+   "en": "Knight Jacob",
    "layout": [
     [
      0,
@@ -7417,7 +7417,7 @@
    "box": "unit",
    "off": 313200,
    "jp": "騎士マグテツ",
-   "en": "",
+   "en": "Knight Magtetsu",
    "layout": [
     [
      0,
@@ -7432,7 +7432,7 @@
    "box": "unit",
    "off": 313248,
    "jp": "騎士オリデート",
-   "en": "",
+   "en": "Knight Oridate",
    "layout": [
     [
      0,
@@ -7447,7 +7447,7 @@
    "box": "unit",
    "off": 313296,
    "jp": "十騎長ソマン",
-   "en": "",
+   "en": "Decurion Soman",
    "layout": [
     [
      0,
@@ -7462,7 +7462,7 @@
    "box": "unit",
    "off": 313344,
    "jp": "騎士トリコロマ",
-   "en": "",
+   "en": "Knight Tricoloma",
    "layout": [
     [
      0,
@@ -7477,7 +7477,7 @@
    "box": "unit",
    "off": 313392,
    "jp": "騎士パフロイ",
-   "en": "",
+   "en": "Knight Paffroy",
    "layout": [
     [
      0,
@@ -7492,7 +7492,7 @@
    "box": "unit",
    "off": 313440,
    "jp": "騎士ホスホノフ",
-   "en": "",
+   "en": "Knight Phosnov",
    "layout": [
     [
      0,
@@ -7507,7 +7507,7 @@
    "box": "unit",
    "off": 313488,
    "jp": "騎士ムスカゾン",
-   "en": "",
+   "en": "Knight Muscazon",
    "layout": [
     [
      0,
@@ -7522,7 +7522,7 @@
    "box": "unit",
    "off": 313580,
    "jp": "シルファ",
-   "en": "",
+   "en": "Silfa",
    "layout": [
     [
      0,
@@ -7537,7 +7537,7 @@
    "box": "unit",
    "off": 313628,
    "jp": "騎士アドニシド",
-   "en": "",
+   "en": "Knight Adonisid",
    "layout": [
     [
      0,
@@ -7552,7 +7552,7 @@
    "box": "unit",
    "off": 313676,
    "jp": "騎士キュレイタ",
-   "en": "",
+   "en": "Knight Culeita",
    "layout": [
     [
      0,
@@ -7567,7 +7567,7 @@
    "box": "unit",
    "off": 313724,
    "jp": "上級騎士シアン",
-   "en": "",
+   "en": "Elite Cyan",
    "layout": [
     [
      0,
@@ -7582,7 +7582,7 @@
    "box": "unit",
    "off": 313772,
    "jp": "魔術師ガランタ",
-   "en": "",
+   "en": "Mage Galanta",
    "layout": [
     [
      0,
@@ -7597,7 +7597,7 @@
    "box": "unit",
    "off": 313820,
    "jp": "弓術士パンテリナ",
-   "en": "",
+   "en": "Archer Panterina",
    "layout": [
     [
      0,
@@ -7612,7 +7612,7 @@
    "box": "unit",
    "off": 313868,
    "jp": "弓術士フェノール",
-   "en": "",
+   "en": "Archer Phenol",
    "layout": [
     [
      0,
@@ -7627,7 +7627,7 @@
    "box": "unit",
    "off": 313916,
    "jp": "司祭ロードジャポ",
-   "en": "",
+   "en": "Priest Rhodjapo",
    "layout": [
     [
      0,
@@ -7642,7 +7642,7 @@
    "box": "unit",
    "off": 314008,
    "jp": "シルファ",
-   "en": "",
+   "en": "Silfa",
    "layout": [
     [
      0,
@@ -7657,7 +7657,7 @@
    "box": "unit",
    "off": 314056,
    "jp": "騎士アドベルノシ",
-   "en": "",
+   "en": "Knight Advernos",
    "layout": [
     [
      0,
@@ -7672,7 +7672,7 @@
    "box": "unit",
    "off": 314104,
    "jp": "騎士イルジーン",
-   "en": "",
+   "en": "Knight Illudin",
    "layout": [
     [
      0,
@@ -7687,7 +7687,7 @@
    "box": "unit",
    "off": 314152,
    "jp": "騎士ジメチル",
-   "en": "",
+   "en": "Knight Dimethyl",
    "layout": [
     [
      0,
@@ -7702,7 +7702,7 @@
    "box": "unit",
    "off": 314200,
    "jp": "騎士ヒドラジン",
-   "en": "",
+   "en": "Knight Hydrazin",
    "layout": [
     [
      0,
@@ -7717,7 +7717,7 @@
    "box": "unit",
    "off": 314248,
    "jp": "司祭サイロシィ",
-   "en": "",
+   "en": "Priest Psilocy",
    "layout": [
     [
      0,
@@ -7732,7 +7732,7 @@
    "box": "unit",
    "off": 314296,
    "jp": "司祭ルシュナ",
-   "en": "",
+   "en": "Priest Rushna",
    "layout": [
     [
      0,
@@ -7747,7 +7747,7 @@
    "box": "unit",
    "off": 314344,
    "jp": "大司教マドロヌス",
-   "en": "",
+   "en": "Madronus",
    "layout": [
     [
      0,
@@ -7762,7 +7762,7 @@
    "box": "unit",
    "off": 314436,
    "jp": "ファントムＡ",
-   "en": "",
+   "en": "Phantom A",
    "layout": [
     [
      0,
@@ -7777,7 +7777,7 @@
    "box": "unit",
    "off": 314484,
    "jp": "ファントムＢ",
-   "en": "",
+   "en": "Phantom B",
    "layout": [
     [
      0,
@@ -7792,7 +7792,7 @@
    "box": "unit",
    "off": 314532,
    "jp": "ファントムＣ",
-   "en": "",
+   "en": "Phantom C",
    "layout": [
     [
      0,
@@ -7807,7 +7807,7 @@
    "box": "unit",
    "off": 314580,
    "jp": "ヘルハウンドＡ",
-   "en": "",
+   "en": "Hellhound A",
    "layout": [
     [
      0,
@@ -7822,7 +7822,7 @@
    "box": "unit",
    "off": 314628,
    "jp": "ヘルハウンドＢ",
-   "en": "",
+   "en": "Hellhound B",
    "layout": [
     [
      0,
@@ -7837,7 +7837,7 @@
    "box": "unit",
    "off": 314676,
    "jp": "ヘルハウンドＣ",
-   "en": "",
+   "en": "Hellhound C",
    "layout": [
     [
      0,
@@ -7852,7 +7852,7 @@
    "box": "unit",
    "off": 314724,
    "jp": "Ｂ－ジャムＡ",
-   "en": "",
+   "en": "B-Jam A",
    "layout": [
     [
      0,
@@ -7867,7 +7867,7 @@
    "box": "unit",
    "off": 314772,
    "jp": "Ｂ－ジャムＢ",
-   "en": "",
+   "en": "B-Jam B",
    "layout": [
     [
      0,
@@ -7882,7 +7882,7 @@
    "box": "unit",
    "off": 314876,
    "jp": "ガーディアンＡ",
-   "en": "",
+   "en": "Guardian A",
    "layout": [
     [
      0,
@@ -7897,7 +7897,7 @@
    "box": "unit",
    "off": 314924,
    "jp": "ガーディアンＢ",
-   "en": "",
+   "en": "Guardian B",
    "layout": [
     [
      0,
@@ -7912,7 +7912,7 @@
    "box": "unit",
    "off": 315028,
    "jp": "ルルル",
-   "en": "",
+   "en": "Lululu",
    "layout": [
     [
      0,
@@ -7927,7 +7927,7 @@
    "box": "unit",
    "off": 315076,
    "jp": "上級兵士アマニタ",
-   "en": "",
+   "en": "Veteran Amanita",
    "layout": [
     [
      0,
@@ -7942,7 +7942,7 @@
    "box": "unit",
    "off": 315124,
    "jp": "上級兵士サブニグ",
-   "en": "",
+   "en": "Veteran Subnig",
    "layout": [
     [
      0,
@@ -7957,7 +7957,7 @@
    "box": "unit",
    "off": 315172,
    "jp": "上級兵士テトロド",
-   "en": "",
+   "en": "Veteran Tetrodo",
    "layout": [
     [
      0,
@@ -7972,7 +7972,7 @@
    "box": "unit",
    "off": 315220,
    "jp": "分隊長ムスカリア",
-   "en": "",
+   "en": "Captain Muscaria",
    "layout": [
     [
      0,
@@ -7987,7 +7987,7 @@
    "box": "unit",
    "off": 315268,
    "jp": "重戦士ゲレリナ",
-   "en": "",
+   "en": "Heavy Gelerina",
    "layout": [
     [
      0,
@@ -8002,7 +8002,7 @@
    "box": "unit",
    "off": 315316,
    "jp": "司祭カルボニル",
-   "en": "",
+   "en": "Priest Carbonyl",
    "layout": [
     [
      0,
@@ -8017,7 +8017,7 @@
    "box": "unit",
    "off": 315364,
    "jp": "修道士コプリナス",
-   "en": "",
+   "en": "Monk Coprinus",
    "layout": [
     [
      0,
@@ -8032,7 +8032,7 @@
    "box": "unit",
    "off": 315412,
    "jp": "司祭ファシクロル",
-   "en": "",
+   "en": "Priest Fascicol",
    "layout": [
     [
      0,
@@ -8047,7 +8047,7 @@
    "box": "unit",
    "off": 315504,
    "jp": "ルルル",
-   "en": "",
+   "en": "Lululu",
    "layout": [
     [
      0,
@@ -8062,7 +8062,7 @@
    "box": "unit",
    "off": 315552,
    "jp": "サーペントＡ",
-   "en": "",
+   "en": "Serpent A",
    "layout": [
     [
      0,
@@ -8077,7 +8077,7 @@
    "box": "unit",
    "off": 315600,
    "jp": "サーペントＢ",
-   "en": "",
+   "en": "Serpent B",
    "layout": [
     [
      0,
@@ -8092,7 +8092,7 @@
    "box": "unit",
    "off": 315648,
    "jp": "リバイアサン",
-   "en": "",
+   "en": "Leviathan",
    "layout": [
     [
      0,
@@ -8107,7 +8107,7 @@
    "box": "unit",
    "off": 315696,
    "jp": "幻術士アブルプト",
-   "en": "",
+   "en": "Trickster Abrupt",
    "layout": [
     [
      0,
@@ -8122,7 +8122,7 @@
    "box": "unit",
    "off": 315744,
    "jp": "魔術師パピリオナ",
-   "en": "",
+   "en": "Mage Papiliona",
    "layout": [
     [
      0,
@@ -8137,7 +8137,7 @@
    "box": "unit",
    "off": 315836,
    "jp": "ルルル",
-   "en": "",
+   "en": "Lululu",
    "layout": [
     [
      0,
@@ -8152,7 +8152,7 @@
    "box": "unit",
    "off": 315884,
    "jp": "ヒースクリフ",
-   "en": "",
+   "en": "Heathcliff",
    "layout": [
     [
      0,
@@ -8167,7 +8167,7 @@
    "box": "unit",
    "off": 315932,
    "jp": "セイレーンＡ",
-   "en": "",
+   "en": "Siren A",
    "layout": [
     [
      0,
@@ -8182,7 +8182,7 @@
    "box": "unit",
    "off": 315980,
    "jp": "セイレーンＢ",
-   "en": "",
+   "en": "Siren B",
    "layout": [
     [
      0,
@@ -8197,7 +8197,7 @@
    "box": "unit",
    "off": 316028,
    "jp": "セイレーンＣ",
-   "en": "",
+   "en": "Siren C",
    "layout": [
     [
      0,
@@ -8212,7 +8212,7 @@
    "box": "unit",
    "off": 316076,
    "jp": "ミューカスＡ",
-   "en": "",
+   "en": "Mucus A",
    "layout": [
     [
      0,
@@ -8227,7 +8227,7 @@
    "box": "unit",
    "off": 316124,
    "jp": "ミューカスＢ",
-   "en": "",
+   "en": "Mucus B",
    "layout": [
     [
      0,
@@ -8242,7 +8242,7 @@
    "box": "unit",
    "off": 316172,
    "jp": "ミューカスＣ",
-   "en": "",
+   "en": "Mucus C",
    "layout": [
     [
      0,
@@ -8257,7 +8257,7 @@
    "box": "unit",
    "off": 316220,
    "jp": "サイクロプスＡ",
-   "en": "",
+   "en": "Cyclops A",
    "layout": [
     [
      0,
@@ -8272,7 +8272,7 @@
    "box": "unit",
    "off": 316268,
    "jp": "サイクロプスＢ",
-   "en": "",
+   "en": "Cyclops B",
    "layout": [
     [
      0,
@@ -8287,7 +8287,7 @@
    "box": "unit",
    "off": 316344,
    "jp": "ルルル",
-   "en": "",
+   "en": "Lululu",
    "layout": [
     [
      0,
@@ -8302,7 +8302,7 @@
    "box": "unit",
    "off": 316392,
    "jp": "ヒースクリフ",
-   "en": "",
+   "en": "Heathcliff",
    "layout": [
     [
      0,
@@ -8317,7 +8317,7 @@
    "box": "unit",
    "off": 316440,
    "jp": "ピクシー",
-   "en": "",
+   "en": "Pixie",
    "layout": [
     [
      0,
@@ -8332,7 +8332,7 @@
    "box": "unit",
    "off": 316488,
    "jp": "シルフ",
-   "en": "",
+   "en": "Sylph",
    "layout": [
     [
      0,
@@ -8347,7 +8347,7 @@
    "box": "unit",
    "off": 316536,
    "jp": "スプライト",
-   "en": "",
+   "en": "Sprite",
    "layout": [
     [
      0,
@@ -8362,7 +8362,7 @@
    "box": "unit",
    "off": 316584,
    "jp": "ティアマット",
-   "en": "",
+   "en": "Tiamat",
    "layout": [
     [
      0,
@@ -8377,7 +8377,7 @@
    "box": "unit",
    "off": 316660,
    "jp": "ヒースクリフ",
-   "en": "",
+   "en": "Heathcliff",
    "layout": [
     [
      0,
@@ -8392,7 +8392,7 @@
    "box": "unit",
    "off": 316708,
    "jp": "ファントムＡ",
-   "en": "",
+   "en": "Phantom A",
    "layout": [
     [
      0,
@@ -8407,7 +8407,7 @@
    "box": "unit",
    "off": 316756,
    "jp": "ファントムＢ",
-   "en": "",
+   "en": "Phantom B",
    "layout": [
     [
      0,
@@ -8422,7 +8422,7 @@
    "box": "unit",
    "off": 316804,
    "jp": "ファントムＣ",
-   "en": "",
+   "en": "Phantom C",
    "layout": [
     [
      0,
@@ -8437,7 +8437,7 @@
    "box": "unit",
    "off": 316852,
    "jp": "ファントムＤ",
-   "en": "",
+   "en": "Phantom D",
    "layout": [
     [
      0,
@@ -8452,7 +8452,7 @@
    "box": "unit",
    "off": 316900,
    "jp": "スペクターＡ",
-   "en": "",
+   "en": "Specter A",
    "layout": [
     [
      0,
@@ -8467,7 +8467,7 @@
    "box": "unit",
    "off": 316948,
    "jp": "スペクターＢ",
-   "en": "",
+   "en": "Specter B",
    "layout": [
     [
      0,
@@ -8482,7 +8482,7 @@
    "box": "unit",
    "off": 316996,
    "jp": "ガーディアンＡ",
-   "en": "",
+   "en": "Guardian A",
    "layout": [
     [
      0,
@@ -8497,7 +8497,7 @@
    "box": "unit",
    "off": 317044,
    "jp": "ガーディアンＢ",
-   "en": "",
+   "en": "Guardian B",
    "layout": [
     [
      0,
@@ -8512,7 +8512,7 @@
    "box": "unit",
    "off": 317136,
    "jp": "ヒースクリフ",
-   "en": "",
+   "en": "Heathcliff",
    "layout": [
     [
      0,
@@ -8527,7 +8527,7 @@
    "box": "unit",
    "off": 317184,
    "jp": "ケルベロスＡ",
-   "en": "",
+   "en": "Cerberus A",
    "layout": [
     [
      0,
@@ -8542,7 +8542,7 @@
    "box": "unit",
    "off": 317232,
    "jp": "ケルベロスＢ",
-   "en": "",
+   "en": "Cerberus B",
    "layout": [
     [
      0,
@@ -8557,7 +8557,7 @@
    "box": "unit",
    "off": 317280,
    "jp": "ケイオスＡ",
-   "en": "",
+   "en": "Chaos A",
    "layout": [
     [
      0,
@@ -8572,7 +8572,7 @@
    "box": "unit",
    "off": 317328,
    "jp": "ケイオスＢ",
-   "en": "",
+   "en": "Chaos B",
    "layout": [
     [
      0,
@@ -8587,7 +8587,7 @@
    "box": "unit",
    "off": 317376,
    "jp": "ケイオスＣ",
-   "en": "",
+   "en": "Chaos C",
    "layout": [
     [
      0,
@@ -8602,7 +8602,7 @@
    "box": "unit",
    "off": 317468,
    "jp": "神聖騎士アクロガ",
-   "en": "",
+   "en": "Templar Acroga",
    "layout": [
     [
      0,
@@ -8617,7 +8617,7 @@
    "box": "unit",
    "off": 317516,
    "jp": "神聖騎士パラチス",
-   "en": "",
+   "en": "Templar Paratis",
    "layout": [
     [
      0,
@@ -8632,7 +8632,7 @@
    "box": "unit",
    "off": 317564,
    "jp": "魔導士クェレラ",
-   "en": "",
+   "en": "Magus Quelera",
    "layout": [
     [
      0,
@@ -8647,7 +8647,7 @@
    "box": "unit",
    "off": 317612,
    "jp": "魔導士ヒスジナ",
-   "en": "",
+   "en": "Magus Hisdina",
    "layout": [
     [
      0,
@@ -8662,7 +8662,7 @@
    "box": "unit",
    "off": 317660,
    "jp": "神聖弓術士グィロ",
-   "en": "",
+   "en": "Holy Bow Guiro",
    "layout": [
     [
      0,
@@ -8677,7 +8677,7 @@
    "box": "unit",
    "off": 317708,
    "jp": "神聖弓術士ミトラ",
-   "en": "",
+   "en": "Holy Bow Mitra",
    "layout": [
     [
      0,
@@ -8692,7 +8692,7 @@
    "box": "unit",
    "off": 317756,
    "jp": "司祭アルデヒドデ",
-   "en": "",
+   "en": "Priest Aldehyde",
    "layout": [
     [
      0,
@@ -8707,7 +8707,7 @@
    "box": "unit",
    "off": 317804,
    "jp": "司祭ロドフィルス",
-   "en": "",
+   "en": "Priest Rhodofil",
    "layout": [
     [
      0,
@@ -8722,7 +8722,7 @@
    "box": "unit",
    "off": 317908,
    "jp": "側近コンバ",
-   "en": "",
+   "en": "Aide Comba",
    "layout": [
     [
      0,
@@ -8737,7 +8737,7 @@
    "box": "unit",
    "off": 317956,
    "jp": "側近ティーガー",
-   "en": "",
+   "en": "Aide Tiger",
    "layout": [
     [
      0,
@@ -8752,7 +8752,7 @@
    "box": "unit",
    "off": 318004,
    "jp": "側近ロシド",
-   "en": "",
+   "en": "Aide Rosid",
    "layout": [
     [
      0,
@@ -8767,7 +8767,7 @@
    "box": "unit",
    "off": 318052,
    "jp": "枢機卿ウベニケス",
-   "en": "",
+   "en": "Cardinal Ubenikes",
    "layout": [
     [
      0,
@@ -8782,7 +8782,7 @@
    "box": "unit",
    "off": 318156,
    "jp": "騎士バラトキサ",
-   "en": "",
+   "en": "Knight Balatoxa",
    "layout": [
     [
      0,
@@ -8797,7 +8797,7 @@
    "box": "unit",
    "off": 318204,
    "jp": "暗黒騎士オリエン",
-   "en": "",
+   "en": "Dark Knight Orien",
    "layout": [
     [
      0,
@@ -8812,7 +8812,7 @@
    "box": "unit",
    "off": 318252,
    "jp": "神聖弓術士タリス",
-   "en": "",
+   "en": "Holy Bow Talis",
    "layout": [
     [
      0,
@@ -8827,7 +8827,7 @@
    "box": "unit",
    "off": 318300,
    "jp": "神聖弓術士ビリド",
-   "en": "",
+   "en": "Holy Bow Virid",
    "layout": [
     [
      0,
@@ -8842,7 +8842,7 @@
    "box": "unit",
    "off": 318348,
    "jp": "司祭ヴォルヴァタ",
-   "en": "",
+   "en": "Priest Volvata",
    "layout": [
     [
      0,
@@ -8857,7 +8857,7 @@
    "box": "unit",
    "off": 318396,
    "jp": "僧侶クラヴィプス",
-   "en": "",
+   "en": "Cleric Claviceps",
    "layout": [
     [
      0,
@@ -8872,7 +8872,7 @@
    "box": "unit",
    "off": 318444,
    "jp": "僧侶マクロトキシ",
-   "en": "",
+   "en": "Cleric Macrotoxi",
    "layout": [
     [
      0,
@@ -8887,7 +8887,7 @@
    "box": "unit",
    "off": 318492,
    "jp": "司祭メトキス",
-   "en": "",
+   "en": "Priest Methox",
    "layout": [
     [
      0,
@@ -8902,7 +8902,7 @@
    "box": "unit",
    "off": 318596,
    "jp": "騎士ヴィローサ",
-   "en": "",
+   "en": "Knight Virosa",
    "layout": [
     [
      0,
@@ -8917,7 +8917,7 @@
    "box": "unit",
    "off": 318644,
    "jp": "騎士ジアセツル",
-   "en": "",
+   "en": "Knight Diacetyl",
    "layout": [
     [
      0,
@@ -8932,7 +8932,7 @@
    "box": "unit",
    "off": 318692,
    "jp": "上級騎士ヤコブ",
-   "en": "",
+   "en": "Elite Jacob",
    "layout": [
     [
      0,
@@ -8947,7 +8947,7 @@
    "box": "unit",
    "off": 318740,
    "jp": "上級騎士マグテツ",
-   "en": "",
+   "en": "Elite Magtetsu",
    "layout": [
     [
      0,
@@ -8962,7 +8962,7 @@
    "box": "unit",
    "off": 318788,
    "jp": "神聖騎士クロイツ",
-   "en": "",
+   "en": "Templar Kreuz",
    "layout": [
     [
      0,
@@ -8977,7 +8977,7 @@
    "box": "unit",
    "off": 318836,
    "jp": "神聖騎士ヘルト",
-   "en": "",
+   "en": "Templar Held",
    "layout": [
     [
      0,
@@ -8992,7 +8992,7 @@
    "box": "unit",
    "off": 318884,
    "jp": "大魔道士アルカロ",
-   "en": "",
+   "en": "Archmage Alkalo",
    "layout": [
     [
      0,
@@ -9007,7 +9007,7 @@
    "box": "unit",
    "off": 318932,
    "jp": "教皇フィレネス",
-   "en": "",
+   "en": "Pope Philenes",
    "layout": [
     [
      0,
@@ -9022,7 +9022,7 @@
    "box": "unit",
    "off": 319036,
    "jp": "スペクターＡ",
-   "en": "",
+   "en": "Specter A",
    "layout": [
     [
      0,
@@ -9037,7 +9037,7 @@
    "box": "unit",
    "off": 319084,
    "jp": "スペクターＢ",
-   "en": "",
+   "en": "Specter B",
    "layout": [
     [
      0,
@@ -9052,7 +9052,7 @@
    "box": "unit",
    "off": 319132,
    "jp": "スペクターＣ",
-   "en": "",
+   "en": "Specter C",
    "layout": [
     [
      0,
@@ -9067,7 +9067,7 @@
    "box": "unit",
    "off": 319180,
    "jp": "スペクターＤ",
-   "en": "",
+   "en": "Specter D",
    "layout": [
     [
      0,
@@ -9082,7 +9082,7 @@
    "box": "unit",
    "off": 319228,
    "jp": "スペクターＥ",
-   "en": "",
+   "en": "Specter E",
    "layout": [
     [
      0,
@@ -9097,7 +9097,7 @@
    "box": "unit",
    "off": 319276,
    "jp": "スペクターＦ",
-   "en": "",
+   "en": "Specter F",
    "layout": [
     [
      0,
@@ -9112,7 +9112,7 @@
    "box": "unit",
    "off": 319324,
    "jp": "スペクターＧ",
-   "en": "",
+   "en": "Specter G",
    "layout": [
     [
      0,
@@ -9127,7 +9127,7 @@
    "box": "unit",
    "off": 319372,
    "jp": "邪神フィレネス",
-   "en": "",
+   "en": "Evil God Philenes",
    "layout": [
     [
      0,
@@ -9142,7 +9142,7 @@
    "box": "unit",
    "off": 319476,
    "jp": "クイーンＡ",
-   "en": "",
+   "en": "Queen A",
    "layout": [
     [
      0,
@@ -9157,7 +9157,7 @@
    "box": "unit",
    "off": 319524,
    "jp": "クイーンＢ",
-   "en": "",
+   "en": "Queen B",
    "layout": [
     [
      0,
@@ -9172,7 +9172,7 @@
    "box": "unit",
    "off": 319572,
    "jp": "コロッサスＡ",
-   "en": "",
+   "en": "Colossus A",
    "layout": [
     [
      0,
@@ -9187,7 +9187,7 @@
    "box": "unit",
    "off": 319620,
    "jp": "コロッサスＢ",
-   "en": "",
+   "en": "Colossus B",
    "layout": [
     [
      0,
@@ -9202,7 +9202,7 @@
    "box": "unit",
    "off": 319668,
    "jp": "コロッサスＣ",
-   "en": "",
+   "en": "Colossus C",
    "layout": [
     [
      0,
@@ -9217,7 +9217,7 @@
    "box": "unit",
    "off": 319716,
    "jp": "コロッサスＤ",
-   "en": "",
+   "en": "Colossus D",
    "layout": [
     [
      0,
@@ -9232,7 +9232,7 @@
    "box": "unit",
    "off": 319764,
    "jp": "コロッサスＥ",
-   "en": "",
+   "en": "Colossus E",
    "layout": [
     [
      0,
@@ -9247,7 +9247,7 @@
    "box": "unit",
    "off": 319812,
    "jp": "破戒神ゼルアザ",
-   "en": "",
+   "en": "Fallen God Zelaza",
    "layout": [
     [
      0,
@@ -9262,7 +9262,7 @@
    "box": "unit",
    "off": 319916,
    "jp": "魔戦士スペクタ",
-   "en": "",
+   "en": "Spellblade Specta",
    "layout": [
     [
      0,
@@ -9277,7 +9277,7 @@
    "box": "unit",
    "off": 319964,
    "jp": "魔戦士ファーロ",
-   "en": "",
+   "en": "Spellblade Phallo",
    "layout": [
     [
      0,
@@ -9292,7 +9292,7 @@
    "box": "unit",
    "off": 320012,
    "jp": "神聖騎士ペロトス",
-   "en": "",
+   "en": "Templar Perotos",
    "layout": [
     [
      0,
@@ -9307,7 +9307,7 @@
    "box": "unit",
    "off": 320060,
    "jp": "神聖騎士クロスト",
-   "en": "",
+   "en": "Templar Clost",
    "layout": [
     [
      0,
@@ -9322,7 +9322,7 @@
    "box": "unit",
    "off": 320108,
    "jp": "神聖弓術士リージ",
-   "en": "",
+   "en": "Holy Bow Ligi",
    "layout": [
     [
      0,
@@ -9337,7 +9337,7 @@
    "box": "unit",
    "off": 320156,
    "jp": "神聖弓術士プロス",
-   "en": "",
+   "en": "Holy Bow Pross",
    "layout": [
     [
      0,
@@ -9352,7 +9352,7 @@
    "box": "unit",
    "off": 320204,
    "jp": "神聖弓術士ターグ",
-   "en": "",
+   "en": "Holy Bow Targ",
    "layout": [
     [
      0,
@@ -9367,7 +9367,7 @@
    "box": "unit",
    "off": 320252,
    "jp": "ヒースクリフ",
-   "en": "",
+   "en": "Heathcliff",
    "layout": [
     [
      0,
@@ -9382,7 +9382,7 @@
    "box": "unit",
    "off": 320356,
    "jp": "クイーンＡ",
-   "en": "",
+   "en": "Queen A",
    "layout": [
     [
      0,
@@ -9397,7 +9397,7 @@
    "box": "unit",
    "off": 320404,
    "jp": "クイーンＢ",
-   "en": "",
+   "en": "Queen B",
    "layout": [
     [
      0,
@@ -9412,7 +9412,7 @@
    "box": "unit",
    "off": 320452,
    "jp": "バハムートＡ",
-   "en": "",
+   "en": "Bahamut A",
    "layout": [
     [
      0,
@@ -9427,7 +9427,7 @@
    "box": "unit",
    "off": 320500,
    "jp": "バハムートＢ",
-   "en": "",
+   "en": "Bahamut B",
    "layout": [
     [
      0,
@@ -9442,7 +9442,7 @@
    "box": "unit",
    "off": 320548,
    "jp": "バハムートＣ",
-   "en": "",
+   "en": "Bahamut C",
    "layout": [
     [
      0,
@@ -9457,7 +9457,7 @@
    "box": "unit",
    "off": 320596,
    "jp": "コロッサスＡ",
-   "en": "",
+   "en": "Colossus A",
    "layout": [
     [
      0,
@@ -9472,7 +9472,7 @@
    "box": "unit",
    "off": 320644,
    "jp": "コロッサスＢ",
-   "en": "",
+   "en": "Colossus B",
    "layout": [
     [
      0,
@@ -9487,7 +9487,7 @@
    "box": "unit",
    "off": 320692,
    "jp": "聖魔神ベルガ",
-   "en": "",
+   "en": "Holy Demon Belga",
    "layout": [
     [
      0,
@@ -9502,7 +9502,7 @@
    "box": "unit",
    "off": 320796,
    "jp": "兵士ディデス",
-   "en": "",
+   "en": "Soldier Dides",
    "layout": [
     [
      0,
@@ -9517,7 +9517,7 @@
    "box": "unit",
    "off": 320844,
    "jp": "老兵士クヅキ",
-   "en": "",
+   "en": "Old-Timer Kuzuki",
    "layout": [
     [
      0,
@@ -9532,7 +9532,7 @@
    "box": "unit",
    "off": 320892,
    "jp": "兵士グーニー",
-   "en": "",
+   "en": "Soldier Goony",
    "layout": [
     [
      0,
@@ -9547,7 +9547,7 @@
    "box": "unit",
    "off": 320940,
    "jp": "兵士ホマ",
-   "en": "",
+   "en": "Soldier Homa",
    "layout": [
     [
      0,
@@ -9562,7 +9562,7 @@
    "box": "unit",
    "off": 320988,
    "jp": "狂戦士ハヘィ",
-   "en": "",
+   "en": "Berserker Hahei",
    "layout": [
     [
      0,
@@ -9577,7 +9577,7 @@
    "box": "unit",
    "off": 321036,
    "jp": "魔戦士ヨゲ",
-   "en": "",
+   "en": "Spellblade Yoge",
    "layout": [
     [
      0,
@@ -9592,7 +9592,7 @@
    "box": "unit",
    "off": 321084,
    "jp": "預言者ゼセチ",
-   "en": "",
+   "en": "Prophet Zesech",
    "layout": [
     [
      0,
@@ -9607,7 +9607,7 @@
    "box": "unit",
    "off": 321132,
    "jp": "魔術師ボアム",
-   "en": "",
+   "en": "Mage Boam",
    "layout": [
     [
      0,
@@ -9622,7 +9622,7 @@
    "box": "unit",
    "off": 321236,
    "jp": "ハルピュイアＡ",
-   "en": "",
+   "en": "Harpy A",
    "layout": [
     [
      0,
@@ -9637,7 +9637,7 @@
    "box": "unit",
    "off": 321284,
    "jp": "ハルピュイアＢ",
-   "en": "",
+   "en": "Harpy B",
    "layout": [
     [
      0,
@@ -9652,7 +9652,7 @@
    "box": "unit",
    "off": 321332,
    "jp": "ジャッカルＡ",
-   "en": "",
+   "en": "Jackal A",
    "layout": [
     [
      0,
@@ -9667,7 +9667,7 @@
    "box": "unit",
    "off": 321380,
    "jp": "ジャッカルＢ",
-   "en": "",
+   "en": "Jackal B",
    "layout": [
     [
      0,
@@ -9682,7 +9682,7 @@
    "box": "unit",
    "off": 321428,
    "jp": "ジャッカルＣ",
-   "en": "",
+   "en": "Jackal C",
    "layout": [
     [
      0,
@@ -9697,7 +9697,7 @@
    "box": "unit",
    "off": 321476,
    "jp": "コロッサスＡ",
-   "en": "",
+   "en": "Colossus A",
    "layout": [
     [
      0,
@@ -9712,7 +9712,7 @@
    "box": "unit",
    "off": 321524,
    "jp": "コロッサスＢ",
-   "en": "",
+   "en": "Colossus B",
    "layout": [
     [
      0,
@@ -9727,7 +9727,7 @@
    "box": "unit",
    "off": 321572,
    "jp": "コロッサスＣ",
-   "en": "",
+   "en": "Colossus C",
    "layout": [
     [
      0,
@@ -9742,7 +9742,7 @@
    "box": "unit",
    "off": 321676,
    "jp": "ヘルハウンドＡ",
-   "en": "",
+   "en": "Hellhound A",
    "layout": [
     [
      0,
@@ -9757,7 +9757,7 @@
    "box": "unit",
    "off": 321724,
    "jp": "ヘルハウンドＢ",
-   "en": "",
+   "en": "Hellhound B",
    "layout": [
     [
      0,
@@ -9772,7 +9772,7 @@
    "box": "unit",
    "off": 321772,
    "jp": "ジャムＡ",
-   "en": "",
+   "en": "Jam A",
    "layout": [
     [
      0,
@@ -9787,7 +9787,7 @@
    "box": "unit",
    "off": 321820,
    "jp": "ジャムＢ",
-   "en": "",
+   "en": "Jam B",
    "layout": [
     [
      0,
@@ -9802,7 +9802,7 @@
    "box": "unit",
    "off": 321868,
    "jp": "特攻隊長サムソン",
-   "en": "",
+   "en": "Raider Samson",
    "layout": [
     [
      0,
@@ -9817,7 +9817,7 @@
    "box": "unit",
    "off": 321916,
    "jp": "兵士ハンセン",
-   "en": "",
+   "en": "Soldier Hansen",
    "layout": [
     [
      0,
@@ -9832,7 +9832,7 @@
    "box": "unit",
    "off": 321964,
    "jp": "弓術士グランデ",
-   "en": "",
+   "en": "Archer Grande",
    "layout": [
     [
      0,
@@ -9847,7 +9847,7 @@
    "box": "unit",
    "off": 322012,
    "jp": "狙撃手クィーン",
-   "en": "",
+   "en": "Sniper Queen",
    "layout": [
     [
      0,
@@ -9862,7 +9862,7 @@
    "box": "unit",
    "off": 322116,
    "jp": "セイレーンＡ",
-   "en": "",
+   "en": "Siren A",
    "layout": [
     [
      0,
@@ -9877,7 +9877,7 @@
    "box": "unit",
    "off": 322164,
    "jp": "セイレーンＢ",
-   "en": "",
+   "en": "Siren B",
    "layout": [
     [
      0,
@@ -9892,7 +9892,7 @@
    "box": "unit",
    "off": 322212,
    "jp": "ピクシー",
-   "en": "",
+   "en": "Pixie",
    "layout": [
     [
      0,
@@ -9907,7 +9907,7 @@
    "box": "unit",
    "off": 322260,
    "jp": "サーペントＡ",
-   "en": "",
+   "en": "Serpent A",
    "layout": [
     [
      0,
@@ -9922,7 +9922,7 @@
    "box": "unit",
    "off": 322308,
    "jp": "サーペントＢ",
-   "en": "",
+   "en": "Serpent B",
    "layout": [
     [
      0,
@@ -9937,7 +9937,7 @@
    "box": "unit",
    "off": 322356,
    "jp": "サーペントＣ",
-   "en": "",
+   "en": "Serpent C",
    "layout": [
     [
      0,
@@ -9952,7 +9952,7 @@
    "box": "unit",
    "off": 322404,
    "jp": "サーペントＤ",
-   "en": "",
+   "en": "Serpent D",
    "layout": [
     [
      0,
@@ -9967,7 +9967,7 @@
    "box": "unit",
    "off": 322452,
    "jp": "魔女マーリン",
-   "en": "",
+   "en": "Witch Marlin",
    "layout": [
     [
      0,
@@ -9982,7 +9982,7 @@
    "box": "unit",
    "off": 322556,
    "jp": "バハムート",
-   "en": "",
+   "en": "Bahamut",
    "layout": [
     [
      0,
@@ -9997,7 +9997,7 @@
    "box": "unit",
    "off": 322604,
    "jp": "兵士グレイ",
-   "en": "",
+   "en": "Soldier Gray",
    "layout": [
     [
      0,
@@ -10012,7 +10012,7 @@
    "box": "unit",
    "off": 322652,
    "jp": "兵士シアン",
-   "en": "",
+   "en": "Soldier Cyan",
    "layout": [
     [
      0,
@@ -10027,7 +10027,7 @@
    "box": "unit",
    "off": 322700,
    "jp": "兵士カーマイン",
-   "en": "",
+   "en": "Soldier Carmine",
    "layout": [
     [
      0,
@@ -10042,7 +10042,7 @@
    "box": "unit",
    "off": 322748,
    "jp": "小隊長ヒイロ",
-   "en": "",
+   "en": "Captain Hiiro",
    "layout": [
     [
      0,
@@ -10057,7 +10057,7 @@
    "box": "unit",
    "off": 322796,
    "jp": "傭兵インディゴ",
-   "en": "",
+   "en": "Mercenary Indigo",
    "layout": [
     [
      0,
@@ -10072,7 +10072,7 @@
    "box": "unit",
    "off": 322844,
    "jp": "魔戦士クリムゾン",
-   "en": "",
+   "en": "Spellblade Crimson",
    "layout": [
     [
      0,
@@ -10087,7 +10087,7 @@
    "box": "unit",
    "off": 322948,
    "jp": "ハルピュイアＡ",
-   "en": "",
+   "en": "Harpy A",
    "layout": [
     [
      0,
@@ -10102,7 +10102,7 @@
    "box": "unit",
    "off": 322996,
    "jp": "ハルピュイアＢ",
-   "en": "",
+   "en": "Harpy B",
    "layout": [
     [
      0,
@@ -10117,7 +10117,7 @@
    "box": "unit",
    "off": 323044,
    "jp": "ケルベロスＡ",
-   "en": "",
+   "en": "Cerberus A",
    "layout": [
     [
      0,
@@ -10132,7 +10132,7 @@
    "box": "unit",
    "off": 323092,
    "jp": "ケルベロスＢ",
-   "en": "",
+   "en": "Cerberus B",
    "layout": [
     [
      0,
@@ -10147,7 +10147,7 @@
    "box": "unit",
    "off": 323140,
    "jp": "ジャムＡ",
-   "en": "",
+   "en": "Jam A",
    "layout": [
     [
      0,
@@ -10162,7 +10162,7 @@
    "box": "unit",
    "off": 323188,
    "jp": "ジャムＢ",
-   "en": "",
+   "en": "Jam B",
    "layout": [
     [
      0,
@@ -10177,7 +10177,7 @@
    "box": "unit",
    "off": 323236,
    "jp": "ジャムＣ",
-   "en": "",
+   "en": "Jam C",
    "layout": [
     [
      0,
@@ -10192,7 +10192,7 @@
    "box": "unit",
    "off": 323284,
    "jp": "リバイアサン",
-   "en": "",
+   "en": "Leviathan",
    "layout": [
     [
      0,
@@ -10207,7 +10207,7 @@
    "box": "unit",
    "off": 323388,
    "jp": "ケルベロスＡ",
-   "en": "",
+   "en": "Cerberus A",
    "layout": [
     [
      0,
@@ -10222,7 +10222,7 @@
    "box": "unit",
    "off": 323436,
    "jp": "ケルベロスＢ",
-   "en": "",
+   "en": "Cerberus B",
    "layout": [
     [
      0,
@@ -10237,7 +10237,7 @@
    "box": "unit",
    "off": 323484,
    "jp": "ケルベロスＣ",
-   "en": "",
+   "en": "Cerberus C",
    "layout": [
     [
      0,
@@ -10252,7 +10252,7 @@
    "box": "unit",
    "off": 323532,
    "jp": "Ｂ－ジャムＡ",
-   "en": "",
+   "en": "B-Jam A",
    "layout": [
     [
      0,
@@ -10267,7 +10267,7 @@
    "box": "unit",
    "off": 323580,
    "jp": "Ｂ－ジャムＢ",
-   "en": "",
+   "en": "B-Jam B",
    "layout": [
     [
      0,
@@ -10282,7 +10282,7 @@
    "box": "unit",
    "off": 323628,
    "jp": "バハムートＡ",
-   "en": "",
+   "en": "Bahamut A",
    "layout": [
     [
      0,
@@ -10297,7 +10297,7 @@
    "box": "unit",
    "off": 323676,
    "jp": "バハムートＢ",
-   "en": "",
+   "en": "Bahamut B",
    "layout": [
     [
      0,
@@ -10312,7 +10312,7 @@
    "box": "unit",
    "off": 323724,
    "jp": "バハムートＣ",
-   "en": "",
+   "en": "Bahamut C",
    "layout": [
     [
      0,
@@ -10327,7 +10327,7 @@
    "box": "unit",
    "off": 323828,
    "jp": "サーペントＡ",
-   "en": "",
+   "en": "Serpent A",
    "layout": [
     [
      0,
@@ -10342,7 +10342,7 @@
    "box": "unit",
    "off": 323876,
    "jp": "サーペントＢ",
-   "en": "",
+   "en": "Serpent B",
    "layout": [
     [
      0,
@@ -10357,7 +10357,7 @@
    "box": "unit",
    "off": 323924,
    "jp": "サイクロプスＡ",
-   "en": "",
+   "en": "Cyclops A",
    "layout": [
     [
      0,
@@ -10372,7 +10372,7 @@
    "box": "unit",
    "off": 323972,
    "jp": "サイクロプスＢ",
-   "en": "",
+   "en": "Cyclops B",
    "layout": [
     [
      0,
@@ -10387,7 +10387,7 @@
    "box": "unit",
    "off": 324020,
    "jp": "コロッサスＡ",
-   "en": "",
+   "en": "Colossus A",
    "layout": [
     [
      0,
@@ -10402,7 +10402,7 @@
    "box": "unit",
    "off": 324068,
    "jp": "コロッサスＢ",
-   "en": "",
+   "en": "Colossus B",
    "layout": [
     [
      0,
@@ -10417,7 +10417,7 @@
    "box": "unit",
    "off": 324116,
    "jp": "重戦士ハヤト",
-   "en": "",
+   "en": "Heavy Hayato",
    "layout": [
     [
      0,
@@ -10432,7 +10432,7 @@
    "box": "unit",
    "off": 324164,
    "jp": "魔戦士シンソウ",
-   "en": "",
+   "en": "Spellblade Shinso",
    "layout": [
     [
      0,
@@ -10447,7 +10447,7 @@
    "box": "unit",
    "off": 324268,
    "jp": "ファントムＡ",
-   "en": "",
+   "en": "Phantom A",
    "layout": [
     [
      0,
@@ -10462,7 +10462,7 @@
    "box": "unit",
    "off": 324316,
    "jp": "ファントムＢ",
-   "en": "",
+   "en": "Phantom B",
    "layout": [
     [
      0,
@@ -10477,7 +10477,7 @@
    "box": "unit",
    "off": 324364,
    "jp": "セイレーンＡ",
-   "en": "",
+   "en": "Siren A",
    "layout": [
     [
      0,
@@ -10492,7 +10492,7 @@
    "box": "unit",
    "off": 324412,
    "jp": "セイレーンＢ",
-   "en": "",
+   "en": "Siren B",
    "layout": [
     [
      0,
@@ -10507,7 +10507,7 @@
    "box": "unit",
    "off": 324460,
    "jp": "フェアリーＡ",
-   "en": "",
+   "en": "Fairy A",
    "layout": [
     [
      0,
@@ -10522,7 +10522,7 @@
    "box": "unit",
    "off": 324508,
    "jp": "フェアリーＢ",
-   "en": "",
+   "en": "Fairy B",
    "layout": [
     [
      0,
@@ -10537,7 +10537,7 @@
    "box": "unit",
    "off": 324556,
    "jp": "ヘルハウンドＡ",
-   "en": "",
+   "en": "Hellhound A",
    "layout": [
     [
      0,
@@ -10552,7 +10552,7 @@
    "box": "unit",
    "off": 324604,
    "jp": "ヘルハウンドＢ",
-   "en": "",
+   "en": "Hellhound B",
    "layout": [
     [
      0,
@@ -10567,7 +10567,7 @@
    "box": "unit",
    "off": 324708,
    "jp": "兵士ノーティ",
-   "en": "",
+   "en": "Soldier Naughty",
    "layout": [
     [
      0,
@@ -10582,7 +10582,7 @@
    "box": "unit",
    "off": 324756,
    "jp": "救護兵ナスティ",
-   "en": "",
+   "en": "Medic Nasty",
    "layout": [
     [
      0,
@@ -10597,7 +10597,7 @@
    "box": "unit",
    "off": 324804,
    "jp": "兵士ダート",
-   "en": "",
+   "en": "Soldier Dirt",
    "layout": [
     [
      0,
@@ -10612,7 +10612,7 @@
    "box": "unit",
    "off": 324852,
    "jp": "弓術士パメラ",
-   "en": "",
+   "en": "Archer Pamela",
    "layout": [
     [
      0,
@@ -10627,7 +10627,7 @@
    "box": "unit",
    "off": 324900,
    "jp": "弓術士セピア",
-   "en": "",
+   "en": "Archer Sepia",
    "layout": [
     [
      0,
@@ -10642,7 +10642,7 @@
    "box": "unit",
    "off": 325004,
    "jp": "ハルピュイアＡ",
-   "en": "",
+   "en": "Harpy A",
    "layout": [
     [
      0,
@@ -10657,7 +10657,7 @@
    "box": "unit",
    "off": 325052,
    "jp": "ハルピュイアＢ",
-   "en": "",
+   "en": "Harpy B",
    "layout": [
     [
      0,
@@ -10672,7 +10672,7 @@
    "box": "unit",
    "off": 325100,
    "jp": "セイレーン",
-   "en": "",
+   "en": "Siren",
    "layout": [
     [
      0,
@@ -10687,7 +10687,7 @@
    "box": "unit",
    "off": 325148,
    "jp": "Ｂ－ジャムＡ",
-   "en": "",
+   "en": "B-Jam A",
    "layout": [
     [
      0,
@@ -10702,7 +10702,7 @@
    "box": "unit",
    "off": 325196,
    "jp": "Ｂ－ジャムＢ",
-   "en": "",
+   "en": "B-Jam B",
    "layout": [
     [
      0,
@@ -10717,7 +10717,7 @@
    "box": "unit",
    "off": 325244,
    "jp": "ミューカス",
-   "en": "",
+   "en": "Mucus",
    "layout": [
     [
      0,
@@ -10732,7 +10732,7 @@
    "box": "unit",
    "off": 325348,
    "jp": "サーペントＡ",
-   "en": "",
+   "en": "Serpent A",
    "layout": [
     [
      0,
@@ -10747,7 +10747,7 @@
    "box": "unit",
    "off": 325396,
    "jp": "サーペントＢ",
-   "en": "",
+   "en": "Serpent B",
    "layout": [
     [
      0,
@@ -10762,7 +10762,7 @@
    "box": "unit",
    "off": 325444,
    "jp": "リバイアサン",
-   "en": "",
+   "en": "Leviathan",
    "layout": [
     [
      0,
@@ -10777,7 +10777,7 @@
    "box": "unit",
    "off": 325492,
    "jp": "霊媒師カガヤ",
-   "en": "",
+   "en": "Medium Kagaya",
    "layout": [
     [
      0,
@@ -10792,7 +10792,7 @@
    "box": "unit",
    "off": 325540,
    "jp": "呪術師ウルオ",
-   "en": "",
+   "en": "Hexer Uruo",
    "layout": [
     [
      0,
@@ -10807,7 +10807,7 @@
    "box": "unit",
    "off": 325644,
    "jp": "剣匠メガデス",
-   "en": "",
+   "en": "Fencer Megadeth",
    "layout": [
     [
      0,
@@ -10822,7 +10822,7 @@
    "box": "unit",
    "off": 325692,
    "jp": "神聖騎士キリング",
-   "en": "",
+   "en": "Templar Killing",
    "layout": [
     [
      0,
@@ -10837,7 +10837,7 @@
    "box": "unit",
    "off": 325740,
    "jp": "魔導士ステルス",
-   "en": "",
+   "en": "Magus Stealth",
    "layout": [
     [
      0,
@@ -10852,7 +10852,7 @@
    "box": "unit",
    "off": 325788,
    "jp": "魔導士セシリア",
-   "en": "",
+   "en": "Magus Cecilia",
    "layout": [
     [
      0,
@@ -10867,7 +10867,7 @@
    "box": "unit",
    "off": 325836,
    "jp": "神聖弓術士ハヤ",
-   "en": "",
+   "en": "Holy Bow Haya",
    "layout": [
     [
      0,
@@ -10882,7 +10882,7 @@
    "box": "unit",
    "off": 325884,
    "jp": "神聖弓術士オトヤ",
-   "en": "",
+   "en": "Holy Bow Otoya",
    "layout": [
     [
      0,
@@ -10897,7 +10897,7 @@
    "box": "unit",
    "off": 325932,
    "jp": "破戒僧トラッシュ",
-   "en": "",
+   "en": "Fallen Monk Trash",
    "layout": [
     [
      0,
@@ -10912,7 +10912,7 @@
    "box": "unit",
    "off": 325980,
    "jp": "狂信者ライオット",
-   "en": "",
+   "en": "Fanatic Riot",
    "layout": [
     [
      0,
@@ -10927,7 +10927,7 @@
    "box": "unit",
    "off": 326084,
    "jp": "騎士フィット",
-   "en": "",
+   "en": "Knight Fit",
    "layout": [
     [
      0,
@@ -10942,7 +10942,7 @@
    "box": "unit",
    "off": 326132,
    "jp": "騎士プリム",
-   "en": "",
+   "en": "Knight Prim",
    "layout": [
     [
      0,
@@ -10957,7 +10957,7 @@
    "box": "unit",
    "off": 326180,
    "jp": "騎士シュラ",
-   "en": "",
+   "en": "Knight Shura",
    "layout": [
     [
      0,
@@ -10972,7 +10972,7 @@
    "box": "unit",
    "off": 326228,
    "jp": "騎士マーム",
-   "en": "",
+   "en": "Knight Marm",
    "layout": [
     [
      0,
@@ -10987,7 +10987,7 @@
    "box": "unit",
    "off": 326276,
    "jp": "騎士シルク",
-   "en": "",
+   "en": "Knight Silk",
    "layout": [
     [
      0,
@@ -11002,7 +11002,7 @@
    "box": "unit",
    "off": 326324,
    "jp": "騎士ガイア",
-   "en": "",
+   "en": "Knight Gaia",
    "layout": [
     [
      0,
@@ -11017,7 +11017,7 @@
    "box": "unit",
    "off": 326372,
    "jp": "騎士レナ",
-   "en": "",
+   "en": "Knight Rena",
    "layout": [
     [
      0,
@@ -11032,7 +11032,7 @@
    "box": "unit",
    "off": 326420,
    "jp": "騎士ザザン",
-   "en": "",
+   "en": "Knight Zazan",
    "layout": [
     [
      0,
@@ -11047,7 +11047,7 @@
    "box": "unit",
    "off": 326524,
    "jp": "セイレーンＡ",
-   "en": "",
+   "en": "Siren A",
    "layout": [
     [
      0,
@@ -11062,7 +11062,7 @@
    "box": "unit",
    "off": 326572,
    "jp": "セイレーンＢ",
-   "en": "",
+   "en": "Siren B",
    "layout": [
     [
      0,
@@ -11077,7 +11077,7 @@
    "box": "unit",
    "off": 326620,
    "jp": "セイレーンＣ",
-   "en": "",
+   "en": "Siren C",
    "layout": [
     [
      0,
@@ -11092,7 +11092,7 @@
    "box": "unit",
    "off": 326668,
    "jp": "ミューカスＡ",
-   "en": "",
+   "en": "Mucus A",
    "layout": [
     [
      0,
@@ -11107,7 +11107,7 @@
    "box": "unit",
    "off": 326716,
    "jp": "ミューカスＢ",
-   "en": "",
+   "en": "Mucus B",
    "layout": [
     [
      0,
@@ -11122,7 +11122,7 @@
    "box": "unit",
    "off": 326764,
    "jp": "ミューカスＣ",
-   "en": "",
+   "en": "Mucus C",
    "layout": [
     [
      0,
@@ -11137,7 +11137,7 @@
    "box": "unit",
    "off": 326812,
    "jp": "サイクロプスＡ",
-   "en": "",
+   "en": "Cyclops A",
    "layout": [
     [
      0,
@@ -11152,7 +11152,7 @@
    "box": "unit",
    "off": 326860,
    "jp": "サイクロプスＢ",
-   "en": "",
+   "en": "Cyclops B",
    "layout": [
     [
      0,
@@ -11167,7 +11167,7 @@
    "box": "unit",
    "off": 326964,
    "jp": "ガーディアンＡ",
-   "en": "",
+   "en": "Guardian A",
    "layout": [
     [
      0,
@@ -11182,7 +11182,7 @@
    "box": "unit",
    "off": 327012,
    "jp": "ガーディアンＢ",
-   "en": "",
+   "en": "Guardian B",
    "layout": [
     [
      0,
@@ -11197,7 +11197,7 @@
    "box": "item",
    "off": 327116,
    "jp": "ブロードソード",
-   "en": "",
+   "en": "Broadsword",
    "layout": [
     [
      0,
@@ -11212,7 +11212,7 @@
    "box": "item",
    "off": 327176,
    "jp": "ロングソード",
-   "en": "",
+   "en": "Long Sword",
    "layout": [
     [
      0,
@@ -11227,7 +11227,7 @@
    "box": "item",
    "off": 327236,
    "jp": "バスタードソード",
-   "en": "",
+   "en": "Bastard Sword",
    "layout": [
     [
      0,
@@ -11242,7 +11242,7 @@
    "box": "item",
    "off": 327296,
    "jp": "バリアンソード",
-   "en": "",
+   "en": "Varian Sword",
    "layout": [
     [
      0,
@@ -11257,7 +11257,7 @@
    "box": "item",
    "off": 327356,
    "jp": "クレイモアー",
-   "en": "",
+   "en": "Claymore",
    "layout": [
     [
      0,
@@ -11272,7 +11272,7 @@
    "box": "item",
    "off": 327416,
    "jp": "アンスウェラー",
-   "en": "",
+   "en": "Answerer",
    "layout": [
     [
      0,
@@ -11287,7 +11287,7 @@
    "box": "item",
    "off": 327476,
    "jp": "レーヴァテイン",
-   "en": "",
+   "en": "Laevatein",
    "layout": [
     [
      0,
@@ -11302,7 +11302,7 @@
    "box": "item",
    "off": 327536,
    "jp": "スクレップ",
-   "en": "",
+   "en": "Skrep",
    "layout": [
     [
      0,
@@ -11317,7 +11317,7 @@
    "box": "item",
    "off": 327596,
    "jp": "ダインスレイフ",
-   "en": "",
+   "en": "Dainsleif",
    "layout": [
     [
      0,
@@ -11332,7 +11332,7 @@
    "box": "item",
    "off": 327656,
    "jp": "サンクトゥス",
-   "en": "",
+   "en": "Sanctus",
    "layout": [
     [
      0,
@@ -11347,7 +11347,7 @@
    "box": "item",
    "off": 327716,
    "jp": "トリスメギストス",
-   "en": "",
+   "en": "Trismegistus",
    "layout": [
     [
      0,
@@ -11362,7 +11362,7 @@
    "box": "item",
    "off": 327776,
    "jp": "クォータスタッフ",
-   "en": "",
+   "en": "Quarterstaff",
    "layout": [
     [
      0,
@@ -11377,7 +11377,7 @@
    "box": "item",
    "off": 327836,
    "jp": "ストライクロッド",
-   "en": "",
+   "en": "Strike Rod",
    "layout": [
     [
      0,
@@ -11392,7 +11392,7 @@
    "box": "item",
    "off": 327896,
    "jp": "スマッシュワンド",
-   "en": "",
+   "en": "Smash Wand",
    "layout": [
     [
      0,
@@ -11407,7 +11407,7 @@
    "box": "item",
    "off": 327956,
    "jp": "バリアンスタッフ",
-   "en": "",
+   "en": "Varian Staff",
    "layout": [
     [
      0,
@@ -11422,7 +11422,7 @@
    "box": "item",
    "off": 328016,
    "jp": "アンバースタッフ",
-   "en": "",
+   "en": "Amber Staff",
    "layout": [
     [
      0,
@@ -11437,7 +11437,7 @@
    "box": "item",
    "off": 328076,
    "jp": "ミスティロッド",
-   "en": "",
+   "en": "Misty Rod",
    "layout": [
     [
      0,
@@ -11452,7 +11452,7 @@
    "box": "item",
    "off": 328136,
    "jp": "フレアワンド",
-   "en": "",
+   "en": "Flare Wand",
    "layout": [
     [
      0,
@@ -11467,7 +11467,7 @@
    "box": "item",
    "off": 328196,
    "jp": "ガストスティック",
-   "en": "",
+   "en": "Gust Stick",
    "layout": [
     [
      0,
@@ -11482,7 +11482,7 @@
    "box": "item",
    "off": 328256,
    "jp": "イスカリオテ",
-   "en": "",
+   "en": "Iscariot",
    "layout": [
     [
      0,
@@ -11497,7 +11497,7 @@
    "box": "item",
    "off": 328316,
    "jp": "ホーリースタッフ",
-   "en": "",
+   "en": "Holy Staff",
    "layout": [
     [
      0,
@@ -11512,7 +11512,7 @@
    "box": "item",
    "off": 328376,
    "jp": "エターナルブルー",
-   "en": "",
+   "en": "Eternal Blue",
    "layout": [
     [
      0,
@@ -11527,7 +11527,7 @@
    "box": "item",
    "off": 328436,
    "jp": "ショートボウ",
-   "en": "",
+   "en": "Short Bow",
    "layout": [
     [
      0,
@@ -11542,7 +11542,7 @@
    "box": "item",
    "off": 328496,
    "jp": "ロングボウ",
-   "en": "",
+   "en": "Long Bow",
    "layout": [
     [
      0,
@@ -11557,7 +11557,7 @@
    "box": "item",
    "off": 328556,
    "jp": "コンポジットボウ",
-   "en": "",
+   "en": "Composite Bow",
    "layout": [
     [
      0,
@@ -11572,7 +11572,7 @@
    "box": "item",
    "off": 328616,
    "jp": "バリアンボウ",
-   "en": "",
+   "en": "Varian Bow",
    "layout": [
     [
      0,
@@ -11587,7 +11587,7 @@
    "box": "item",
    "off": 328676,
    "jp": "ハディング",
-   "en": "",
+   "en": "Hadding",
    "layout": [
     [
      0,
@@ -11602,7 +11602,7 @@
    "box": "item",
    "off": 328736,
    "jp": "アクエリアス",
-   "en": "",
+   "en": "Aquarius",
    "layout": [
     [
      0,
@@ -11617,7 +11617,7 @@
    "box": "item",
    "off": 328796,
    "jp": "イクシオン",
-   "en": "",
+   "en": "Ixion",
    "layout": [
     [
      0,
@@ -11632,7 +11632,7 @@
    "box": "item",
    "off": 328856,
    "jp": "テュポーン",
-   "en": "",
+   "en": "Typhon",
    "layout": [
     [
      0,
@@ -11647,7 +11647,7 @@
    "box": "item",
    "off": 328916,
    "jp": "ディアボロス",
-   "en": "",
+   "en": "Diabolos",
    "layout": [
     [
      0,
@@ -11662,7 +11662,7 @@
    "box": "item",
    "off": 328976,
    "jp": "アルテミス",
-   "en": "",
+   "en": "Artemis",
    "layout": [
     [
      0,
@@ -11677,7 +11677,7 @@
    "box": "item",
    "off": 329036,
    "jp": "テンペスト",
-   "en": "",
+   "en": "Tempest",
    "layout": [
     [
      0,
@@ -11692,7 +11692,7 @@
    "box": "item",
    "off": 329096,
    "jp": "ブラスナックル",
-   "en": "",
+   "en": "Brass Knuckles",
    "layout": [
     [
      0,
@@ -11707,7 +11707,7 @@
    "box": "item",
    "off": 329156,
    "jp": "バグナグ",
-   "en": "",
+   "en": "Bagh Nakh",
    "layout": [
     [
      0,
@@ -11722,7 +11722,7 @@
    "box": "item",
    "off": 329216,
    "jp": "セスタス",
-   "en": "",
+   "en": "Cestus",
    "layout": [
     [
      0,
@@ -11737,7 +11737,7 @@
    "box": "item",
    "off": 329276,
    "jp": "バリアンナックル",
-   "en": "",
+   "en": "Varian Knuckles",
    "layout": [
     [
      0,
@@ -11752,7 +11752,7 @@
    "box": "item",
    "off": 329336,
    "jp": "ティターン",
-   "en": "",
+   "en": "Titan",
    "layout": [
     [
      0,
@@ -11767,7 +11767,7 @@
    "box": "item",
    "off": 329396,
    "jp": "ストリーム",
-   "en": "",
+   "en": "Stream",
    "layout": [
     [
      0,
@@ -11782,7 +11782,7 @@
    "box": "item",
    "off": 329456,
    "jp": "インフェルノ",
-   "en": "",
+   "en": "Inferno",
    "layout": [
     [
      0,
@@ -11797,7 +11797,7 @@
    "box": "item",
    "off": 329516,
    "jp": "ソニックフィスト",
-   "en": "",
+   "en": "Sonic Fist",
    "layout": [
     [
      0,
@@ -11812,7 +11812,7 @@
    "box": "item",
    "off": 329576,
    "jp": "ナイトメアー",
-   "en": "",
+   "en": "Nightmare",
    "layout": [
     [
      0,
@@ -11827,7 +11827,7 @@
    "box": "item",
    "off": 329636,
    "jp": "レーザービート",
-   "en": "",
+   "en": "Laser Beat",
    "layout": [
     [
      0,
@@ -11842,7 +11842,7 @@
    "box": "item",
    "off": 329696,
    "jp": "ブリアレオス",
-   "en": "",
+   "en": "Briareos",
    "layout": [
     [
      0,
@@ -11857,7 +11857,7 @@
    "box": "item",
    "off": 329756,
    "jp": "マジカルステッキ",
-   "en": "",
+   "en": "Magical Stick",
    "layout": [
     [
      0,
@@ -11872,7 +11872,7 @@
    "box": "item",
    "off": 329816,
    "jp": "ショックバトン",
-   "en": "",
+   "en": "Shock Baton",
    "layout": [
     [
      0,
@@ -11887,7 +11887,7 @@
    "box": "item",
    "off": 329876,
    "jp": "ビートスティック",
-   "en": "",
+   "en": "Beat Stick",
    "layout": [
     [
      0,
@@ -11902,7 +11902,7 @@
    "box": "item",
    "off": 329936,
    "jp": "バリアンワンド",
-   "en": "",
+   "en": "Varian Wand",
    "layout": [
     [
      0,
@@ -11917,7 +11917,7 @@
    "box": "item",
    "off": 329996,
    "jp": "フィトンチッド",
-   "en": "",
+   "en": "Phytoncide",
    "layout": [
     [
      0,
@@ -11932,7 +11932,7 @@
    "box": "item",
    "off": 330056,
    "jp": "イクアート",
-   "en": "",
+   "en": "Ikuat",
    "layout": [
     [
      0,
@@ -11947,7 +11947,7 @@
    "box": "item",
    "off": 330116,
    "jp": "ブレイズワンド",
-   "en": "",
+   "en": "Blaze Wand",
    "layout": [
     [
      0,
@@ -11962,7 +11962,7 @@
    "box": "item",
    "off": 330176,
    "jp": "シエスタ",
-   "en": "",
+   "en": "Siesta",
    "layout": [
     [
      0,
@@ -11977,7 +11977,7 @@
    "box": "item",
    "off": 330236,
    "jp": "スカルヘッド",
-   "en": "",
+   "en": "Skull Head",
    "layout": [
     [
      0,
@@ -11992,7 +11992,7 @@
    "box": "item",
    "off": 330296,
    "jp": "テトラモルフ",
-   "en": "",
+   "en": "Tetramorph",
    "layout": [
     [
      0,
@@ -12007,7 +12007,7 @@
    "box": "item",
    "off": 330356,
    "jp": "ワルプルギス",
-   "en": "",
+   "en": "Walpurgis",
    "layout": [
     [
      0,
@@ -12022,7 +12022,7 @@
    "box": "item",
    "off": 330416,
    "jp": "ショートスピア",
-   "en": "",
+   "en": "Short Spear",
    "layout": [
     [
      0,
@@ -12037,7 +12037,7 @@
    "box": "item",
    "off": 330476,
    "jp": "ジャベリン",
-   "en": "",
+   "en": "Javelin",
    "layout": [
     [
      0,
@@ -12052,7 +12052,7 @@
    "box": "item",
    "off": 330536,
    "jp": "ロングスピア",
-   "en": "",
+   "en": "Long Spear",
    "layout": [
     [
      0,
@@ -12067,7 +12067,7 @@
    "box": "item",
    "off": 330596,
    "jp": "バリアンスピア",
-   "en": "",
+   "en": "Varian Spear",
    "layout": [
     [
      0,
@@ -12082,7 +12082,7 @@
    "box": "item",
    "off": 330656,
    "jp": "パルチザン",
-   "en": "",
+   "en": "Partisan",
    "layout": [
     [
      0,
@@ -12097,7 +12097,7 @@
    "box": "item",
    "off": 330716,
    "jp": "トライデント",
-   "en": "",
+   "en": "Trident",
    "layout": [
     [
      0,
@@ -12112,7 +12112,7 @@
    "box": "item",
    "off": 330776,
    "jp": "ズフタフ",
-   "en": "",
+   "en": "Zuftaf",
    "layout": [
     [
      0,
@@ -12127,7 +12127,7 @@
    "box": "item",
    "off": 330836,
    "jp": "ブラストヴージ",
-   "en": "",
+   "en": "Blast Voulge",
    "layout": [
     [
      0,
@@ -12142,7 +12142,7 @@
    "box": "item",
    "off": 330896,
    "jp": "ゲイ・ボルグ",
-   "en": "",
+   "en": "Gae Bolg",
    "layout": [
     [
      0,
@@ -12157,7 +12157,7 @@
    "box": "item",
    "off": 330956,
    "jp": "ロンギヌス",
-   "en": "",
+   "en": "Longinus",
    "layout": [
     [
      0,
@@ -12172,7 +12172,7 @@
    "box": "item",
    "off": 331016,
    "jp": "グングニール",
-   "en": "",
+   "en": "Gungnir",
    "layout": [
     [
      0,
@@ -12187,7 +12187,7 @@
    "box": "item",
    "off": 331076,
    "jp": "ショットカノン",
-   "en": "",
+   "en": "Shot Cannon",
    "layout": [
     [
      0,
@@ -12202,7 +12202,7 @@
    "box": "item",
    "off": 331136,
    "jp": "ブラストショット",
-   "en": "",
+   "en": "Blast Shot",
    "layout": [
     [
      0,
@@ -12217,7 +12217,7 @@
    "box": "item",
    "off": 331196,
    "jp": "バスターショット",
-   "en": "",
+   "en": "Buster Shot",
    "layout": [
     [
      0,
@@ -12232,7 +12232,7 @@
    "box": "item",
    "off": 331256,
    "jp": "バリアンライフル",
-   "en": "",
+   "en": "Varian Rifle",
    "layout": [
     [
      0,
@@ -12247,7 +12247,7 @@
    "box": "item",
    "off": 331316,
    "jp": "アースクエイク",
-   "en": "",
+   "en": "Earthquake",
    "layout": [
     [
      0,
@@ -12262,7 +12262,7 @@
    "box": "item",
    "off": 331376,
    "jp": "タイダルウェイブ",
-   "en": "",
+   "en": "Tidal Wave",
    "layout": [
     [
      0,
@@ -12277,7 +12277,7 @@
    "box": "item",
    "off": 331436,
    "jp": "フレイムシェル",
-   "en": "",
+   "en": "Flame Shell",
    "layout": [
     [
      0,
@@ -12292,7 +12292,7 @@
    "box": "item",
    "off": 331496,
    "jp": "ハリケーン",
-   "en": "",
+   "en": "Hurricane",
    "layout": [
     [
      0,
@@ -12307,7 +12307,7 @@
    "box": "item",
    "off": 331556,
    "jp": "タルタロス",
-   "en": "",
+   "en": "Tartarus",
    "layout": [
     [
      0,
@@ -12322,7 +12322,7 @@
    "box": "item",
    "off": 331616,
    "jp": "デウスキスマキナ",
-   "en": "",
+   "en": "Deus Ex Machina",
    "layout": [
     [
      0,
@@ -12337,7 +12337,7 @@
    "box": "item",
    "off": 331676,
    "jp": "リニア・カノン",
-   "en": "",
+   "en": "Linear Cannon",
    "layout": [
     [
      0,
@@ -12352,7 +12352,7 @@
    "box": "item",
    "off": 331736,
    "jp": "エクスカリバー",
-   "en": "",
+   "en": "Excalibur",
    "layout": [
     [
      0,
@@ -12367,7 +12367,7 @@
    "box": "item",
    "off": 331796,
    "jp": "プリマ・マテリア",
-   "en": "",
+   "en": "Prima Materia",
    "layout": [
     [
      0,
@@ -12382,7 +12382,7 @@
    "box": "item",
    "off": 331856,
    "jp": "グレートシックル",
-   "en": "",
+   "en": "Great Sickle",
    "layout": [
     [
      0,
@@ -12397,7 +12397,7 @@
    "box": "item",
    "off": 331916,
    "jp": "爪",
-   "en": "",
+   "en": "Claws",
    "layout": [
     [
      0,
@@ -12412,7 +12412,7 @@
    "box": "item",
    "off": 331976,
    "jp": "毒爪",
-   "en": "",
+   "en": "Poison Claws",
    "layout": [
     [
      0,
@@ -12427,7 +12427,7 @@
    "box": "item",
    "off": 332036,
    "jp": "牙",
-   "en": "",
+   "en": "Fangs",
    "layout": [
     [
      0,
@@ -12442,7 +12442,7 @@
    "box": "item",
    "off": 332096,
    "jp": "毒牙",
-   "en": "",
+   "en": "Poison Fangs",
    "layout": [
     [
      0,
@@ -12457,7 +12457,7 @@
    "box": "item",
    "off": 332156,
    "jp": "触手",
-   "en": "",
+   "en": "Tentacles",
    "layout": [
     [
      0,
@@ -12472,7 +12472,7 @@
    "box": "item",
    "off": 332216,
    "jp": "毒触手",
-   "en": "",
+   "en": "Poison Tentacles",
    "layout": [
     [
      0,
@@ -12487,7 +12487,7 @@
    "box": "item",
    "off": 332276,
    "jp": "眠り触手",
-   "en": "",
+   "en": "Sleep Tentacles",
    "layout": [
     [
      0,
@@ -12502,7 +12502,7 @@
    "box": "item",
    "off": 332336,
    "jp": "アクアプレス",
-   "en": "",
+   "en": "Aqua Breath",
    "layout": [
     [
      0,
@@ -12517,7 +12517,7 @@
    "box": "item",
    "off": 332396,
    "jp": "ヒュプノブレス",
-   "en": "",
+   "en": "Hypno Breath",
    "layout": [
     [
      0,
@@ -12532,7 +12532,7 @@
    "box": "item",
    "off": 332456,
    "jp": "クリムゾンブレス",
-   "en": "",
+   "en": "Crimson Breath",
    "layout": [
     [
      0,
@@ -12547,7 +12547,7 @@
    "box": "item",
    "off": 332516,
    "jp": "ポイゾナスブレス",
-   "en": "",
+   "en": "Poisonous Breath",
    "layout": [
     [
      0,
@@ -12562,7 +12562,7 @@
    "box": "item",
    "off": 332576,
    "jp": "プラズマボルト",
-   "en": "",
+   "en": "Plasma Bolt",
    "layout": [
     [
      0,
@@ -12577,7 +12577,7 @@
    "box": "item",
    "off": 332636,
    "jp": "パンチ",
-   "en": "",
+   "en": "Punch",
    "layout": [
     [
      0,
@@ -12592,7 +12592,7 @@
    "box": "item",
    "off": 332696,
    "jp": "ジャガーノ－ト",
-   "en": "",
+   "en": "Juggernaut",
    "layout": [
     [
      0,
@@ -12607,7 +12607,7 @@
    "box": "item",
    "off": 332756,
    "jp": "アポカリプス",
-   "en": "",
+   "en": "Apocalypse",
    "layout": [
     [
      0,
@@ -12622,7 +12622,7 @@
    "box": "item",
    "off": 332816,
    "jp": "ヒディアスネイル",
-   "en": "",
+   "en": "Hideous Nail",
    "layout": [
     [
      0,
@@ -12637,7 +12637,7 @@
    "box": "item",
    "off": 332876,
    "jp": "ルナティック",
-   "en": "",
+   "en": "Lunatic",
    "layout": [
     [
      0,
@@ -12652,7 +12652,7 @@
    "box": "item",
    "off": 332936,
    "jp": "ゴールデンドーン",
-   "en": "",
+   "en": "Golden Dawn",
    "layout": [
     [
      0,
@@ -12667,7 +12667,7 @@
    "box": "item",
    "off": 332996,
    "jp": "予備",
-   "en": "",
+   "en": "Spare",
    "layout": [
     [
      0,
@@ -12682,7 +12682,7 @@
    "box": "item",
    "off": 333056,
    "jp": "予備",
-   "en": "",
+   "en": "Spare",
    "layout": [
     [
      0,
@@ -12697,7 +12697,7 @@
    "box": "item",
    "off": 333116,
    "jp": "アミュレット",
-   "en": "",
+   "en": "Amulet",
    "layout": [
     [
      0,
@@ -12712,7 +12712,7 @@
    "box": "item",
    "off": 333176,
    "jp": "地のアミュレット",
-   "en": "",
+   "en": "Amulet of Earth",
    "layout": [
     [
      0,
@@ -12727,7 +12727,7 @@
    "box": "item",
    "off": 333236,
    "jp": "水のアミュレット",
-   "en": "",
+   "en": "Amulet of Water",
    "layout": [
     [
      0,
@@ -12742,7 +12742,7 @@
    "box": "item",
    "off": 333296,
    "jp": "火のアミュレット",
-   "en": "",
+   "en": "Amulet of Fire",
    "layout": [
     [
      0,
@@ -12757,7 +12757,7 @@
    "box": "item",
    "off": 333356,
    "jp": "風のアミュレット",
-   "en": "",
+   "en": "Amulet of Wind",
    "layout": [
     [
      0,
@@ -12772,7 +12772,7 @@
    "box": "item",
    "off": 333416,
    "jp": "闇のアミュレット",
-   "en": "",
+   "en": "Amulet of Dark",
    "layout": [
     [
      0,
@@ -12787,7 +12787,7 @@
    "box": "item",
    "off": 333476,
    "jp": "光のアミュレット",
-   "en": "",
+   "en": "Amulet of Light",
    "layout": [
     [
      0,
@@ -12802,7 +12802,7 @@
    "box": "item",
    "off": 333536,
    "jp": "タリスマン",
-   "en": "",
+   "en": "Talisman",
    "layout": [
     [
      0,
@@ -12817,7 +12817,7 @@
    "box": "item",
    "off": 333596,
    "jp": "地のタリスマン",
-   "en": "",
+   "en": "Talisman of Earth",
    "layout": [
     [
      0,
@@ -12832,7 +12832,7 @@
    "box": "item",
    "off": 333656,
    "jp": "水のタリスマン",
-   "en": "",
+   "en": "Talisman of Water",
    "layout": [
     [
      0,
@@ -12847,7 +12847,7 @@
    "box": "item",
    "off": 333716,
    "jp": "火のタリスマン",
-   "en": "",
+   "en": "Talisman of Fire",
    "layout": [
     [
      0,
@@ -12862,7 +12862,7 @@
    "box": "item",
    "off": 333776,
    "jp": "風のタリスマン",
-   "en": "",
+   "en": "Talisman of Wind",
    "layout": [
     [
      0,
@@ -12877,7 +12877,7 @@
    "box": "item",
    "off": 333836,
    "jp": "闇のタリスマン",
-   "en": "",
+   "en": "Talisman of Dark",
    "layout": [
     [
      0,
@@ -12892,7 +12892,7 @@
    "box": "item",
    "off": 333896,
    "jp": "光のタリスマン",
-   "en": "",
+   "en": "Talisman of Light",
    "layout": [
     [
      0,
@@ -12907,7 +12907,7 @@
    "box": "item",
    "off": 333956,
    "jp": "ホウバーク",
-   "en": "",
+   "en": "Hauberk",
    "layout": [
     [
      0,
@@ -12922,7 +12922,7 @@
    "box": "item",
    "off": 334016,
    "jp": "テレストリアル",
-   "en": "",
+   "en": "Terrestrial",
    "layout": [
     [
      0,
@@ -12937,7 +12937,7 @@
    "box": "item",
    "off": 334076,
    "jp": "トリトーン",
-   "en": "",
+   "en": "Triton",
    "layout": [
     [
      0,
@@ -12952,7 +12952,7 @@
    "box": "item",
    "off": 334136,
    "jp": "プロミネンス",
-   "en": "",
+   "en": "Prominence",
    "layout": [
     [
      0,
@@ -12967,7 +12967,7 @@
    "box": "item",
    "off": 334196,
    "jp": "シルフィード",
-   "en": "",
+   "en": "Sylphid",
    "layout": [
     [
      0,
@@ -12982,7 +12982,7 @@
    "box": "item",
    "off": 334256,
    "jp": "カルタグラ",
-   "en": "",
+   "en": "Cartagra",
    "layout": [
     [
      0,
@@ -12997,7 +12997,7 @@
    "box": "item",
    "off": 334316,
    "jp": "アーク",
-   "en": "",
+   "en": "Ark",
    "layout": [
     [
      0,
@@ -13012,7 +13012,7 @@
    "box": "item",
    "off": 334376,
    "jp": "アビスメイル",
-   "en": "",
+   "en": "Abyss Mail",
    "layout": [
     [
      0,
@@ -13027,7 +13027,7 @@
    "box": "item",
    "off": 334436,
    "jp": "カオスローブ",
-   "en": "",
+   "en": "Chaos Robe",
    "layout": [
     [
      0,
@@ -13042,7 +13042,7 @@
    "box": "item",
    "off": 334496,
    "jp": "フラーレンシェル",
-   "en": "",
+   "en": "Fullerene Shell",
    "layout": [
     [
      0,
@@ -13057,7 +13057,7 @@
    "box": "item",
    "off": 334556,
    "jp": "ホウバーク＋",
-   "en": "",
+   "en": "Hauberk+",
    "layout": [
     [
      0,
@@ -13072,7 +13072,7 @@
    "box": "item",
    "off": 334616,
    "jp": "バリアンアーマー",
-   "en": "",
+   "en": "Varian Armor",
    "layout": [
     [
      0,
@@ -13087,7 +13087,7 @@
    "box": "item",
    "off": 334676,
    "jp": "ｉマグネティクス",
-   "en": "",
+   "en": "iMagnetics",
    "layout": [
     [
      0,
@@ -13102,7 +13102,7 @@
    "box": "item",
    "off": 334736,
    "jp": "予備",
-   "en": "",
+   "en": "Spare",
    "layout": [
     [
      0,
@@ -13117,7 +13117,7 @@
    "box": "item",
    "off": 334796,
    "jp": "竜の爪",
-   "en": "",
+   "en": "Dragon Claw",
    "layout": [
     [
      0,
@@ -13132,7 +13132,7 @@
    "box": "item",
    "off": 334856,
    "jp": "竜の牙",
-   "en": "",
+   "en": "Dragon Fang",
    "layout": [
     [
      0,
@@ -13147,7 +13147,7 @@
    "box": "item",
    "off": 334916,
    "jp": "竜の鱗",
-   "en": "",
+   "en": "Dragon Scale",
    "layout": [
     [
      0,
@@ -13162,7 +13162,7 @@
    "box": "item",
    "off": 334976,
    "jp": "竜の眼",
-   "en": "",
+   "en": "Dragon Eye",
    "layout": [
     [
      0,
@@ -13177,7 +13177,7 @@
    "box": "item",
    "off": 335036,
    "jp": "暁の腕輪",
-   "en": "",
+   "en": "Dawn Bracelet",
    "layout": [
     [
      0,
@@ -13192,7 +13192,7 @@
    "box": "item",
    "off": 335096,
    "jp": "黄昏の腕輪",
-   "en": "",
+   "en": "Dusk Bracelet",
    "layout": [
     [
      0,
@@ -13207,7 +13207,7 @@
    "box": "item",
    "off": 335156,
    "jp": "魔力のティアラ",
-   "en": "",
+   "en": "Mana Tiara",
    "layout": [
     [
      0,
@@ -13222,7 +13222,7 @@
    "box": "item",
    "off": 335216,
    "jp": "魔法のクラウン",
-   "en": "",
+   "en": "Magic Crown",
    "layout": [
     [
      0,
@@ -13237,7 +13237,7 @@
    "box": "item",
    "off": 335276,
    "jp": "紅玉のペンダント",
-   "en": "",
+   "en": "Ruby Pendant",
    "layout": [
     [
      0,
@@ -13252,7 +13252,7 @@
    "box": "item",
    "off": 335336,
    "jp": "蒼石のペンダント",
-   "en": "",
+   "en": "Sapphire Pendant",
    "layout": [
     [
      0,
@@ -13267,7 +13267,7 @@
    "box": "item",
    "off": 335396,
    "jp": "地底文書　上巻",
-   "en": "",
+   "en": "Buried Text I",
    "layout": [
     [
      0,
@@ -13282,7 +13282,7 @@
    "box": "item",
    "off": 335456,
    "jp": "ヴィーザルの靴",
-   "en": "",
+   "en": "Vidar's Shoes",
    "layout": [
     [
      0,
@@ -13297,7 +13297,7 @@
    "box": "item",
    "off": 335516,
    "jp": "ヘルメスの靴",
-   "en": "",
+   "en": "Hermes's Shoes",
    "layout": [
     [
      0,
@@ -13312,7 +13312,7 @@
    "box": "item",
    "off": 335576,
    "jp": "イカロスの羽",
-   "en": "",
+   "en": "Icarus's Feather",
    "layout": [
     [
      0,
@@ -13327,7 +13327,7 @@
    "box": "item",
    "off": 335636,
    "jp": "黒檀のナイト",
-   "en": "",
+   "en": "Ebony Knight",
    "layout": [
     [
      0,
@@ -13342,7 +13342,7 @@
    "box": "item",
    "off": 335696,
    "jp": "水晶のナイト",
-   "en": "",
+   "en": "Crystal Knight",
    "layout": [
     [
      0,
@@ -13357,7 +13357,7 @@
    "box": "item",
    "off": 335756,
    "jp": "純銀のナイト",
-   "en": "",
+   "en": "Silver Knight",
    "layout": [
     [
      0,
@@ -13372,7 +13372,7 @@
    "box": "item",
    "off": 335816,
    "jp": "カーサの守り",
-   "en": "",
+   "en": "Carsa's Ward",
    "layout": [
     [
      0,
@@ -13387,7 +13387,7 @@
    "box": "item",
    "off": 335876,
    "jp": "金の指輪",
-   "en": "",
+   "en": "Gold Ring",
    "layout": [
     [
      0,
@@ -13402,7 +13402,7 @@
    "box": "item",
    "off": 335936,
    "jp": "銀の指輪",
-   "en": "",
+   "en": "Silver Ring",
    "layout": [
     [
      0,
@@ -13417,7 +13417,7 @@
    "box": "item",
    "off": 335996,
    "jp": "聖杯",
-   "en": "",
+   "en": "Holy Grail",
    "layout": [
     [
      0,
@@ -13432,7 +13432,7 @@
    "box": "item",
    "off": 336056,
    "jp": "戦士の印",
-   "en": "",
+   "en": "Warrior's Mark",
    "layout": [
     [
      0,
@@ -13447,7 +13447,7 @@
    "box": "item",
    "off": 336116,
    "jp": "賢者の石",
-   "en": "",
+   "en": "Sage's Stone",
    "layout": [
     [
      0,
@@ -13462,7 +13462,7 @@
    "box": "item",
    "off": 336176,
    "jp": "ウロボロス",
-   "en": "",
+   "en": "Ouroboros",
    "layout": [
     [
      0,
@@ -13477,7 +13477,7 @@
    "box": "item",
    "off": 336236,
    "jp": "スマラグディナ",
-   "en": "",
+   "en": "Smaragdina",
    "layout": [
     [
      0,
@@ -13492,7 +13492,7 @@
    "box": "item",
    "off": 336296,
    "jp": "ビード",
-   "en": "",
+   "en": "Beads",
    "layout": [
     [
      0,
@@ -13507,7 +13507,7 @@
    "box": "item",
    "off": 336356,
    "jp": "ロザリオ",
-   "en": "",
+   "en": "Rosary",
    "layout": [
     [
      0,
@@ -13522,7 +13522,7 @@
    "box": "item",
    "off": 336416,
    "jp": "スカラベ",
-   "en": "",
+   "en": "Scarab",
    "layout": [
     [
      0,
@@ -13537,7 +13537,7 @@
    "box": "item",
    "off": 336476,
    "jp": "予備",
-   "en": "",
+   "en": "Spare",
    "layout": [
     [
      0,
@@ -13552,7 +13552,7 @@
    "box": "item",
    "off": 336536,
    "jp": "予備",
-   "en": "",
+   "en": "Spare",
    "layout": [
     [
      0,
@@ -13567,7 +13567,7 @@
    "box": "item",
    "off": 336596,
    "jp": "予備",
-   "en": "",
+   "en": "Spare",
    "layout": [
     [
      0,
@@ -13582,7 +13582,7 @@
    "box": "item",
    "off": 336656,
    "jp": "予備",
-   "en": "",
+   "en": "Spare",
    "layout": [
     [
      0,
@@ -13597,7 +13597,7 @@
    "box": "item",
    "off": 336716,
    "jp": "ルミナスレイ",
-   "en": "",
+   "en": "Luminous Ray",
    "layout": [
     [
      0,
@@ -13612,7 +13612,7 @@
    "box": "item",
    "off": 336776,
    "jp": "アクセルチャージ",
-   "en": "",
+   "en": "Accel Charge",
    "layout": [
     [
      0,
@@ -13627,7 +13627,7 @@
    "box": "item",
    "off": 336836,
    "jp": "オーバーロード",
-   "en": "",
+   "en": "Overlord",
    "layout": [
     [
      0,
@@ -13642,7 +13642,7 @@
    "box": "item",
    "off": 336896,
    "jp": "癒しの歌",
-   "en": "",
+   "en": "Song of Healing",
    "layout": [
     [
      0,
@@ -13657,7 +13657,7 @@
    "box": "item",
    "off": 336956,
    "jp": "喜びの歌",
-   "en": "",
+   "en": "Song of Joy",
    "layout": [
     [
      0,
@@ -13672,7 +13672,7 @@
    "box": "item",
    "off": 337016,
    "jp": "神々の歌",
-   "en": "",
+   "en": "Song of the Gods",
    "layout": [
     [
      0,
@@ -13687,7 +13687,7 @@
    "box": "item",
    "off": 337076,
    "jp": "タキオンボルト",
-   "en": "",
+   "en": "Tachyon Bolt",
    "layout": [
     [
      0,
@@ -13702,7 +13702,7 @@
    "box": "item",
    "off": 337136,
    "jp": "アローストーム",
-   "en": "",
+   "en": "Arrow Storm",
    "layout": [
     [
      0,
@@ -13717,7 +13717,7 @@
    "box": "item",
    "off": 337196,
    "jp": "メテオフォール",
-   "en": "",
+   "en": "Meteor Fall",
    "layout": [
     [
      0,
@@ -13732,7 +13732,7 @@
    "box": "item",
    "off": 337256,
    "jp": "アサルトラッシュ",
-   "en": "",
+   "en": "Assault Rush",
    "layout": [
     [
      0,
@@ -13747,7 +13747,7 @@
    "box": "item",
    "off": 337316,
    "jp": "ヴォルテクス",
-   "en": "",
+   "en": "Vortex",
    "layout": [
     [
      0,
@@ -13762,7 +13762,7 @@
    "box": "item",
    "off": 337376,
    "jp": "ヴォーパルバレィ",
-   "en": "",
+   "en": "Vorpal Volley",
    "layout": [
     [
      0,
@@ -13777,7 +13777,7 @@
    "box": "item",
    "off": 337436,
    "jp": "使徒召喚",
-   "en": "",
+   "en": "Summon Apostle",
    "layout": [
     [
      0,
@@ -13792,7 +13792,7 @@
    "box": "item",
    "off": 337496,
    "jp": "魔獣召喚",
-   "en": "",
+   "en": "Summon Beast",
    "layout": [
     [
      0,
@@ -13807,7 +13807,7 @@
    "box": "item",
    "off": 337556,
    "jp": "大使徒召喚",
-   "en": "",
+   "en": "Summon Archangel",
    "layout": [
     [
      0,
@@ -13822,7 +13822,7 @@
    "box": "item",
    "off": 337616,
    "jp": "スパイラルランス",
-   "en": "",
+   "en": "Spiral Lance",
    "layout": [
     [
      0,
@@ -13837,7 +13837,7 @@
    "box": "item",
    "off": 337676,
    "jp": "ヴォルケイノ",
-   "en": "",
+   "en": "Volcano",
    "layout": [
     [
      0,
@@ -13852,7 +13852,7 @@
    "box": "item",
    "off": 337736,
    "jp": "ジャッジメント",
-   "en": "",
+   "en": "Judgment",
    "layout": [
     [
      0,
@@ -13867,7 +13867,7 @@
    "box": "item",
    "off": 337796,
    "jp": "デスブリンガー",
-   "en": "",
+   "en": "Death Bringer",
    "layout": [
     [
      0,
@@ -13882,7 +13882,7 @@
    "box": "item",
    "off": 337856,
    "jp": "レイジペルト",
-   "en": "",
+   "en": "Rage Pelt",
    "layout": [
     [
      0,
@@ -13897,7 +13897,7 @@
    "box": "item",
    "off": 337916,
    "jp": "ラストシュート",
-   "en": "",
+   "en": "Last Shot",
    "layout": [
     [
      0,
@@ -13912,7 +13912,7 @@
    "box": "item",
    "off": 337976,
    "jp": "エナジーショット",
-   "en": "",
+   "en": "Energy Shot",
    "layout": [
     [
      0,
@@ -13927,7 +13927,7 @@
    "box": "item",
    "off": 338036,
    "jp": "グラビトン",
-   "en": "",
+   "en": "Graviton",
    "layout": [
     [
      0,
@@ -13942,7 +13942,7 @@
    "box": "item",
    "off": 338096,
    "jp": "アイスブリット",
-   "en": "",
+   "en": "Ice Bullet",
    "layout": [
     [
      0,
@@ -13957,7 +13957,7 @@
    "box": "item",
    "off": 338156,
    "jp": "ファイアボール",
-   "en": "",
+   "en": "Fireball",
    "layout": [
     [
      0,
@@ -13972,7 +13972,7 @@
    "box": "item",
    "off": 338216,
    "jp": "サイクロン",
-   "en": "",
+   "en": "Cyclone",
    "layout": [
     [
      0,
@@ -13987,7 +13987,7 @@
    "box": "item",
    "off": 338276,
    "jp": "ナイトシェード",
-   "en": "",
+   "en": "Nightshade",
    "layout": [
     [
      0,
@@ -14002,7 +14002,7 @@
    "box": "item",
    "off": 338336,
    "jp": "ハーロー",
-   "en": "",
+   "en": "Halo",
    "layout": [
     [
      0,
@@ -14017,7 +14017,7 @@
    "box": "item",
    "off": 338396,
    "jp": "バイパークロイツ",
-   "en": "",
+   "en": "Viper Kreuz",
    "layout": [
     [
      0,
@@ -14032,7 +14032,7 @@
    "box": "item",
    "off": 338456,
    "jp": "シャインブライト",
-   "en": "",
+   "en": "Shine Bright",
    "layout": [
     [
      0,
@@ -14047,7 +14047,7 @@
    "box": "item",
    "off": 338516,
    "jp": "ナパームブレス",
-   "en": "",
+   "en": "Napalm Breath",
    "layout": [
     [
      0,
@@ -14062,7 +14062,7 @@
    "box": "item",
    "off": 338576,
    "jp": "メイルシュトロム",
-   "en": "",
+   "en": "Maelstrom",
    "layout": [
     [
      0,
@@ -14077,7 +14077,7 @@
    "box": "item",
    "off": 338636,
    "jp": "ダークサンダー",
-   "en": "",
+   "en": "Dark Thunder",
    "layout": [
     [
      0,
@@ -14092,7 +14092,7 @@
    "box": "item",
    "off": 338696,
    "jp": "ストライクボルト",
-   "en": "",
+   "en": "Strike Bolt",
    "layout": [
     [
      0,
@@ -14107,7 +14107,7 @@
    "box": "item",
    "off": 338756,
    "jp": "リーンフォース",
-   "en": "",
+   "en": "Reinforce",
    "layout": [
     [
      0,
@@ -14122,7 +14122,7 @@
    "box": "item",
    "off": 338816,
    "jp": "サモンドラゴン",
-   "en": "",
+   "en": "Summon Dragon",
    "layout": [
     [
      0,
@@ -14137,7 +14137,7 @@
    "box": "item",
    "off": 338876,
    "jp": "ホーリーソード",
-   "en": "",
+   "en": "Holy Sword",
    "layout": [
     [
      0,
@@ -14152,7 +14152,7 @@
    "box": "item",
    "off": 338936,
    "jp": "パニッシュメント",
-   "en": "",
+   "en": "Punishment",
    "layout": [
     [
      0,
@@ -14167,7 +14167,7 @@
    "box": "item",
    "off": 338996,
    "jp": "サンダーレイン",
-   "en": "",
+   "en": "Thunder Rain",
    "layout": [
     [
      0,
@@ -14182,7 +14182,7 @@
    "box": "item",
    "off": 339056,
    "jp": "ジェノサイドレイ",
-   "en": "",
+   "en": "Genocide Ray",
    "layout": [
     [
      0,
@@ -14197,7 +14197,7 @@
    "box": "item",
    "off": 339116,
    "jp": "マインドプラスト",
-   "en": "",
+   "en": "Mind Blast",
    "layout": [
     [
      0,
@@ -14212,7 +14212,7 @@
    "box": "item",
    "off": 339176,
    "jp": "ソウルドレイン",
-   "en": "",
+   "en": "Soul Drain",
    "layout": [
     [
      0,
@@ -14227,7 +14227,7 @@
    "box": "item",
    "off": 339236,
    "jp": "スパイラルランス",
-   "en": "",
+   "en": "Spiral Lance",
    "layout": [
     [
      0,
@@ -14242,7 +14242,7 @@
    "box": "item",
    "off": 339296,
    "jp": "マーベラスヒット",
-   "en": "",
+   "en": "Marvelous Hit",
    "layout": [
     [
      0,
@@ -14257,7 +14257,7 @@
    "box": "item",
    "off": 339356,
    "jp": "神雷",
-   "en": "",
+   "en": "Divine Thunder",
    "layout": [
     [
      0,
@@ -14272,7 +14272,7 @@
    "box": "item",
    "off": 339416,
    "jp": "サンクチュアリ",
-   "en": "",
+   "en": "Sanctuary",
    "layout": [
     [
      0,
@@ -14287,7 +14287,7 @@
    "box": "item",
    "off": 339476,
    "jp": "クランブルカノン",
-   "en": "",
+   "en": "Crumble Cannon",
    "layout": [
     [
      0,
@@ -14302,7 +14302,7 @@
    "box": "item",
    "off": 339536,
    "jp": "第五元素の雨",
-   "en": "",
+   "en": "Aether Rain",
    "layout": [
     [
      0,
@@ -14317,7 +14317,7 @@
    "box": "item",
    "off": 339596,
    "jp": "タイムインパクト",
-   "en": "",
+   "en": "Time Impact",
    "layout": [
     [
      0,
@@ -14332,7 +14332,7 @@
    "box": "item",
    "off": 339656,
    "jp": "メンタルリペア",
-   "en": "",
+   "en": "Mental Repair",
    "layout": [
     [
      0,
@@ -14347,7 +14347,7 @@
    "box": "item",
    "off": 339716,
    "jp": "ヒール",
-   "en": "",
+   "en": "Heal",
    "layout": [
     [
      0,
@@ -14362,7 +14362,7 @@
    "box": "item",
    "off": 339776,
    "jp": "ヒールエクセル",
-   "en": "",
+   "en": "Heal Excel",
    "layout": [
     [
      0,
@@ -14377,7 +14377,7 @@
    "box": "item",
    "off": 339836,
    "jp": "ＭＡＸヒール",
-   "en": "",
+   "en": "MAX Heal",
    "layout": [
     [
      0,
@@ -14392,7 +14392,7 @@
    "box": "item",
    "off": 339896,
    "jp": "キュアー",
-   "en": "",
+   "en": "Cure",
    "layout": [
     [
      0,
@@ -14407,7 +14407,7 @@
    "box": "item",
    "off": 339956,
    "jp": "キュアーエクセル",
-   "en": "",
+   "en": "Cure Excel",
    "layout": [
     [
      0,
@@ -14422,7 +14422,7 @@
    "box": "item",
    "off": 340016,
    "jp": "ＭＡＸキュアー",
-   "en": "",
+   "en": "MAX Cure",
    "layout": [
     [
      0,
@@ -14437,7 +14437,7 @@
    "box": "item",
    "off": 340076,
    "jp": "ホーリーソルト",
-   "en": "",
+   "en": "Holy Salt",
    "layout": [
     [
      0,
@@ -14452,7 +14452,7 @@
    "box": "item",
    "off": 340136,
    "jp": "ホーリーアッシュ",
-   "en": "",
+   "en": "Holy Ash",
    "layout": [
     [
      0,
@@ -14467,7 +14467,7 @@
    "box": "item",
    "off": 340196,
    "jp": "エレクサ",
-   "en": "",
+   "en": "Elixir",
    "layout": [
     [
      0,
@@ -14482,7 +14482,7 @@
    "box": "item",
    "off": 340256,
    "jp": "リサレクト",
-   "en": "",
+   "en": "Resurrect",
    "layout": [
     [
      0,
@@ -14497,7 +14497,7 @@
    "box": "item",
    "off": 340316,
    "jp": "リヴァイヴ",
-   "en": "",
+   "en": "Revive",
    "layout": [
     [
      0,
@@ -14512,7 +14512,7 @@
    "box": "item",
    "off": 340376,
    "jp": "アルカナ",
-   "en": "",
+   "en": "Arcana",
    "layout": [
     [
      0,
@@ -14527,7 +14527,7 @@
    "box": "item",
    "off": 340436,
    "jp": "モーニングコール",
-   "en": "",
+   "en": "Morning Call",
    "layout": [
     [
      0,
@@ -14542,7 +14542,7 @@
    "box": "item",
    "off": 340496,
    "jp": "アンチドーテ",
-   "en": "",
+   "en": "Antidote",
    "layout": [
     [
      0,
@@ -14557,7 +14557,7 @@
    "box": "item",
    "off": 340556,
    "jp": "スタビライザ",
-   "en": "",
+   "en": "Stabilizer",
    "layout": [
     [
      0,
@@ -14572,7 +14572,7 @@
    "box": "item",
    "off": 340616,
    "jp": "エクスペリエンス",
-   "en": "",
+   "en": "Experience",
    "layout": [
     [
      0,
@@ -14587,7 +14587,7 @@
    "box": "item",
    "off": 340676,
    "jp": "クイックステップ",
-   "en": "",
+   "en": "Quickstep",
    "layout": [
     [
      0,
@@ -14602,7 +14602,7 @@
    "box": "item",
    "off": 340736,
    "jp": "ゴルドブーリオン",
-   "en": "",
+   "en": "Gold Bullion",
    "layout": [
     [
      0,
@@ -14617,7 +14617,7 @@
    "box": "menu",
    "off": 442228,
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "layout": [
     [
      0,
@@ -14632,7 +14632,7 @@
    "box": "menu",
    "off": 442264,
    "jp": "＋%d",
-   "en": "",
+   "en": "+%d",
    "layout": [
     [
      0,
@@ -14647,7 +14647,7 @@
    "box": "menu",
    "off": 442272,
    "jp": "－%d",
-   "en": "",
+   "en": "-%d",
    "layout": [
     [
      0,
@@ -14662,7 +14662,7 @@
    "box": "menu",
    "off": 442280,
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "layout": [
     [
      0,
@@ -14677,7 +14677,7 @@
    "box": "menu",
    "off": 442292,
    "jp": "%s×%d",
-   "en": "",
+   "en": "%sx%d",
    "layout": [
     [
      0,
@@ -14692,7 +14692,7 @@
    "box": "menu",
    "off": 442376,
    "jp": "ＯＮ",
-   "en": "",
+   "en": "On",
    "layout": [
     [
      0,
@@ -14707,7 +14707,7 @@
    "box": "menu",
    "off": 442384,
    "jp": "ＯＦＦ",
-   "en": "",
+   "en": "Off",
    "layout": [
     [
      0,
@@ -14722,7 +14722,7 @@
    "box": "menu",
    "off": 442392,
    "jp": "総攻撃",
-   "en": "",
+   "en": "All-Out Attack",
    "layout": [
     [
      0,
@@ -14737,7 +14737,7 @@
    "box": "menu",
    "off": 442400,
    "jp": "撤退",
-   "en": "",
+   "en": "Retreat",
    "layout": [
     [
      0,
@@ -14752,7 +14752,7 @@
    "box": "menu",
    "off": 442408,
    "jp": "戻る",
-   "en": "",
+   "en": "Back",
    "layout": [
     [
      0,
@@ -14767,7 +14767,7 @@
    "box": "menu",
    "off": 442448,
    "jp": "闇",
-   "en": "",
+   "en": "Dark",
    "layout": [
     [
      0,
@@ -14782,7 +14782,7 @@
    "box": "menu",
    "off": 442452,
    "jp": "光",
-   "en": "",
+   "en": "Light",
    "layout": [
     [
      0,
@@ -14797,7 +14797,7 @@
    "box": "menu",
    "off": 442456,
    "jp": "風",
-   "en": "",
+   "en": "Wind",
    "layout": [
     [
      0,
@@ -14812,7 +14812,7 @@
    "box": "menu",
    "off": 442460,
    "jp": "火",
-   "en": "",
+   "en": "Fire",
    "layout": [
     [
      0,
@@ -14827,7 +14827,7 @@
    "box": "menu",
    "off": 442464,
    "jp": "水",
-   "en": "",
+   "en": "Water",
    "layout": [
     [
      0,
@@ -14842,7 +14842,7 @@
    "box": "menu",
    "off": 442468,
    "jp": "地",
-   "en": "",
+   "en": "Earth",
    "layout": [
     [
      0,
@@ -14857,7 +14857,7 @@
    "box": "menu",
    "off": 442472,
    "jp": "無",
-   "en": "",
+   "en": "None",
    "layout": [
     [
      0,
@@ -14872,7 +14872,7 @@
    "box": "menu",
    "off": 442484,
    "jp": "【%s】",
-   "en": "",
+   "en": "[%s]",
    "layout": [
     [
      0,
@@ -14887,7 +14887,7 @@
    "box": "charname",
    "off": 442512,
    "jp": "神殿",
-   "en": "",
+   "en": "Temple",
    "layout": [
     [
      0,
@@ -14902,7 +14902,7 @@
    "box": "charname",
    "off": 442524,
    "jp": "チロル",
-   "en": "",
+   "en": "Tirol",
    "layout": [
     [
      0,
@@ -14917,7 +14917,7 @@
    "box": "charname",
    "off": 442532,
    "jp": "ルル",
-   "en": "",
+   "en": "Lulu",
    "layout": [
     [
      0,
@@ -14932,7 +14932,7 @@
    "box": "charname",
    "off": 442540,
    "jp": "パティ",
-   "en": "",
+   "en": "Patty",
    "layout": [
     [
      0,
@@ -14947,7 +14947,7 @@
    "box": "charname",
    "off": 442548,
    "jp": "セシル",
-   "en": "",
+   "en": "Cecile",
    "layout": [
     [
      0,

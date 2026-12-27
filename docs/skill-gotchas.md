@@ -11,3 +11,10 @@ One line each: the reference file it belongs in, then the fact.
 - references/platform-ps1.md: when widening the Shift-JIS lead-byte range, patch the measure loop too. BATTLE hung on its first confirmation because an unrecognised lead advanced the width scanner by zero bytes.
 - references/platform-ps1.md: PCSX with 8Megs puts the stack at 0x807ffxxx. Masking a stack pointer to 2 MB in a Lua trace read the wrong memory.
 - references/platform-ps1.md: on Windows, Unicorn mem_map triggers pytest's fault handler even when emulation succeeds. Running the hook test in a checked child process avoids the false crash report.
+- references/graphics.md §Survey: a TIM marked 16bpp can hold 4bpp 16x16 tiles with one 16-colour palette each; its "palette" block is then the palettes. Found by drawing tile n with row n of that block (docs/re/graphics.md here).
+- references/graphics.md §Edit: text in a movie that only fades needs no inpainting: add weight * (new card - old card) to each frame, with the weight measured from the letters' edges.
+- references/platform-ps1.md: STR bitstream version 3 codes each block's DC as a difference from the last block of the same component, so after changing one block assemble the whole frame again; the AC bits of the other blocks can be copied. `tools/mdec.py` here does it.
+- scripts/emu.py: `--state-in` with a warp savestate gave a black screen; warping with a script works.
+- scripts/qa_gate.py verdict: a story chapter goes stale after any text fix, so apply a round's Minor findings together with the Important ones and re-review once.
+- assets/batches.py: `chapters` reads any `## heading` with a `scripts:` line; `FILE@57-62` picks scene numbers, which keeps a chapter small enough for one reviewer.
+- hooks/guard_bash.py: a Python heredoc is refused as soon as it holds a write to a file or an escape; write scratch scripts with the Write tool from the start.

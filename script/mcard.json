@@ -6,7 +6,7 @@
    "box": "mctitle",
    "off": 2096,
    "jp": "ルナ・ウイング　時を越えた聖戦",
-   "en": "",
+   "en": "LUNAR WING",
    "layout": [
     [
      0,
@@ -21,7 +21,7 @@
    "box": "mcard",
    "off": 2360,
    "jp": "メモリーカード",
-   "en": "",
+   "en": "Memory Card",
    "layout": [
     [
      0,
@@ -36,7 +36,7 @@
    "box": "mcard",
    "off": 2376,
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "layout": [
     [
      0,
@@ -51,7 +51,7 @@
    "box": "mcard",
    "off": 2384,
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "layout": [
     [
      0,
@@ -66,7 +66,7 @@
    "box": "mcard",
    "off": 2392,
    "jp": "メモリーカード差込口１",
-   "en": "",
+   "en": "Memory Card Slot 1",
    "layout": [
     [
      0,
@@ -81,7 +81,7 @@
    "box": "mcard",
    "off": 2416,
    "jp": "メモリーカード差込口２",
-   "en": "",
+   "en": "Memory Card Slot 2",
    "layout": [
     [
      0,
@@ -96,7 +96,7 @@
    "box": "mcard",
    "off": 2440,
    "jp": "%1差込口２",
-   "en": "",
+   "en": "%1 Slot 2",
    "layout": [
     [
      0,
@@ -111,7 +111,7 @@
    "box": "mcard",
    "off": 2452,
    "jp": "%1差込口１",
-   "en": "",
+   "en": "%1 Slot 1",
    "layout": [
     [
      0,
@@ -126,7 +126,7 @@
    "box": "mcard",
    "off": 2464,
    "jp": "セーブ中です。",
-   "en": "",
+   "en": "Saving...",
    "layout": [
     [
      0,
@@ -141,7 +141,7 @@
    "box": "mcard",
    "off": 2480,
    "jp": "%1を抜かないで下さい",
-   "en": "",
+   "en": "Don't remove the %1",
    "layout": [
     [
      0,
@@ -156,7 +156,7 @@
    "box": "mcard",
    "off": 2504,
    "jp": "。",
-   "en": "",
+   "en": ".",
    "layout": [
     [
      0,
@@ -171,7 +171,7 @@
    "box": "mcard",
    "off": 2532,
    "jp": "%1チェック中です。",
-   "en": "",
+   "en": "Checking the %1...",
    "layout": [
     [
      0,
@@ -186,7 +186,7 @@
    "box": "mcard",
    "off": 2552,
    "jp": "%1を抜き差し",
-   "en": "",
+   "en": "Don't touch the %1",
    "layout": [
     [
      0,
@@ -201,7 +201,7 @@
    "box": "mcard",
    "off": 2568,
    "jp": "しないでください。",
-   "en": "",
+   "en": "until this is done.",
    "layout": [
     [
      0,
@@ -216,7 +216,7 @@
    "box": "mcard",
    "off": 2592,
    "jp": "%sに",
-   "en": "",
+   "en": "%s:",
    "layout": [
     [
      0,
@@ -231,7 +231,7 @@
    "box": "mcard",
    "off": 2600,
    "jp": "%1が差されていません",
-   "en": "",
+   "en": "No %1 is inserted.",
    "layout": [
     [
      0,
@@ -246,7 +246,7 @@
    "box": "mcard",
    "off": 2624,
    "jp": "%sの",
-   "en": "",
+   "en": "%s:",
    "layout": [
     [
      0,
@@ -261,7 +261,7 @@
    "box": "mcard",
    "off": 2632,
    "jp": "%1が抜かれました。",
-   "en": "",
+   "en": "The %1 was removed.",
    "layout": [
     [
      0,
@@ -276,7 +276,7 @@
    "box": "mcard",
    "off": 2656,
    "jp": "%1にセーブしますか？",
-   "en": "",
+   "en": "Save to the %1?",
    "layout": [
     [
      0,
@@ -291,7 +291,7 @@
    "box": "mcard",
    "off": 2680,
    "jp": "このデータに上書き",
-   "en": "",
+   "en": "Overwrite this data with",
    "layout": [
     [
      0,
@@ -306,7 +306,7 @@
    "box": "mcard",
    "off": 2700,
    "jp": " してよろしいですか？",
-   "en": "",
+   "en": " your new save?",
    "layout": [
     [
      0,
@@ -321,7 +321,7 @@
    "box": "mcard",
    "off": 2724,
    "jp": "%1には",
-   "en": "",
+   "en": "The %1",
    "layout": [
     [
      0,
@@ -336,7 +336,7 @@
    "box": "mcard",
    "off": 2732,
    "jp": "空きブロックが不足しています。",
-   "en": "",
+   "en": "doesn't have enough free blocks.",
    "layout": [
     [
      0,
@@ -351,7 +351,7 @@
    "box": "mcard",
    "off": 2764,
    "jp": "空きブロックが有りません。",
-   "en": "",
+   "en": "has no free blocks.",
    "layout": [
     [
      0,
@@ -366,7 +366,7 @@
    "box": "mcard",
    "off": 2792,
    "jp": "%1は未初期化です。",
-   "en": "",
+   "en": "The %1 isn't formatted.",
    "layout": [
     [
      0,
@@ -381,7 +381,7 @@
    "box": "mcard",
    "off": 2812,
    "jp": "初期化しますか？",
-   "en": "",
+   "en": "Format it now?",
    "layout": [
     [
      0,
@@ -396,7 +396,7 @@
    "box": "mcard",
    "off": 2832,
    "jp": "%1を初期化します。",
-   "en": "",
+   "en": "Formatting the %1.",
    "layout": [
     [
      0,
@@ -411,7 +411,7 @@
    "box": "mcard",
    "off": 2852,
    "jp": "初期化に失敗しました。",
-   "en": "",
+   "en": "Formatting failed.",
    "layout": [
     [
      0,
@@ -426,7 +426,7 @@
    "box": "mcard",
    "off": 2876,
    "jp": "%1が認識できません。",
-   "en": "",
+   "en": "Can't recognize the %1.",
    "layout": [
     [
      0,
@@ -441,7 +441,7 @@
    "box": "mcard",
    "off": 2900,
    "jp": "セーブに失敗しました。",
-   "en": "",
+   "en": "Save failed.",
    "layout": [
     [
      0,
@@ -456,7 +456,7 @@
    "box": "mcard",
    "off": 2924,
    "jp": "セーブが無事終了しました。",
-   "en": "",
+   "en": "Saved successfully.",
    "layout": [
     [
      0,
@@ -471,7 +471,7 @@
    "box": "mcard",
    "off": 3404,
    "jp": "ロード中です。",
-   "en": "",
+   "en": "Loading...",
    "layout": [
     [
      0,
@@ -486,7 +486,7 @@
    "box": "mcard",
    "off": 3420,
    "jp": "%1から",
-   "en": "",
+   "en": "Read the %1",
    "layout": [
     [
      0,
@@ -501,7 +501,7 @@
    "box": "mcard",
    "off": 3428,
    "jp": "ロードしますか？",
-   "en": "",
+   "en": "and load this data?",
    "layout": [
     [
      0,
@@ -516,7 +516,7 @@
    "box": "mcard",
    "off": 3448,
    "jp": "セーブデータが有りません。",
-   "en": "",
+   "en": "There is no save data.",
    "layout": [
     [
      0,
@@ -531,7 +531,7 @@
    "box": "mcard",
    "off": 3476,
    "jp": "ロードに失敗しました。",
-   "en": "",
+   "en": "Load failed.",
    "layout": [
     [
      0,
@@ -546,7 +546,7 @@
    "box": "mcard",
    "off": 3500,
    "jp": "このセーブデータは壊れています。",
-   "en": "",
+   "en": "This save data is corrupted.",
    "layout": [
     [
      0,

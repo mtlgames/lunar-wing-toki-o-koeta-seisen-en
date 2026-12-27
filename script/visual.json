@@ -6,7 +6,7 @@
    "box": "dlg",
    "off": 2584,
    "jp": "リーダー、目的地に着きました\nよー。リーダー？",
-   "en": "",
+   "en": "Leader, we've arriiived at our destination! Leader?",
    "cap": 98,
    "k": true,
    "layout": [
@@ -30,7 +30,7 @@
    "box": "place",
    "off": 2684,
    "jp": "操舵室",
-   "en": "",
+   "en": "Bridge",
    "cap": 8,
    "prefix": "#L"
   },
@@ -39,7 +39,7 @@
    "box": "name",
    "off": 2696,
    "jp": "ネリー",
-   "en": "",
+   "en": "Nelly",
    "cap": 8,
    "prefix": "#N"
   },
@@ -48,7 +48,7 @@
    "box": "affection",
    "off": 7172,
    "jp": "シルファーナの恋愛感情が",
-   "en": "",
+   "en": "Silfana's affection:",
    "cap": 32,
    "layout": [
     [
@@ -63,7 +63,7 @@
    "box": "affection",
    "off": 7208,
    "jp": "セシルの恋愛感情が",
-   "en": "",
+   "en": "Cecile's affection:",
    "cap": 32,
    "layout": [
     [
@@ -78,7 +78,7 @@
    "box": "affection",
    "off": 7244,
    "jp": "パティの恋愛感情が",
-   "en": "",
+   "en": "Patty's affection:",
    "cap": 32,
    "layout": [
     [
@@ -93,7 +93,7 @@
    "box": "affection",
    "off": 7280,
    "jp": "ルルの恋愛感情が",
-   "en": "",
+   "en": "Lulu's affection:",
    "cap": 32,
    "layout": [
     [
@@ -108,7 +108,7 @@
    "box": "affection",
    "off": 7316,
    "jp": "アリシアの恋愛感情が",
-   "en": "",
+   "en": "Alicia's affection:",
    "cap": 32,
    "layout": [
     [
@@ -123,7 +123,7 @@
    "box": "affection",
    "off": 7352,
    "jp": "チロルの恋愛感情が",
-   "en": "",
+   "en": "Tirol's affection:",
    "cap": 32,
    "layout": [
     [
@@ -138,7 +138,7 @@
    "box": "affection",
    "off": 7388,
    "jp": "特に印象は変わらないようだ。",
-   "en": "",
+   "en": "Her impression of you doesn't seem to have changed.",
    "cap": 96,
    "layout": [
     [
@@ -161,7 +161,7 @@
    "box": "affection",
    "off": 7524,
    "jp": "アップした。",
-   "en": "",
+   "en": "It went up.",
    "cap": 32,
    "layout": [
     [
@@ -176,7 +176,7 @@
    "box": "affection",
    "off": 7560,
    "jp": "ダウンした。",
-   "en": "",
+   "en": "It went down.",
    "cap": 32,
    "layout": [
     [
@@ -191,7 +191,7 @@
    "box": "speaker_match",
    "off": 7596,
    "jp": "レシオン",
-   "en": "",
+   "en": "Resion",
    "layout": [
     [
      0,
@@ -207,7 +207,7 @@
    "box": "speaker_match",
    "off": 7608,
    "jp": "シルファーナ",
-   "en": "",
+   "en": "Silfana",
    "layout": [
     [
      0,
@@ -223,7 +223,7 @@
    "box": "speaker_match",
    "off": 7624,
    "jp": "アリシア",
-   "en": "",
+   "en": "Alicia",
    "layout": [
     [
      0,
@@ -239,7 +239,7 @@
    "box": "speaker_match",
    "off": 7636,
    "jp": "ヒースクリフ",
-   "en": "",
+   "en": "Heathcliff",
    "layout": [
     [
      0,
@@ -255,7 +255,7 @@
    "box": "speaker_match",
    "off": 187996,
    "jp": "セシル",
-   "en": "",
+   "en": "Cecile",
    "layout": [
     [
      0,
@@ -271,7 +271,7 @@
    "box": "speaker_match",
    "off": 188004,
    "jp": "パティ",
-   "en": "",
+   "en": "Patty",
    "layout": [
     [
      0,
@@ -287,7 +287,7 @@
    "box": "speaker_match",
    "off": 188012,
    "jp": "ルル",
-   "en": "",
+   "en": "Lulu",
    "layout": [
     [
      0,
@@ -303,7 +303,7 @@
    "box": "speaker_match",
    "off": 188020,
    "jp": "ルルル",
-   "en": "",
+   "en": "Lululu",
    "layout": [
     [
      0,
@@ -319,7 +319,7 @@
    "box": "speaker_match",
    "off": 188028,
    "jp": "チロル",
-   "en": "",
+   "en": "Tirol",
    "layout": [
     [
      0,
@@ -335,7 +335,7 @@
    "box": "speaker_match",
    "off": 188036,
    "jp": "ネリー",
-   "en": "",
+   "en": "Nelly",
    "layout": [
     [
      0,

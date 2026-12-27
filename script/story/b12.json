@@ -8,7 +8,7 @@
    "scene": "#SI_SE01",
    "speaker": "レシオン",
    "jp": "よおセシル。さっきネリーと盛り\n上がってたけど、一体何の話題だっ\nたんだ？",
-   "en": "",
+   "en": "Hey, Cecile. You and Nelly were chatting up a storm earlier. What were you talking about?",
    "layout": [
     [
      1,
@@ -33,7 +33,7 @@
    "scene": "#SI_SE01",
    "speaker": "セシル",
    "jp": "ああ、あれね。あたしの哲学を\n力説してたの。",
-   "en": "",
+   "en": "Oh, that? I was preaching my philosophy to her.",
    "layout": [
     [
      1,
@@ -58,7 +58,7 @@
    "scene": "#SI_SE01",
    "speaker": "セシル",
    "jp": "男と女は完全に同じ年齢なことが\n理想的カップルの条件だって。あな\nたは、どう思う？",
-   "en": "",
+   "en": "For the ideal couple, the man and the woman have to be exactly the same age. What do you think?",
    "layout": [
     [
      1,
@@ -83,7 +83,7 @@
    "scene": "#SI_SE01",
    "speaker": null,
    "jp": "年上\n同じ年齢\n年下",
-   "en": "",
+   "en": "Someone older\\nSomeone my age\\nSomeone younger",
    "layout": [
     [
      4,
@@ -107,7 +107,7 @@
    "scene": "#SI_SE01",
    "speaker": "セシル",
    "jp": "ああ、なるほどね。あなた、マザ\nコンの気があるってことか。",
-   "en": "",
+   "en": "Ah, now I get it. So you've got a bit of a mama's boy in you.",
    "layout": [
     [
      1,
@@ -132,7 +132,7 @@
    "scene": "#SI_SE01",
    "speaker": "セシル",
    "jp": "え？　そうか、あなたもそう思っ\nてたんだ。そうよね。",
-   "en": "",
+   "en": "Huh? Oh, so you think so too. Of course you do.",
    "layout": [
     [
      1,
@@ -157,7 +157,7 @@
    "scene": "#SI_SE01",
    "speaker": "セシル",
    "jp": "やっぱり同じ年に生まれるって、\nそれも何かの運命だって思わない？",
-   "en": "",
+   "en": "I mean, being born in the same year... Doesn't that feel like some kind of fate?",
    "layout": [
     [
      1,
@@ -182,7 +182,7 @@
    "scene": "#SI_SE01",
    "speaker": "セシル",
    "jp": "え？　そうなの。あなたってむし\nろマザコンのほうだって思ってたん\nだけど……そうなんだ。",
-   "en": "",
+   "en": "Huh? Really? And here I had you pegged as more of a mama's boy... Well, what do you know.",
    "layout": [
     [
      1,
@@ -207,7 +207,7 @@
    "scene": "#SI_SE02",
    "speaker": "レシオン",
    "jp": "よお、セシルか。聞いたぞ、この\n前結婚したお前の従姉妹、もう離婚\nしたんだって？",
-   "en": "",
+   "en": "Hey, Cecile. I heard about your cousin. She just got married, and she's divorced already?",
    "layout": [
     [
      1,
@@ -232,7 +232,7 @@
    "scene": "#SI_SE02",
    "speaker": "セシル",
    "jp": "あ、そうなのよー。",
-   "en": "",
+   "en": "Oh, yeah, she sure is.",
    "layout": [
     [
      1,
@@ -257,7 +257,7 @@
    "scene": "#SI_SE02",
    "speaker": "セシル",
    "jp": "私の従姉妹も、私とおんなじで\n明るい方なんだけど、相手の性格\nと合わなかったんだって。",
-   "en": "",
+   "en": "My cousin's cheerful like me, but she says their personalities just didn't mesh.",
    "layout": [
     [
      1,
@@ -282,7 +282,7 @@
    "scene": "#SI_SE02",
    "speaker": "セシル",
    "jp": "あ、所でさ、あなたはどういう\n性格の人だと付き合いやすい？",
-   "en": "",
+   "en": "Oh, by the way, what kind of personality do you find easy to be with?",
    "layout": [
     [
      1,
@@ -307,7 +307,7 @@
    "scene": "#SI_SE02",
    "speaker": null,
    "jp": "おとなしい人\n明るい人\n利発な人",
-   "en": "",
+   "en": "Someone quiet\\nSomeone cheerful\\nSomeone clever",
    "layout": [
     [
      2,
@@ -331,7 +331,7 @@
    "scene": "#SI_SE02",
    "speaker": "セシル",
    "jp": "あ、実はそうかもね。女の子の\n好みもそうなんじゃない？　しっ\nとりしたお嬢様タイプでしょ。",
-   "en": "",
+   "en": "Yeah, that might be you. Same with your taste in girls, huh? The graceful, ladylike type.",
    "layout": [
     [
      1,
@@ -356,7 +356,7 @@
    "scene": "#SI_SE02",
    "speaker": "セシル",
    "jp": "あ、そうなんだ。そうよね、何だ\nかんだ言ってあたしと長く続いてる\nんだもんね。そっかー。",
-   "en": "",
+   "en": "Oh, really? Well, you and I have lasted this long, haven't we? I see...",
    "layout": [
     [
      1,
@@ -381,7 +381,7 @@
    "scene": "#SI_SE02",
    "speaker": "セシル",
    "jp": "へーそうなんだ。そうよね、頭の\nいい人だと何かと気がついてくれる\nもんね。",
-   "en": "",
+   "en": "Huh, really? I guess so. Someone smart would pick up on all sorts of things for you.",
    "layout": [
     [
      1,
@@ -406,7 +406,7 @@
    "scene": "#SI_SE03",
    "speaker": "レシオン",
    "jp": "さっきネリーと盛り上がってたけ\nど、一体何の話題だったんだ？",
-   "en": "",
+   "en": "You and Nelly were chatting up a storm earlier. What were you talking about?",
    "layout": [
     [
      1,
@@ -431,7 +431,7 @@
    "scene": "#SI_SE03",
    "speaker": "セシル",
    "jp": "聞いてよ、なんとネリーまで『ケ\nテュスの歌』読んだんですって。",
-   "en": "",
+   "en": "Listen to this! Even Nelly's gone and read 'The Song of Kethys'!",
    "layout": [
     [
      1,
@@ -456,7 +456,7 @@
    "scene": "#SI_SE03",
    "speaker": "レシオン",
    "jp": "へー。あいつもいっぱしに俗物な\nんだな。『賢者』が恋愛小説ねー。",
-   "en": "",
+   "en": "Huh. So she's got lowbrow tastes like anybody else. A 'Sage' reading romance novels...",
    "layout": [
     [
      1,
@@ -481,7 +481,7 @@
    "scene": "#SI_SE03",
    "speaker": "セシル",
    "jp": "しかも、あんな、メロメロのよろ\nめき小説をよ。",
-   "en": "",
+   "en": "And that sappy novel about an affair, of all things!",
    "layout": [
     [
      1,
@@ -506,7 +506,7 @@
    "scene": "#SI_SE03",
    "speaker": "セシル",
    "jp": "あたし、ああいう一目惚れって、\n絶対当てにならないと思うんだけど\nさ。どう思う？",
-   "en": "",
+   "en": "You know, I don't trust that love-at-first-sight stuff one bit. What do you think?",
    "layout": [
     [
      1,
@@ -531,7 +531,7 @@
    "scene": "#SI_SE03",
    "speaker": null,
    "jp": "一目惚れを信じる\n一目惚れを信じない",
-   "en": "",
+   "en": "I believe in it\\nI don't believe it",
    "layout": [
     [
      1,
@@ -551,7 +551,7 @@
    "scene": "#SI_SE03",
    "speaker": "セシル",
    "jp": "へーそうなんだ。意外にロマン\nティストだったのね。",
-   "en": "",
+   "en": "Huh, really? You're more of a romantic than I thought.",
    "layout": [
     [
      1,
@@ -576,7 +576,7 @@
    "scene": "#SI_SE03",
    "speaker": "セシル",
    "jp": "そういう幻想、今のうちに捨てと\nいたほうがいいわよ。",
-   "en": "",
+   "en": "You'd better throw out that fantasy while you still can.",
    "layout": [
     [
      1,
@@ -601,7 +601,7 @@
    "scene": "#SI_SE03",
    "speaker": "セシル",
    "jp": "そうよね。恋ってのは、相手の\nことを理解した上で生まれるもの\nが本物よね。",
-   "en": "",
+   "en": "Right? Love's only real when it comes from understanding the other person first.",
    "layout": [
     [
      1,
@@ -626,7 +626,7 @@
    "scene": "#SI_SE03",
    "speaker": "セシル",
    "jp": "これ、あたしの信念なの。",
-   "en": "",
+   "en": "That's what I firmly believe.",
    "layout": [
     [
      1,
@@ -651,7 +651,7 @@
    "scene": "#SI_SE04",
    "speaker": "レシオン",
    "jp": "よお、セシル何だかきげん良さそ\nうだな。",
-   "en": "",
+   "en": "Hey, Cecile. You seem to be in a good mood.",
    "layout": [
     [
      1,
@@ -676,7 +676,7 @@
    "scene": "#SI_SE04",
    "speaker": "セシル",
    "jp": "あ、そう見える？　多分、気候の\nせいじゃないかしら。早く冬がこな\nいかしらね。",
-   "en": "",
+   "en": "Oh, does it show? It's probably the weather. I wish winter would hurry up and get here.",
    "layout": [
     [
      1,
@@ -701,7 +701,7 @@
    "scene": "#SI_SE04",
    "speaker": "レシオン",
    "jp": "お前、昔から冬には強かったよ\nな。",
-   "en": "",
+   "en": "You always did hold up well in winter.",
    "layout": [
     [
      1,
@@ -726,7 +726,7 @@
    "scene": "#SI_SE04",
    "speaker": "セシル",
    "jp": "強いっていうより大好きよ。",
-   "en": "",
+   "en": "Hold up? I absolutely love it!",
    "layout": [
     [
      1,
@@ -751,7 +751,7 @@
    "scene": "#SI_SE04",
    "speaker": "セシル",
    "jp": "身は引き締まるし、スキーは出来\nるし、なべ物もおいしいし、お風呂\nは気持ちいいし。",
-   "en": "",
+   "en": "It's bracing, you can ski, hot pot tastes great, and baths feel wonderful.",
    "layout": [
     [
      1,
@@ -776,7 +776,7 @@
    "scene": "#SI_SE04",
    "speaker": "セシル",
    "jp": "そうだ、あなたの好きな季節って\nいつだっけ。",
-   "en": "",
+   "en": "Oh, right. What was your favorite season again?",
    "layout": [
     [
      1,
@@ -801,7 +801,7 @@
    "scene": "#SI_SE04",
    "speaker": null,
    "jp": "春\n夏\n秋\n冬",
-   "en": "",
+   "en": "Spring\\nSummer\\nAutumn\\nWinter",
    "layout": [
     [
      4,
@@ -829,7 +829,7 @@
    "scene": "#SI_SE04",
    "speaker": "セシル",
    "jp": "春かー。あたし逆に春は好きじゃ\nないのよねー。",
-   "en": "",
+   "en": "Spring, huh? I'm the opposite. I'm not too fond of spring.",
    "layout": [
     [
      1,
@@ -854,7 +854,7 @@
    "scene": "#SI_SE04",
    "speaker": "セシル",
    "jp": "雪は溶けちゃうし、花粉症は辛い\nし、それに眠くなるでしょ。",
-   "en": "",
+   "en": "The snow melts, hay fever's awful, and on top of that, it makes you sleepy.",
    "layout": [
     [
      1,
@@ -879,7 +879,7 @@
    "scene": "#SI_SE04",
    "speaker": "セシル",
    "jp": "夏も泳げるから悪くないんだけど\nね。蒸し暑いのだけは勘弁よね。",
-   "en": "",
+   "en": "Summer's not bad either, since you can swim. I just can't stand it hot and muggy.",
    "layout": [
     [
      1,
@@ -904,7 +904,7 @@
    "scene": "#SI_SE04",
    "speaker": "セシル",
    "jp": "うん、確かにこの季節もいいわ\nね。過ごしやすいものね。",
-   "en": "",
+   "en": "Yeah, this season sure is nice too. It's so comfortable.",
    "layout": [
     [
      1,
@@ -929,7 +929,7 @@
    "scene": "#SI_SE04",
    "speaker": "セシル",
    "jp": "そうだったんだ。あ、そう言えば\n昔はあなたと裏の山で、散々スキー\nやったものね。",
-   "en": "",
+   "en": "Oh, it is? Come to think of it, you and I used to ski on the hill out back all the time.",
    "layout": [
     [
      1,
@@ -954,7 +954,7 @@
    "scene": "#SI_SE05",
    "speaker": "セシル",
    "jp": "あーあ、それにしても狭い船のな\nかで閉じ込められてると、苔が生え\nちゃうわね。",
-   "en": "",
+   "en": "Haaah... Stay cooped up in this cramped ship much longer, and I'll start growing moss.",
    "layout": [
     [
      1,
@@ -979,7 +979,7 @@
    "scene": "#SI_SE05",
    "speaker": "レシオン",
    "jp": "そうだな、お前にはたまらないだ\nろうな。",
-   "en": "",
+   "en": "Yeah, it must be torture for you.",
    "layout": [
     [
      1,
@@ -1004,7 +1004,7 @@
    "scene": "#SI_SE05",
    "speaker": "セシル",
    "jp": "あなたは色々趣味があっていいわ\nよね。ところで一番好きな趣味って\nなんなの？",
-   "en": "",
+   "en": "You're lucky, you've got all sorts of hobbies. So which one's your favorite?",
    "layout": [
     [
      1,
@@ -1029,7 +1029,7 @@
    "scene": "#SI_SE05",
    "speaker": null,
    "jp": "読書\nスポーツ\n楽器演奏\n絵を描く\n釣り",
-   "en": "",
+   "en": "Reading\\nSports\\nPlaying music\\nDrawing\\nFishing",
    "layout": [
     [
      4,
@@ -1061,7 +1061,7 @@
    "scene": "#SI_SE05",
    "speaker": "セシル",
    "jp": "そうなんだ。あなた、本読んでる\nもんね。",
-   "en": "",
+   "en": "Oh, really? Well, you do read a lot.",
    "layout": [
     [
      1,
@@ -1086,7 +1086,7 @@
    "scene": "#SI_SE05",
    "speaker": "セシル",
    "jp": "あたしが最後に本読んだのって、\n何年前かな、アハハ。",
-   "en": "",
+   "en": "I wonder how many years it's been since I last read a book. Ahaha!",
    "layout": [
     [
      1,
@@ -1111,7 +1111,7 @@
    "scene": "#SI_SE05",
    "speaker": "セシル",
    "jp": "あ、そうなんだ。確かに子供のこ\nろは一緒に色々やったわよね。",
-   "en": "",
+   "en": "Oh, really? We sure did play a lot of things together when we were kids.",
    "layout": [
     [
      1,
@@ -1136,7 +1136,7 @@
    "scene": "#SI_SE05",
    "speaker": "セシル",
    "jp": "ねえ、トリスタンに戻ったら、\n久しぶりに一戦交えよっか？",
-   "en": "",
+   "en": "Hey, when we get back to Tristan, want to have a match? It's been ages.",
    "layout": [
     [
      1,
@@ -1161,7 +1161,7 @@
    "scene": "#SI_SE05",
    "speaker": "セシル",
    "jp": "あ、そうか。楽器も弾くんだった\nよね。あたしも音楽聞くのは好きな\nんだけどね。",
-   "en": "",
+   "en": "Oh, right, you play music too. I do like listening to it, at least.",
    "layout": [
     [
      1,
@@ -1186,7 +1186,7 @@
    "scene": "#SI_SE05",
    "speaker": "セシル",
    "jp": "ええ？　絵も描くんだー、それ知\nらなかったなー。",
-   "en": "",
+   "en": "Whaaat? You draw, too? I had no idea.",
    "layout": [
     [
      1,
@@ -1211,7 +1211,7 @@
    "scene": "#SI_SE05",
    "speaker": "セシル",
    "jp": "あたしはそっちは全然駄目ね。\n美術館行ってもまるでわかんない\nもん。",
-   "en": "",
+   "en": "I'm hopeless at that stuff. Even in an art museum, I don't get any of it.",
    "layout": [
     [
      1,
@@ -1236,7 +1236,7 @@
    "scene": "#SI_SE05",
    "speaker": "セシル",
    "jp": "あ、やっぱりそうなんだ。",
-   "en": "",
+   "en": "Ah, I thought so.",
    "layout": [
     [
      1,
@@ -1261,7 +1261,7 @@
    "scene": "#SI_SE05",
    "speaker": "セシル",
    "jp": "昔、あなたに誘われてやった事\nあったけど、あたしは駄目だなー、\nせっかちだから。",
-   "en": "",
+   "en": "You got me to try it once, way back when, but it's just not for me. I'm too impatient.",
    "layout": [
     [
      1,
@@ -1286,7 +1286,7 @@
    "scene": "#SI_SE06",
    "speaker": "レシオン",
    "jp": "所でさ、ここんとこ腹減っても、\n食欲あまりわかないんだよ。",
-   "en": "",
+   "en": "You know, lately I don't have much of an appetite, even when I'm hungry.",
    "layout": [
     [
      1,
@@ -1311,7 +1311,7 @@
    "scene": "#SI_SE06",
    "speaker": "レシオン",
    "jp": "船内食ってどうしてあんなにまず\nいんだろうな。",
-   "en": "",
+   "en": "Why does the food on this ship have to be so awful?",
    "layout": [
     [
      1,
@@ -1336,7 +1336,7 @@
    "scene": "#SI_SE06",
    "speaker": "セシル",
    "jp": "あ、それは同感。せめて香辛料\nくらい、もう少し使ってほしいわ\nよね。",
-   "en": "",
+   "en": "Oh, I'm with you there. They could at least use a little more spice.",
    "layout": [
     [
      1,
@@ -1361,7 +1361,7 @@
    "scene": "#SI_SE06",
    "speaker": "レシオン",
    "jp": "お前、辛い料理好きだもんな。軍\nの料理に香辛料が使われてないのは\nしようがないよ。",
-   "en": "",
+   "en": "You do love spicy food. But the army doesn't cook with spices, and that's that.",
    "layout": [
     [
      1,
@@ -1386,7 +1386,7 @@
    "scene": "#SI_SE06",
    "speaker": "セシル",
    "jp": "辛い料理はベルガードの伝統だっ\nて頭があるのかしらね。",
-   "en": "",
+   "en": "Maybe they've got it in their heads that spicy food is a Belgard tradition.",
    "layout": [
     [
      1,
@@ -1411,7 +1411,7 @@
    "scene": "#SI_SE06",
    "speaker": "セシル",
    "jp": "あ、所であなたってどんな料理が\n好きなの？",
-   "en": "",
+   "en": "Oh, by the way, what kind of food do you like?",
    "layout": [
     [
      1,
@@ -1436,7 +1436,7 @@
    "scene": "#SI_SE06",
    "speaker": null,
    "jp": "あっさり系\nこってり系\nピリ辛",
-   "en": "",
+   "en": "Something light\\nSomething rich\\nSomething spicy",
    "layout": [
     [
      2,
@@ -1460,7 +1460,7 @@
    "scene": "#SI_SE06",
    "speaker": "セシル",
    "jp": "へえ、そうだったの。それじゃ、\n私の作る料理は口に合わないかしら\nね。",
-   "en": "",
+   "en": "Huh, is that so? Then I guess my cooking wouldn't suit your taste.",
    "layout": [
     [
      1,
@@ -1485,7 +1485,7 @@
    "scene": "#SI_SE06",
    "speaker": "セシル",
    "jp": "あ、いっとくけど最近少しは料理\n作るようになったのよ。",
-   "en": "",
+   "en": "Oh, and just so you know, I've actually started cooking a little lately.",
    "layout": [
     [
      1,
@@ -1510,7 +1510,7 @@
    "scene": "#SI_SE06",
    "speaker": "セシル",
    "jp": "そうね、時と場合によってはこっ\nてりしたものもおいしいわよね。",
-   "en": "",
+   "en": "True, there's a time and a place when rich food really hits the spot.",
    "layout": [
     [
      1,
@@ -1535,7 +1535,7 @@
    "scene": "#SI_SE06",
    "speaker": "セシル",
    "jp": "そっち系の料理もたまに作るか\nら、今度食べてみる？",
-   "en": "",
+   "en": "I make that kind of thing now and then, too. Want to try some next time?",
    "layout": [
     [
      1,
@@ -1560,7 +1560,7 @@
    "scene": "#SI_SE06",
    "speaker": "セシル",
    "jp": "え、そうなんだっけ。それじゃ\nさ、いつか私の手料理に挑戦しな\nい？",
-   "en": "",
+   "en": "Oh, you do? Then how about taking on my home cooking someday?",
    "layout": [
     [
      1,
@@ -1585,7 +1585,7 @@
    "scene": "#SI_SE06",
    "speaker": "セシル",
    "jp": "遠慮なくスパイス使ってあげる\nわ。あ、もちろん人間が食べられ\nる範囲だから安心して。",
-   "en": "",
+   "en": "I won't hold back on the spices. Oh, but it'll be fit for human consumption, so relax.",
    "layout": [
     [
      1,
@@ -1610,7 +1610,7 @@
    "scene": "#SI_SE07",
    "speaker": "セシル",
    "jp": "聞いた聞いた？　俳優のグラー\nフ・メイスが離婚したんだってね。",
-   "en": "",
+   "en": "Did you hear, did you hear? That actor, Graf Mace, got divorced!",
    "layout": [
     [
      1,
@@ -1635,7 +1635,7 @@
    "scene": "#SI_SE07",
    "speaker": "レシオン",
    "jp": "ああ、知ってるよ。電撃結婚か\nら、たった半年で破局だってね。",
-   "en": "",
+   "en": "Yeah, I heard. A whirlwind marriage, and it fell apart after just half a year.",
    "layout": [
     [
      1,
@@ -1660,7 +1660,7 @@
    "scene": "#SI_SE07",
    "speaker": "セシル",
    "jp": "やっぱり育った環境が違うとうま\nく行かないものよね。",
-   "en": "",
+   "en": "I guess it never works out when two people were brought up differently.",
    "layout": [
     [
      1,
@@ -1685,7 +1685,7 @@
    "scene": "#SI_SE07",
    "speaker": "セシル",
    "jp": "価値観とか生活の習慣とか土台の\n部分で食い違うもの。あなたはどう\n思う？",
-   "en": "",
+   "en": "You can't even agree on the basics, like values or daily habits. What do you think?",
    "layout": [
     [
      1,
@@ -1710,7 +1710,7 @@
    "scene": "#SI_SE07",
    "speaker": null,
    "jp": "育った環境は重要\n育った環境は関係ない",
-   "en": "",
+   "en": "Upbringing matters\\nIt doesn't matter",
    "layout": [
     [
      1,
@@ -1730,7 +1730,7 @@
    "scene": "#SI_SE07",
    "speaker": "セシル",
    "jp": "そうよね。やっぱり庶民は庶民同\n士、同じ土地の生まれ同士がしっく\nりくるものよね。",
-   "en": "",
+   "en": "Right? Commoners go best with commoners, and with people born in the same place.",
    "layout": [
     [
      1,
@@ -1755,7 +1755,7 @@
    "scene": "#SI_SE07",
    "speaker": "セシル",
    "jp": "えー？　そうかなー！　あなた\nねー、分相応ってものがあるのよ。",
-   "en": "",
+   "en": "Whaaat? You think so? Look, you, there's such a thing as knowing your place.",
    "layout": [
     [
      1,
@@ -1780,7 +1780,7 @@
    "scene": "#SI_SE07",
    "speaker": "セシル",
    "jp": "物理的に越えられない身分の違い\nとか、価値観の違いって物があるん\nだからさ。",
-   "en": "",
+   "en": "Some differences in class or values are just too big to get past, you know.",
    "layout": [
     [
      1,
@@ -1805,7 +1805,7 @@
    "scene": "#SI_SE07",
    "speaker": "セシル",
    "jp": "それをわきまえておかないと絶対\n傷つくわよ。",
-   "en": "",
+   "en": "If you don't keep that in mind, you're going to get hurt. I guarantee it.",
    "layout": [
     [
      1,
@@ -1830,7 +1830,7 @@
    "scene": "#SI_SE08",
    "speaker": "セシル",
    "jp": "ねえ、これから食堂でみんなでお\n茶飲むことになってるんだけど、あ\nなたも良かったら飲まない？",
-   "en": "",
+   "en": "Hey, we're all about to have tea in the mess hall. Want to come and have some too?",
    "layout": [
     [
      1,
@@ -1855,7 +1855,7 @@
    "scene": "#SI_SE08",
    "speaker": "レシオン",
    "jp": "ああいいぞ。丁度喉乾いてたか\nら。",
-   "en": "",
+   "en": "Yeah, sure. I was just getting thirsty.",
    "layout": [
     [
      1,
@@ -1880,7 +1880,7 @@
    "scene": "#SI_SE08",
    "speaker": "セシル",
    "jp": "あたしって、一日一杯は紅茶飲ま\nないと禁断症状出ちゃうのよね。",
-   "en": "",
+   "en": "If I don't get at least one cup of tea a day, I go into withdrawal.",
    "layout": [
     [
      1,
@@ -1905,7 +1905,7 @@
    "scene": "#SI_SE08",
    "speaker": "セシル",
    "jp": "そういえば、あなたも紅茶が一番\n好きって言ってたわよね、違ったっ\nけ？",
-   "en": "",
+   "en": "Come to think of it, you said you like tea best too, didn't you? Or am I wrong?",
    "layout": [
     [
      1,
@@ -1930,7 +1930,7 @@
    "scene": "#SI_SE08",
    "speaker": null,
    "jp": "紅茶\nコーヒー\nハーブティー\nココア",
-   "en": "",
+   "en": "Tea\\nCoffee\\nHerbal tea\\nCocoa",
    "layout": [
     [
      4,
@@ -1958,7 +1958,7 @@
    "scene": "#SI_SE08",
    "speaker": "セシル",
    "jp": "そうよね。そう言えばさ、この前\nいいお茶が手に入ったのよ。あなた\nにもあげよっか。",
-   "en": "",
+   "en": "Right? Oh, that reminds me, I got hold of some good tea the other day. Want some?",
    "layout": [
     [
      1,
@@ -1983,7 +1983,7 @@
    "scene": "#SI_SE08",
    "speaker": "セシル",
    "jp": "え？　そうだったっけ。紅茶が一\n番好きだって言って無かった？",
-   "en": "",
+   "en": "Huh? Was that it? Didn't you say you liked tea best?",
    "layout": [
     [
      1,
@@ -2008,7 +2008,7 @@
    "scene": "#SI_SE08",
    "speaker": "セシル",
    "jp": "へえー。あなたにそういう趣味\nあったんだ。いつ好きになったの。\n知らなかったわ。",
-   "en": "",
+   "en": "Huhhh. I didn't know you had a taste for that. When did you start liking it?",
    "layout": [
     [
      1,
@@ -2033,7 +2033,7 @@
    "scene": "#SI_SE08",
    "speaker": "セシル",
    "jp": "ええ？　そうなの、あなたがココ\nア？　あ、ごめん。なんだかおかし\nかったから。",
-   "en": "",
+   "en": "Whaaat? Really? You, and cocoa? Oh, sorry. It just struck me funny.",
    "layout": [
     [
      1,
@@ -2058,7 +2058,7 @@
    "scene": "#SI_SE09",
    "speaker": "セシル",
    "jp": "なんだ、あなたなんだ。今、お茶\n入れようと思ってた所だから、良\nかったら飲まない？",
-   "en": "",
+   "en": "Oh, it's only you. I was just about to make some tea. Want to have some?",
    "layout": [
     [
      1,
@@ -2083,7 +2083,7 @@
    "scene": "#SI_SE09",
    "speaker": "レシオン",
    "jp": "ああ、いいぜ。俺も喉乾いてるか\nら。",
-   "en": "",
+   "en": "Yeah, sure. I'm thirsty too.",
    "layout": [
     [
      1,
@@ -2108,7 +2108,7 @@
    "scene": "#SI_SE09",
    "speaker": "セシル",
    "jp": "あのさ、聞いていいかな？　最近\nさ、笑顔が多くなったって思うけど\n気のせい？",
-   "en": "",
+   "en": "Hey, can I ask you something? You've been smiling more lately. Or am I imagining it?",
    "layout": [
     [
      1,
@@ -2133,7 +2133,7 @@
    "scene": "#SI_SE09",
    "speaker": "レシオン",
    "jp": "え、そうか？　うーん……そう\nなのかな。何でそんなこと聞くん\nだよ？",
-   "en": "",
+   "en": "Huh, have I? Hmm... Maybe so. Why do you ask?",
    "layout": [
     [
      1,
@@ -2158,7 +2158,7 @@
    "scene": "#SI_SE09",
    "speaker": "セシル",
    "jp": "あなたのお父さんがいなくなった\n頃からだったかな。",
-   "en": "",
+   "en": "Well, I was thinking back to around the time your dad disappeared.",
    "layout": [
     [
      1,
@@ -2183,7 +2183,7 @@
    "scene": "#SI_SE09",
    "speaker": "セシル",
    "jp": "だんだん笑顔が少なくなったなっ\nて思ってたから……実は幼なじみと\nしては少し心配してたのよ。",
-   "en": "",
+   "en": "You smiled less and less, I thought... so as your childhood friend, I was a little worried.",
    "layout": [
     [
      1,
@@ -2208,7 +2208,7 @@
    "scene": "#SI_SE09",
    "speaker": "レシオン",
    "jp": "それ、随分長い心配だな。",
-   "en": "",
+   "en": "That's an awfully long time to worry.",
    "layout": [
     [
      1,
@@ -2233,7 +2233,7 @@
    "scene": "#SI_SE09",
    "speaker": "セシル",
    "jp": "気になってたって程度の意味だけ\nどね。",
-   "en": "",
+   "en": "Well, I only mean it was on my mind.",
    "layout": [
     [
      1,
@@ -2258,7 +2258,7 @@
    "scene": "#SI_SE09",
    "speaker": "レシオン",
    "jp": "……そうだな、何だかんだ言って\n充実はしてるのかもしれないな。何\nかと苦労は多いけど。",
-   "en": "",
+   "en": "...Yeah. When all's said and done, maybe my life is pretty full. Even with the headaches.",
    "layout": [
     [
      1,
@@ -2283,7 +2283,7 @@
    "scene": "#SI_SE09",
    "speaker": "セシル",
    "jp": "だからね、あなた自身がどう思っ\nてるか知らないけど、",
-   "en": "",
+   "en": "So, look, I don't know how you feel about it yourself,",
    "layout": [
     [
      1,
@@ -2308,7 +2308,7 @@
    "scene": "#SI_SE09",
    "speaker": "セシル",
    "jp": "あなたが勲章をもらった時、本当\nにうれしかった……って言うより、\n何だかほっとしたの。",
-   "en": "",
+   "en": "but when you got that medal, I was really happy... or no, more like relieved.",
    "layout": [
     [
      1,
@@ -2333,7 +2333,7 @@
    "scene": "#SI_SE09",
    "speaker": "セシル",
    "jp": "昔、あなたをいじめてたグループ\nいたでしょ。",
-   "en": "",
+   "en": "Remember that gang that used to bully you?",
    "layout": [
     [
      1,
@@ -2358,7 +2358,7 @@
    "scene": "#SI_SE09",
    "speaker": "セシル",
    "jp": "今どうしてるか知らないけど、\nあいつらに見せつけてやりたかっ\nた。どうだ！　ってね。",
-   "en": "",
+   "en": "I don't know what they're up to now, but I wanted to rub it in their faces. Take that!",
    "layout": [
     [
      1,
@@ -2383,7 +2383,7 @@
    "scene": "#SI_SE09",
    "speaker": "レシオン",
    "jp": "あ、それは俺も同感だな。",
-   "en": "",
+   "en": "Oh, I'm with you on that one.",
    "layout": [
     [
      1,
@@ -2408,7 +2408,7 @@
    "scene": "#SI_SE09",
    "speaker": "セシル",
    "jp": "たくましくなったよね。もう、あ\nたしにかばわれてた頃のあなたは、\nいないのね。",
-   "en": "",
+   "en": "You've gotten so strong. I guess that boy I used to protect is gone, huh?",
    "layout": [
     [
      1,
@@ -2433,7 +2433,7 @@
    "scene": "#SI_SE09",
    "speaker": "セシル",
    "jp": "変な言い方だけどさ、ある意味、\n肩の荷が降りたなって……",
-   "en": "",
+   "en": "It's a funny way to put it, but in a way, it's a load off my shoulders...",
    "layout": [
     [
      1,
@@ -2458,7 +2458,7 @@
    "scene": "#SI_SE09",
    "speaker": "レシオン",
    "jp": "……",
-   "en": "",
+   "en": "...",
    "layout": [
     [
      1,
@@ -2483,7 +2483,7 @@
    "scene": "#SI_SE09",
    "speaker": "セシル",
    "jp": "あ、それは笑顔は笑顔でも、\n苦笑いってやつね。",
-   "en": "",
+   "en": "Oh, now that's a smile, all right, but it's what you call a wry one.",
    "layout": [
     [
      1,
@@ -2508,7 +2508,7 @@
    "scene": "#SI_SE10",
    "speaker": "レシオン",
    "jp": "よお、セシル。",
-   "en": "",
+   "en": "Hey, Cecile.",
    "layout": [
     [
      1,
@@ -2533,7 +2533,7 @@
    "scene": "#SI_SE10",
    "speaker": "セシル",
    "jp": "え……と。ちょっといいかな。あ\nのね、実家を出発する前の日にこん\nな手紙もらっちゃってさ。",
-   "en": "",
+   "en": "Um... Got a minute? See, the day before I left home, I got this letter.",
    "layout": [
     [
      1,
@@ -2558,7 +2558,7 @@
    "scene": "#SI_SE10",
    "speaker": "レシオン",
    "jp": "誰からの手紙？　あ、ヨアヒムの\n奴じゃないか。何であいつがお前\nに……",
-   "en": "",
+   "en": "A letter from who? Hey, that's from Joachim. Why would he write to you...?",
    "layout": [
     [
      1,
@@ -2583,7 +2583,7 @@
    "scene": "#SI_SE10",
    "speaker": "セシル",
    "jp": "ん……とね。早い話がラブレター\nなんだけどさ。",
-   "en": "",
+   "en": "Welll... To make a long story short, it's a love letter.",
    "layout": [
     [
      1,
@@ -2608,7 +2608,7 @@
    "scene": "#SI_SE10",
    "speaker": "レシオン",
    "jp": "あいつが？　お前に？　ラブレ\nター？",
-   "en": "",
+   "en": "Him? To you? A love letter?",
    "layout": [
     [
      1,
@@ -2633,7 +2633,7 @@
    "scene": "#SI_SE10",
    "speaker": "レシオン",
    "jp": "……なるほどなー、あいつが俺の\nこと目の敵にしてたのって、お前が\n理由だったのかー。",
-   "en": "",
+   "en": "...Now I get it. So you're the reason he always had it in for me.",
    "layout": [
     [
      1,
@@ -2658,7 +2658,7 @@
    "scene": "#SI_SE10",
    "speaker": "セシル",
    "jp": "厄介だから、返事後回しにしてた\nんだけど……どうしよう？",
-   "en": "",
+   "en": "It's a pain, so I've been putting off my answer... What should I do?",
    "layout": [
     [
      1,
@@ -2683,7 +2683,7 @@
    "scene": "#SI_SE10",
    "speaker": "レシオン",
    "jp": "どうしようって、……返事書いて\nやればいいだろ？",
-   "en": "",
+   "en": "What should you do? ...Just write him back, right?",
    "layout": [
     [
      1,
@@ -2708,7 +2708,7 @@
    "scene": "#SI_SE10",
    "speaker": "セシル",
    "jp": "だからさ。こういうこと初めてだ\nから、どういう風に書けばいいかっ\nて、男のあなたに聞こうと思って。",
-   "en": "",
+   "en": "That's the thing. This is a first for me, so I wanted to ask you, as a guy, how to word it.",
    "layout": [
     [
      1,
@@ -2733,7 +2733,7 @@
    "scene": "#SI_SE10",
    "speaker": "レシオン",
    "jp": "あ、なるほど……。ちなみにお前\nの気持ちは？",
-   "en": "",
+   "en": "Oh, I see... And how do you feel about him, just for the record?",
    "layout": [
     [
      1,
@@ -2758,7 +2758,7 @@
    "scene": "#SI_SE10",
    "speaker": "セシル",
    "jp": "交際する気はない……っていうよ\nり、あいつ嫌いだもの。",
-   "en": "",
+   "en": "I've got no intention of going out with him... Actually, I can't stand the guy.",
    "layout": [
     [
      1,
@@ -2783,7 +2783,7 @@
    "scene": "#SI_SE10",
    "speaker": "レシオン",
    "jp": "だったら、あなたは嫌いですって\n書けばいいんじゃないか？",
-   "en": "",
+   "en": "Then why not just write 'I can't stand you'?",
    "layout": [
     [
      1,
@@ -2808,7 +2808,7 @@
    "scene": "#SI_SE10",
    "speaker": "セシル",
    "jp": "ちょっと、真面目に答えてよ。そ\nんなきついこと書く訳にいかないで\nしょ？",
-   "en": "",
+   "en": "Hey, give me a serious answer. I can't write something that harsh, can I?",
    "layout": [
     [
      1,
@@ -2833,7 +2833,7 @@
    "scene": "#SI_SE10",
    "speaker": "レシオン",
    "jp": "まあ、そうだね。",
-   "en": "",
+   "en": "Well, no, I guess not.",
    "layout": [
     [
      1,
@@ -2858,7 +2858,7 @@
    "scene": "#SI_SE10",
    "speaker": "レシオン",
    "jp": "これからもいいお友達でいましょ\nうって書いておくのが無難じゃない\nのかな？",
-   "en": "",
+   "en": "Wouldn't the safe thing be to write 'Let's go on being good friends'?",
    "layout": [
     [
      1,
@@ -2883,7 +2883,7 @@
    "scene": "#SI_SE10",
    "speaker": "レシオン",
    "jp": "俺はそうしたけど。",
-   "en": "",
+   "en": "That's what I did.",
    "layout": [
     [
      1,
@@ -2908,7 +2908,7 @@
    "scene": "#SI_SE10",
    "speaker": "セシル",
    "jp": "ちょ……ちょっと待ってよ！　そ\nれ、あなたもラブレター貰ったこと\nがあるってこと？",
-   "en": "",
+   "en": "W-wait... wait a minute! You mean you've gotten a love letter too?",
    "layout": [
     [
      1,
@@ -2933,7 +2933,7 @@
    "scene": "#SI_SE10",
    "speaker": "レシオン",
    "jp": "そ、そうだけど……。",
-   "en": "",
+   "en": "Y-yeah, I have...",
    "layout": [
     [
      1,
@@ -2958,7 +2958,7 @@
    "scene": "#SI_SE10",
    "speaker": "セシル",
    "jp": "誰？　あたしの知ってる人？",
-   "en": "",
+   "en": "Who? Is it somebody I know?",
    "layout": [
     [
      1,
@@ -2983,7 +2983,7 @@
    "scene": "#SI_SE10",
    "speaker": "レシオン",
    "jp": "それは……言うわけにいかないだ\nろ。",
-   "en": "",
+   "en": "I... can't exactly tell you that.",
    "layout": [
     [
      1,
@@ -3008,7 +3008,7 @@
    "scene": "#SI_SE10",
    "speaker": "セシル",
    "jp": "それ、いつの話？　……それ位教\nえてくれてもいいでしょ？",
-   "en": "",
+   "en": "When was this? ...You can tell me that much, can't you?",
    "layout": [
     [
      1,
@@ -3033,7 +3033,7 @@
    "scene": "#SI_SE10",
    "speaker": "レシオン",
    "jp": "……なんだってそんなに気にする\nんだ、昔の事だぞ？",
-   "en": "",
+   "en": "...Why does it bother you so much? It was ages ago.",
    "layout": [
     [
      1,
@@ -3058,7 +3058,7 @@
    "scene": "#SI_SE10",
    "speaker": "セシル",
    "jp": "別に……気にしてるわけじゃない\nけど。",
-   "en": "",
+   "en": "It doesn't... It's not like it bothers me or anything.",
    "layout": [
     [
      1,
@@ -3083,7 +3083,7 @@
    "scene": "#SI_SE11",
    "speaker": "セシル",
    "jp": "いるかな、開けるよ。",
-   "en": "",
+   "en": "Are you in there? I'm opening the door.",
    "layout": [
     [
      1,
@@ -3108,7 +3108,7 @@
    "scene": "#SI_SE11",
    "speaker": "レシオン",
    "jp": "セシルか、いいぞ。",
-   "en": "",
+   "en": "Cecile? Sure, come in.",
    "layout": [
     [
      1,
@@ -3133,7 +3133,7 @@
    "scene": "#SI_SE11",
    "speaker": "レシオン",
    "jp": "お、有り難いな。お茶入れて来て\nくれたのか。",
-   "en": "",
+   "en": "Oh, thanks, that's nice of you. You made tea and brought it over?",
    "layout": [
     [
      1,
@@ -3158,7 +3158,7 @@
    "scene": "#SI_SE11",
    "speaker": "セシル",
    "jp": "お菓子もあるのよ。一緒にどう？",
-   "en": "",
+   "en": "I brought some sweets, too. Want to share?",
    "layout": [
     [
      1,
@@ -3183,7 +3183,7 @@
    "scene": "#SI_SE11",
    "speaker": "セシル",
    "jp": "あー、紅茶飲むと生き返るなー。\n最近疲れたまってるから、体中筋肉\n痛だらけだし。",
-   "en": "",
+   "en": "Ahhh, tea brings me back to life. I've been so worn out lately, every muscle aches.",
    "layout": [
     [
      1,
@@ -3208,7 +3208,7 @@
    "scene": "#SI_SE11",
    "speaker": "レシオン",
    "jp": "苦労かけてるもんな。",
-   "en": "",
+   "en": "I've been putting you through a lot.",
    "layout": [
     [
      1,
@@ -3233,7 +3233,7 @@
    "scene": "#SI_SE11",
    "speaker": "セシル",
    "jp": "なあに年寄りみたいなこと言っ\nてんのよ。それはいいっこなしで\nしょ。",
-   "en": "",
+   "en": "What are you, an old man? We don't say things like that to each other, okay?",
    "layout": [
     [
      1,
@@ -3258,7 +3258,7 @@
    "scene": "#SI_SE11",
    "speaker": "セシル",
    "jp": "自分の意志であなたの助っ人やっ\nてんだから。",
-   "en": "",
+   "en": "I came along because I wanted to help you.",
    "layout": [
     [
      1,
@@ -3283,7 +3283,7 @@
    "scene": "#SI_SE11",
    "speaker": "レシオン",
    "jp": "分かった。もうそれは言わない\nよ。",
-   "en": "",
+   "en": "Got it. I won't say it again.",
    "layout": [
     [
      1,
@@ -3308,7 +3308,7 @@
    "scene": "#SI_SE11",
    "speaker": "セシル",
    "jp": "あ……でも。あなたにもやっと、\n人のこと気づかったり、",
-   "en": "",
+   "en": "Oh... Maybe you've finally got enough breathing room to think about other people",
    "layout": [
     [
      1,
@@ -3333,7 +3333,7 @@
    "scene": "#SI_SE11",
    "speaker": "セシル",
    "jp": "人のために何かする余裕が出来て\nきたってことかな。",
-   "en": "",
+   "en": "and do things for them, too.",
    "layout": [
     [
      1,
@@ -3358,7 +3358,7 @@
    "scene": "#SI_SE11",
    "speaker": "レシオン",
    "jp": "そうかな……",
-   "en": "",
+   "en": "You think so...?",
    "layout": [
     [
      1,
@@ -3383,7 +3383,7 @@
    "scene": "#SI_SE11",
    "speaker": "セシル",
    "jp": "自分に自信が出てきたのかも。\nシルファを助けてからじゃない？",
-   "en": "",
+   "en": "Maybe you've gained some confidence. Ever since you saved Silfa, right?",
    "layout": [
     [
      1,
@@ -3408,7 +3408,7 @@
    "scene": "#SI_SE11",
    "speaker": "セシル",
    "jp": "なんたって王女様助けちゃったん\nだからね。",
-   "en": "",
+   "en": "You went and saved a princess, after all.",
    "layout": [
     [
      1,
@@ -3433,7 +3433,7 @@
    "scene": "#SI_SE11",
    "speaker": "レシオン",
    "jp": "かもしれないね。",
-   "en": "",
+   "en": "Could be.",
    "layout": [
     [
      1,
@@ -3458,7 +3458,7 @@
    "scene": "#SI_SE11",
    "speaker": "セシル",
    "jp": "……",
-   "en": "",
+   "en": "...",
    "layout": [
     [
      1,
@@ -3483,7 +3483,7 @@
    "scene": "#SI_SE11",
    "speaker": "レシオン",
    "jp": "……どうした？",
-   "en": "",
+   "en": "...What's wrong?",
    "layout": [
     [
      1,
@@ -3508,7 +3508,7 @@
    "scene": "#SI_SE11",
    "speaker": "セシル",
    "jp": "……なんでもないわ。",
-   "en": "",
+   "en": "...It's nothing.",
    "layout": [
     [
      1,
@@ -3533,7 +3533,7 @@
    "scene": "#SI_SE12",
    "speaker": "レシオン",
    "jp": "あ、セシル今から食事か？",
-   "en": "",
+   "en": "Oh, Cecile, you're only eating now?",
    "layout": [
     [
      1,
@@ -3558,7 +3558,7 @@
    "scene": "#SI_SE12",
    "speaker": "セシル",
    "jp": "あら偶然ね。私も、何だかんだで\n遅くなっちゃった。",
-   "en": "",
+   "en": "Oh, what a coincidence. One thing led to another, and I ended up late too.",
    "layout": [
     [
      1,
@@ -3583,7 +3583,7 @@
    "scene": "#SI_SE12",
    "speaker": "セシル",
    "jp": "……あ、所でさ、お父さんのこと\n何か分かった？",
-   "en": "",
+   "en": "...Oh, by the way, did you find out anything about your dad?",
    "layout": [
     [
      1,
@@ -3608,7 +3608,7 @@
    "scene": "#SI_SE12",
    "speaker": "レシオン",
    "jp": "どうして？",
-   "en": "",
+   "en": "Why do you ask?",
    "layout": [
     [
      1,
@@ -3633,7 +3633,7 @@
    "scene": "#SI_SE12",
    "speaker": "セシル",
    "jp": "だって、あなたのお父さんって、\nアリシアの剣の師匠兼父親役だった\nんでしょ？",
-   "en": "",
+   "en": "Well, your dad was Alicia's sword teacher and a father to her too, wasn't he?",
    "layout": [
     [
      1,
@@ -3658,7 +3658,7 @@
    "scene": "#SI_SE12",
    "speaker": "セシル",
    "jp": "何か話、聞き出したのかと思っ\nて……",
-   "en": "",
+   "en": "I thought you might've gotten some stories out of her...",
    "layout": [
     [
      1,
@@ -3683,7 +3683,7 @@
    "scene": "#SI_SE12",
    "speaker": "レシオン",
    "jp": "別に……ろくなことは聞いてない\nよ。お前が親父のこと聞きたがるな\nんて珍しいな。",
-   "en": "",
+   "en": "Not really... Nothing worth hearing. It's not like you to ask about my old man.",
    "layout": [
     [
      1,
@@ -3708,7 +3708,7 @@
    "scene": "#SI_SE12",
    "speaker": "セシル",
    "jp": "そんなことないわよ。私だって、\n結構気に掛けてたんだから。",
-   "en": "",
+   "en": "That's not true. I've been pretty concerned about him too, you know.",
    "layout": [
     [
      1,
@@ -3733,7 +3733,7 @@
    "scene": "#SI_SE12",
    "speaker": "レシオン",
    "jp": "この際、お前にこそ聞きたいんだ\nけどさ。親父ってどういう奴だった\nか覚えてるか？",
-   "en": "",
+   "en": "Actually, you're the one I should ask. Do you remember what kind of guy my old man was?",
    "layout": [
     [
      1,
@@ -3758,7 +3758,7 @@
    "scene": "#SI_SE12",
    "speaker": "セシル",
    "jp": "ほとんど記憶にないけど……凄く\n怖かったってことだけ覚えてる。",
-   "en": "",
+   "en": "I hardly remember him... All I remember is that he was really scary.",
    "layout": [
     [
      1,
@@ -3783,7 +3783,7 @@
    "scene": "#SI_SE12",
    "speaker": "セシル",
    "jp": "あ、あと写真で見るとすっごく\nかっこいい人よね。若いころはも\nてたんだろうな。",
-   "en": "",
+   "en": "Oh, and in photos he's super handsome. I bet he was popular with the girls in his youth.",
    "layout": [
     [
      1,
@@ -3808,7 +3808,7 @@
    "scene": "#SI_SE12",
    "speaker": "レシオン",
    "jp": "結婚した後でも、もててたみたい\nだよ。生きていれば今でももててる\nと思うし。",
-   "en": "",
+   "en": "Seems he was popular even after he got married. If he's alive, I bet he still is.",
    "layout": [
     [
      1,
@@ -3833,7 +3833,7 @@
    "scene": "#SI_SE12",
    "speaker": "セシル",
    "jp": "あ、そうなんだー。ハハ……なん\nというかまあ……",
-   "en": "",
+   "en": "Oh, was he now? Ha ha... Well, what can I say...",
    "layout": [
     [
      1,
@@ -3858,7 +3858,7 @@
    "scene": "#SI_SE12",
    "speaker": "レシオン",
    "jp": "あ、ちなみにアリシアは俺が親父\nに顔が似てるって言ってたぞ。",
-   "en": "",
+   "en": "Oh, and for the record, Alicia said my face looks like my old man's.",
    "layout": [
     [
      1,
@@ -3883,7 +3883,7 @@
    "scene": "#SI_SE12",
    "speaker": "セシル",
    "jp": "アハハ！　お父さんに似てるのと\nあなたがかっこいいかどうかは別で\nしょ？",
-   "en": "",
+   "en": "Ahaha! Looking like your dad and being handsome are two different things, you know?",
    "layout": [
     [
      1,
@@ -3908,7 +3908,7 @@
    "scene": "#SI_SE12",
    "speaker": "セシル",
    "jp": "そんなことで喜んでるなんて単純\nねー。",
-   "en": "",
+   "en": "Getting all happy over that... You're so simple.",
    "layout": [
     [
      1,
@@ -3933,7 +3933,7 @@
    "scene": "#SI_SE12",
    "speaker": "レシオン",
    "jp": "俺がもてないのは分かってるよ、\nそんなにもてたいとも思わないし。",
-   "en": "",
+   "en": "I know I'm not popular with girls. And it's not like I want to be all that popular.",
    "layout": [
     [
      1,
@@ -3958,7 +3958,7 @@
    "scene": "#SI_SE12",
    "speaker": "セシル",
    "jp": "ま、男ってのは、一人の女性にだ\nけもてるのが一番幸せよ。そう思う\nな。",
-   "en": "",
+   "en": "Well, a man's happiest when just one woman is crazy about him. That's what I think.",
    "layout": [
     [
      1,
@@ -3983,7 +3983,7 @@
    "scene": "#SI_SE12",
    "speaker": "レシオン",
    "jp": "一人にだってもてないかもしれな\nいぞ？",
-   "en": "",
+   "en": "For all I know, there isn't even one.",
    "layout": [
     [
      1,
@@ -4008,7 +4008,7 @@
    "scene": "#SI_SE12",
    "speaker": "セシル",
    "jp": "そんなことないでしょ、一人くら\nいはいるわよ。",
-   "en": "",
+   "en": "Oh, come on. There's got to be at least one.",
    "layout": [
     [
      1,
@@ -4033,7 +4033,7 @@
    "scene": "#SI_SE12",
    "speaker": "レシオン",
    "jp": "だと、いいんだけどな。",
-   "en": "",
+   "en": "I sure hope so.",
    "layout": [
     [
      1,
@@ -4058,7 +4058,7 @@
    "scene": "#SI_SE12",
    "speaker": "セシル",
    "jp": "一人くらいわね。",
-   "en": "",
+   "en": "At least one.",
    "layout": [
     [
      1,
@@ -4083,7 +4083,7 @@
    "scene": "#SI_SE13",
    "speaker": "シルファーナ",
    "jp": "あら、こんな所で何してるの？",
-   "en": "",
+   "en": "Oh, what are you doing in a place like this?",
    "layout": [
     [
      1,
@@ -4108,7 +4108,7 @@
    "scene": "#SI_SE13",
    "speaker": "レシオン",
    "jp": "ああ、シルファか。",
-   "en": "",
+   "en": "Oh, hi, Silfa.",
    "layout": [
     [
      1,
@@ -4133,7 +4133,7 @@
    "scene": "#SI_SE13",
    "speaker": "レシオン",
    "jp": "いやさ、これから戦いがますます\n激しくなっていくだろうから、戦術\nの見直ししようと思ってね。",
-   "en": "",
+   "en": "Well, the fighting's only going to get fiercer from here on, so I'm going back over our tactics.",
    "layout": [
     [
      1,
@@ -4158,7 +4158,7 @@
    "scene": "#SI_SE13",
    "speaker": "シルファーナ",
    "jp": "そうなの……隊長をつとめるのも\n大変なのね。",
-   "en": "",
+   "en": "I see... It must be hard work, being the captain.",
    "layout": [
     [
      1,
@@ -4183,7 +4183,7 @@
    "scene": "#SI_SE13",
    "speaker": "レシオン",
    "jp": "ああ、みんなの命も預かってるか\nらね。",
-   "en": "",
+   "en": "Yeah. I hold everyone's lives in my hands, after all.",
    "layout": [
     [
      1,
@@ -4208,7 +4208,7 @@
    "scene": "#SI_SE13",
    "speaker": "シルファーナ",
    "jp": "そうよね……あなたにとっては、\n恋人の命も預かってるんだもの。\n責任重大よね……",
-   "en": "",
+   "en": "That's true... And one of those lives is your sweetheart's. What a responsibility...",
    "layout": [
     [
      1,
@@ -4233,7 +4233,7 @@
    "scene": "#SI_SE13",
    "speaker": "レシオン",
    "jp": "？？　ええと……どういうことだ\nい、恋人の命って？",
-   "en": "",
+   "en": "Huh? Uh... What do you mean, my sweetheart's life?",
    "layout": [
     [
      1,
@@ -4258,7 +4258,7 @@
    "scene": "#SI_SE13",
    "speaker": "シルファーナ",
    "jp": "え……だって、あなたにとって、\nセシルは恋人なんでしょ？　だか\nら……",
-   "en": "",
+   "en": "Oh... But Cecile is your sweetheart, isn't she? So I thought...",
    "layout": [
     [
      1,
@@ -4283,7 +4283,7 @@
    "scene": "#SI_SE13",
    "speaker": "レシオン",
    "jp": "ま……待ってくれよ。一体何だっ\nてそういう風に思ったんだい。",
-   "en": "",
+   "en": "W-wait a minute. What on earth gave you that idea?",
    "layout": [
     [
      1,
@@ -4308,7 +4308,7 @@
    "scene": "#SI_SE13",
    "speaker": "レシオン",
    "jp": "俺とセシルは単なる友達だって。",
-   "en": "",
+   "en": "Cecile and I are just friends.",
    "layout": [
     [
      1,
@@ -4333,7 +4333,7 @@
    "scene": "#SI_SE13",
    "speaker": "シルファーナ",
    "jp": "え？　そうなの？　本当に？",
-   "en": "",
+   "en": "Oh? You are? Truly?",
    "layout": [
     [
      1,
@@ -4358,7 +4358,7 @@
    "scene": "#SI_SE13",
    "speaker": "レシオン",
    "jp": "本当だよ。セシルに聞いたってい\nいよ。",
-   "en": "",
+   "en": "Truly. You can even ask Cecile.",
    "layout": [
     [
      1,
@@ -4383,7 +4383,7 @@
    "scene": "#SI_SE13",
    "speaker": "シルファーナ",
    "jp": "だって子供の頃からずっと一緒に\n育ってて、今でもあんなに仲が良く\nって、うらやましいくらいなのに…",
-   "en": "",
+   "en": "But you grew up together, and you're still so close even now. I almost envy you...",
    "layout": [
     [
      1,
@@ -4408,7 +4408,7 @@
    "scene": "#SI_SE13",
    "speaker": "シルファーナ",
    "jp": "あ、ごめんなさい、昔恋人同士\nだったのが別れたとか？",
-   "en": "",
+   "en": "Oh, I'm sorry. Were you sweethearts once, and then you parted?",
    "layout": [
     [
      1,
@@ -4433,7 +4433,7 @@
    "scene": "#SI_SE13",
    "speaker": "レシオン",
    "jp": "違う違う、昔から今まで恋人だっ\nたことは一度も無いって。",
-   "en": "",
+   "en": "No, no. We've never been a couple, not then, not now, not even once.",
    "layout": [
     [
      1,
@@ -4458,7 +4458,7 @@
    "scene": "#SI_SE13",
    "speaker": "シルファーナ",
    "jp": "あ……そうだったんだ。ごめんな\nさい、私、勘違いしてたのね。",
-   "en": "",
+   "en": "Oh... So that's how it is. I'm sorry. I misunderstood, didn't I?",
    "layout": [
     [
      1,
@@ -4483,7 +4483,7 @@
    "scene": "#SI_SE13",
    "speaker": "レシオン",
    "jp": "俺とセシルって恋人同士に見える\nかな。どう見ても友達同士と思うけ\nど。",
-   "en": "",
+   "en": "Do Cecile and I look like a couple? Anyone can see we're just friends, I'd have thought.",
    "layout": [
     [
      1,
@@ -4508,7 +4508,7 @@
    "scene": "#SI_SE13",
    "speaker": "シルファーナ",
    "jp": "だって……セシルはあなたのこと\n好きみたいだもの。",
-   "en": "",
+   "en": "But... Cecile seems to be in love with you.",
    "layout": [
     [
      1,
@@ -4533,7 +4533,7 @@
    "scene": "#SI_SE13",
    "speaker": "レシオン",
    "jp": "ハハハ……まさか。",
-   "en": "",
+   "en": "Ha ha ha... No way.",
    "layout": [
     [
      1,
@@ -4558,7 +4558,7 @@
    "scene": "#SI_SE13",
    "speaker": "シルファーナ",
    "jp": "それは、絶対間違いないわよ。\n女の私の目から見ても、それは\nはっきり分かるもの。",
-   "en": "",
+   "en": "I'm absolutely certain of it. I'm a woman too, and to my eyes it's perfectly clear.",
    "layout": [
     [
      1,
@@ -4583,7 +4583,7 @@
    "scene": "#SI_SE13",
    "speaker": "レシオン",
    "jp": "うーん……そうかなー？",
-   "en": "",
+   "en": "Hmmm... You really think so?",
    "layout": [
     [
      1,
@@ -4608,7 +4608,7 @@
    "scene": "#SI_SE13",
    "speaker": "シルファーナ",
    "jp": "あの……これから先、命の保証は\n無いんだから、",
-   "en": "",
+   "en": "Um... From here on, there's no guarantee that any of us will live,",
    "layout": [
     [
      1,
@@ -4633,7 +4633,7 @@
    "scene": "#SI_SE13",
    "speaker": "シルファーナ",
    "jp": "今のうちにあなたの気持ちも打ち\n明けたほうがいいと思うわ。",
-   "en": "",
+   "en": "so I think you should tell her how you feel too, while you still can.",
    "layout": [
     [
      1,
@@ -4658,7 +4658,7 @@
    "scene": "#SI_SE13",
    "speaker": "シルファーナ",
    "jp": "そうでないとセシルがかわいそう\n……あっ！",
-   "en": "",
+   "en": "If you don't, I'd feel so sorry for Cecile... Oh!",
    "layout": [
     [
      1,
@@ -4683,7 +4683,7 @@
    "scene": "#SI_SE13",
    "speaker": "セシル",
    "jp": "やっぱりここにいたのね。食事ま\nだなんでしょ。持ってきてあげたん\nだから感謝しなさ……あっ。",
-   "en": "",
+   "en": "I knew you'd be here. You haven't eaten yet, right?[p]I went and brought you your meal, so be grate-- Oh.",
    "layout": [
     [
      1,
@@ -4708,7 +4708,7 @@
    "scene": "#SI_SE13",
    "speaker": "レシオン",
    "jp": "よお、セシル。ありがとう、そこ\nに置いといてくれよ。",
-   "en": "",
+   "en": "Hey, Cecile. Thanks. Just leave it over there, would you?",
    "layout": [
     [
      1,
@@ -4733,7 +4733,7 @@
    "scene": "#SI_SE13",
    "speaker": "セシル",
    "jp": "ハハ……ごめん、邪魔しちゃった\nね。早めに食べなさいよ。",
-   "en": "",
+   "en": "Ha ha... Sorry, I'm interrupting. Don't wait too long to eat, okay?",
    "layout": [
     [
      1,
@@ -4758,7 +4758,7 @@
    "scene": "#SI_SE13",
    "speaker": "シルファーナ",
    "jp": "なんか、誤解されちゃったわね。\nごめんなさい。",
-   "en": "",
+   "en": "I think she got the wrong idea. I'm sorry.",
    "layout": [
     [
      1,
@@ -4783,7 +4783,7 @@
    "scene": "#SI_SE13",
    "speaker": "レシオン",
    "jp": "え、いや別に……",
-   "en": "",
+   "en": "Huh? No, it's fine...",
    "layout": [
     [
      1,
@@ -4808,7 +4808,7 @@
    "scene": "#SI_SE14",
    "speaker": "レシオン",
    "jp": "よお、セシル。",
-   "en": "",
+   "en": "Hey, Cecile.",
    "layout": [
     [
      1,
@@ -4833,7 +4833,7 @@
    "scene": "#SI_SE14",
    "speaker": "セシル",
    "jp": "全く大変なことになっちゃったわ\nね。",
-   "en": "",
+   "en": "Boy, this has turned into a real mess, hasn't it?",
    "layout": [
     [
      1,
@@ -4858,7 +4858,7 @@
    "scene": "#SI_SE14",
    "speaker": "セシル",
    "jp": "まさか自分が、王女様を助けるな\nんて大それたことに関わるとは、夢\nにも思わなかったわ。",
-   "en": "",
+   "en": "Me, mixed up in something as huge as saving the princess? I never even dreamed of it.",
    "layout": [
     [
      1,
@@ -4883,7 +4883,7 @@
    "scene": "#SI_SE14",
    "speaker": "レシオン",
    "jp": "まあな。",
-   "en": "",
+   "en": "I guess not.",
    "layout": [
     [
      1,
@@ -4908,7 +4908,7 @@
    "scene": "#SI_SE14",
    "speaker": "セシル",
    "jp": "あたしたちも、会話交わしたりす\nることになるのかな。やだなー、\n緊張しちゃうよねー。",
-   "en": "",
+   "en": "Do you think we'll have to talk to her and stuff? Oh, nooo, I'll be so nervous!",
    "layout": [
     [
      1,
@@ -4933,7 +4933,7 @@
    "scene": "#SI_SE14",
    "speaker": "レシオン",
    "jp": "ああ、王女様だもんな。失礼のな\nいようにしないと……",
-   "en": "",
+   "en": "Yeah, she is the princess. We'd better mind our manners...",
    "layout": [
     [
      1,
@@ -4958,7 +4958,7 @@
    "scene": "#SI_SE14",
    "speaker": "セシル",
    "jp": "でもパティは、シルファーナ様と\n友達なんだって。なんか、すごいよ\nね。",
-   "en": "",
+   "en": "But Patty says she's friends with Silfana-sama. That's kind of amazing, isn't it?",
    "layout": [
     [
      1,
@@ -4983,7 +4983,7 @@
    "scene": "#SI_SE14",
    "speaker": "レシオン",
    "jp": "友達？　……あ、そうか、団長の\nコネだな。",
-   "en": "",
+   "en": "Friends? ...Oh, right. Through the Commander's connections.",
    "layout": [
     [
      1,
@@ -5008,7 +5008,7 @@
    "scene": "#SI_SE14",
    "speaker": "セシル",
    "jp": "それでね、シルファーナ様って、\nよく雑誌なんかに",
-   "en": "",
+   "en": "And you know how the magazines are always writing that Silfana-sama",
    "layout": [
     [
      1,
@@ -5033,7 +5033,7 @@
    "scene": "#SI_SE14",
    "speaker": "セシル",
    "jp": "『純粋でお優しい』なんて書かれ\nてて、めちゃくちゃ評判いいで\nしょ？",
-   "en": "",
+   "en": "is 'pure and kind'? She's got a crazy good reputation, right?",
    "layout": [
     [
      1,
@@ -5058,7 +5058,7 @@
    "scene": "#SI_SE14",
    "speaker": "セシル",
    "jp": "私って結構あまのじゃくだから、\nどうせ本当は、わがままで嫌な女に\n違いないって思ってたの。",
-   "en": "",
+   "en": "I'm contrary, so I figured she just had to be some selfish, nasty woman in real life.",
    "layout": [
     [
      1,
@@ -5083,7 +5083,7 @@
    "scene": "#SI_SE14",
    "speaker": "セシル",
    "jp": "でもね、パティに言わせると、本\n当にいい娘なんだって。",
-   "en": "",
+   "en": "But to hear Patty tell it, she's a genuinely nice girl.",
    "layout": [
     [
      1,
@@ -5108,7 +5108,7 @@
    "scene": "#SI_SE14",
    "speaker": "レシオン",
    "jp": "そうかー。パティがお世辞を言う\nとは思えないもんなー。",
-   "en": "",
+   "en": "Huh. Well, I can't picture Patty flattering anybody.",
    "layout": [
     [
      1,
@@ -5133,7 +5133,7 @@
    "scene": "#SI_SE14",
    "speaker": "セシル",
    "jp": "しかも、グラビアの通りで、本物\nもとんでもなく可愛いらしいの。",
-   "en": "",
+   "en": "And they say she's just like her photo spreads. Outrageously cute in person, too.",
    "layout": [
     [
      1,
@@ -5158,7 +5158,7 @@
    "scene": "#SI_SE14",
    "speaker": "レシオン",
    "jp": "ふーん。まあ、目の保養をするい\nいチャンスかもな。",
-   "en": "",
+   "en": "Hmm. Well, could be a good chance to feast my eyes.",
    "layout": [
     [
      1,
@@ -5183,7 +5183,7 @@
    "scene": "#SI_SE14",
    "speaker": "セシル",
    "jp": "ま、あなたの鼻の下が伸びる様子\nが目に浮かぶわね。",
-   "en": "",
+   "en": "Well, I can just picture you drooling over her.",
    "layout": [
     [
      1,
@@ -5208,7 +5208,7 @@
    "scene": "#SI_SE14",
    "speaker": "レシオン",
    "jp": "おいおい、俺は純粋に、庶民の好\n奇心で物を言ってるだけだよ。相手\nは王女様だぞ？",
-   "en": "",
+   "en": "Hey, hey, I'm speaking purely out of a commoner's curiosity. She's the princess, remember?",
    "layout": [
     [
      1,
@@ -5233,7 +5233,7 @@
    "scene": "#SI_SE15",
    "speaker": "レシオン",
    "jp": "よお、セシルじゃないか。……星\nを眺めてるのか、意外に風流だった\nんだな。",
-   "en": "",
+   "en": "Hey, if it isn't Cecile. ...Stargazing? I never knew you had a poetic side.",
    "layout": [
     [
      1,
@@ -5258,7 +5258,7 @@
    "scene": "#SI_SE15",
    "speaker": "セシル",
    "jp": "何、浮かれてるのよ。そんなん\nじゃないわよ。",
-   "en": "",
+   "en": "What are you so giddy about? It's nothing like that.",
    "layout": [
     [
      1,
@@ -5283,7 +5283,7 @@
    "scene": "#SI_SE15",
    "speaker": "レシオン",
    "jp": "お、おい何だよ。やけにからむ\nな。",
-   "en": "",
+   "en": "H-hey, what's that for? You're awfully prickly.",
    "layout": [
     [
      1,
@@ -5308,7 +5308,7 @@
    "scene": "#SI_SE15",
    "speaker": "セシル",
    "jp": "あんたこそ、最近増長してるん\nじゃないの？　みっともないわよ、\n急に女の子にもててるからって。",
-   "en": "",
+   "en": "You're the one with the big head! Girls suddenly like you, and it shows. How embarrassing.",
    "layout": [
     [
      1,
@@ -5333,7 +5333,7 @@
    "scene": "#SI_SE15",
    "speaker": "セシル",
    "jp": "あんたがもてる男だったってのは\n新発見だったわよ。",
-   "en": "",
+   "en": "You, a ladies' man. Now that was a brand-new discovery.",
    "layout": [
     [
      1,
@@ -5358,7 +5358,7 @@
    "scene": "#SI_SE15",
    "speaker": "レシオン",
    "jp": "おい、引っ掛かること言うな。\n一体俺が誰にもててるんだ。",
-   "en": "",
+   "en": "Hey, what's that supposed to mean? Who is it that likes me, exactly?",
    "layout": [
     [
      1,
@@ -5383,7 +5383,7 @@
    "scene": "#SI_SE15",
    "speaker": "セシル",
    "jp": "シルファは確実よね。でも、まさ\nかとは思うけど、その気にならない\nほうがいいわよ。",
-   "en": "",
+   "en": "Silfa, that's for sure. I doubt you would, but you'd better not get any ideas.",
    "layout": [
     [
      1,
@@ -5408,7 +5408,7 @@
    "scene": "#SI_SE15",
    "speaker": "セシル",
    "jp": "あの娘はあくまでもプリンセスな\nんだから。",
-   "en": "",
+   "en": "That girl's a princess, first and last.",
    "layout": [
     [
      1,
@@ -5433,7 +5433,7 @@
    "scene": "#SI_SE15",
    "speaker": "レシオン",
    "jp": "ま…まさかそんなことないだろ！",
-   "en": "",
+   "en": "N-no way, that can't be true!",
    "layout": [
     [
      1,
@@ -5458,7 +5458,7 @@
    "scene": "#SI_SE15",
    "speaker": "セシル",
    "jp": "ルルちゃんもあなたには憧れてる\nみたいだし……パティはああいう娘\nだから良く分からないけど……",
-   "en": "",
+   "en": "Lulu-chan seems to look up to you, too... Patty is Patty, so it's hard to tell with her...",
    "layout": [
     [
      1,
@@ -5483,7 +5483,7 @@
    "scene": "#SI_SE15",
    "speaker": "セシル",
    "jp": "あ、それとアリシアはかなり脈が\nあるわよね……あれはきてるなー。",
-   "en": "",
+   "en": "Oh, and you've got a real shot with Alicia... Yep, she's got it bad.",
    "layout": [
     [
      1,
@@ -5508,7 +5508,7 @@
    "scene": "#SI_SE15",
    "speaker": "レシオン",
    "jp": "おい……いい加減なことばっかり\nいうなよ。",
-   "en": "",
+   "en": "Hey... Quit making stuff up.",
    "layout": [
     [
      1,
@@ -5533,7 +5533,7 @@
    "scene": "#SI_SE15",
    "speaker": "セシル",
    "jp": "あんたこそ、本気で気づいてない\nの？　少しはアンテナ張りめぐらせ\nなさいよ。",
-   "en": "",
+   "en": "You mean you seriously haven't noticed? Open your eyes for once!",
    "layout": [
     [
      1,
@@ -5558,7 +5558,7 @@
    "scene": "#SI_SE15",
    "speaker": "レシオン",
    "jp": "仮にそうだとしても、お前にそん\nなことで文句言われる筋合いは無い\nだろ？　一体何怒ってるんだよ。",
-   "en": "",
+   "en": "Even if that's true, what right do you have to complain about it? What are you so mad about?",
    "layout": [
     [
      1,
@@ -5583,7 +5583,7 @@
    "scene": "#SI_SE15",
    "speaker": "セシル",
    "jp": "別に怒っちゃいないわよ。みっと\nもないって忠告しただけ！",
-   "en": "",
+   "en": "I'm not mad! I'm just warning you that it's embarrassing!",
    "layout": [
     [
      1,
@@ -5608,7 +5608,7 @@
    "scene": "#SI_SE15",
    "speaker": "レシオン",
    "jp": "……それじゃ、俺にどうしろって\n言うんだよ。",
-   "en": "",
+   "en": "...So what do you want me to do about it?",
    "layout": [
     [
      1,
@@ -5633,7 +5633,7 @@
    "scene": "#SI_SE15",
    "speaker": "セシル",
    "jp": "それは……そうね、とりあえず女\nの子の気持ちを傷つけないように気\nをつけたほうがいいってことよ。",
-   "en": "",
+   "en": "Well... let's see. For starters, you'd better be careful not to hurt any girl's feelings.",
    "layout": [
     [
      1,
@@ -5658,7 +5658,7 @@
    "scene": "#SI_SE15",
    "speaker": "レシオン",
    "jp": "わ……分かったよ。",
-   "en": "",
+   "en": "A-all right, I get it.",
    "layout": [
     [
      1,
@@ -5683,7 +5683,7 @@
    "scene": "#SI_SE15",
    "speaker": "セシル",
    "jp": "あんた、そういうことに鈍感だか\nらね。",
-   "en": "",
+   "en": "Because you are dense about these things.",
    "layout": [
     [
      1,
@@ -5708,7 +5708,7 @@
    "scene": "#SI_SE16",
    "speaker": "セシル",
    "jp": "あ、ここにいたんだ。",
-   "en": "",
+   "en": "Oh, here you are.",
    "layout": [
     [
      1,
@@ -5733,7 +5733,7 @@
    "scene": "#SI_SE16",
    "speaker": "レシオン",
    "jp": "お、セシルか。何か用か？",
-   "en": "",
+   "en": "Oh, Cecile. Need something?",
    "layout": [
     [
      1,
@@ -5758,7 +5758,7 @@
    "scene": "#SI_SE16",
    "speaker": "セシル",
    "jp": "え……べ、別に。",
-   "en": "",
+   "en": "Huh...? N-not really.",
    "layout": [
     [
      1,
@@ -5783,7 +5783,7 @@
    "scene": "#SI_SE16",
    "speaker": "レシオン",
    "jp": "……何か用なんだろ。それも何か\n言いにくいことで。",
-   "en": "",
+   "en": "...You do need something. And it's something that's hard to say.",
    "layout": [
     [
      1,
@@ -5808,7 +5808,7 @@
    "scene": "#SI_SE16",
    "speaker": "セシル",
    "jp": "ハハ、だてに腐れ縁してないわ\nね。あのね、これいるかなって\n思って。",
-   "en": "",
+   "en": "Ha ha, we're not stuck with each other for nothing. Um, I thought you might want this.",
    "layout": [
     [
      1,
@@ -5833,7 +5833,7 @@
    "scene": "#SI_SE16",
    "speaker": "レシオン",
    "jp": "え？　それ、お守り……だよな。\n俺に？",
-   "en": "",
+   "en": "Huh? That's... a charm, right? For me?",
    "layout": [
     [
      1,
@@ -5858,7 +5858,7 @@
    "scene": "#SI_SE16",
    "speaker": "セシル",
    "jp": "うん……",
-   "en": "",
+   "en": "Yeah...",
    "layout": [
     [
      1,
@@ -5883,7 +5883,7 @@
    "scene": "#SI_SE16",
    "speaker": "レシオン",
    "jp": "ええと……確か、卒業旅行の時に\n買った奴だろ。",
-   "en": "",
+   "en": "Let's see... You bought that on our graduation trip, didn't you?",
    "layout": [
     [
      1,
@@ -5908,7 +5908,7 @@
    "scene": "#SI_SE16",
    "speaker": "セシル",
    "jp": "あ、覚えてた？",
-   "en": "",
+   "en": "Oh, you remember?",
    "layout": [
     [
      1,
@@ -5933,7 +5933,7 @@
    "scene": "#SI_SE16",
    "speaker": "レシオン",
    "jp": "だって、うれしそうに俺に見せた\nじゃないか。気に入ってたんだろ、\n何で俺に？",
-   "en": "",
+   "en": "Well, you were so happy when you showed it to me. You love that thing. Why give it to me?",
    "layout": [
     [
      1,
@@ -5958,7 +5958,7 @@
    "scene": "#SI_SE16",
    "speaker": "セシル",
    "jp": "え……だって、隊長のあなたが\n持ってたほうがいいと思って……\nみんなの命を預かってることだし。",
-   "en": "",
+   "en": "Well... You're the captain, so you should have it... You hold everyone's lives in your hands.",
    "layout": [
     [
      1,
@@ -5983,7 +5983,7 @@
    "scene": "#SI_SE16",
    "speaker": "レシオン",
    "jp": "そうか……そういや、お前に物も\nらうのって初めてだよな。",
-   "en": "",
+   "en": "I see... You know, this is the first time you've ever given me anything.",
    "layout": [
     [
      1,
@@ -6008,7 +6008,7 @@
    "scene": "#SI_SE16",
    "speaker": "セシル",
    "jp": "あ、そうだっけ？　ま、日頃お世\n話になってるお礼だと思ってよ。",
-   "en": "",
+   "en": "Oh, is it? Well, just think of it as thanks for everything you do for me.",
    "layout": [
     [
      1,
@@ -6033,7 +6033,7 @@
    "scene": "#SI_SE16",
    "speaker": "レシオン",
    "jp": "うん……分かった。ありがとう、\n大事にするよ。",
-   "en": "",
+   "en": "Yeah... Okay. Thank you. I'll take good care of it.",
    "layout": [
     [
      1,
@@ -6058,7 +6058,7 @@
    "scene": "#SI_SE16",
    "speaker": "セシル",
    "jp": "何かお返し期待しちゃおかな。あ\nたしだって、あんたから物もらった\nこと無いもんね。",
-   "en": "",
+   "en": "Maybe I'll expect something in return. You've never given me anything either, you know!",
    "layout": [
     [
      1,
@@ -6083,7 +6083,7 @@
    "scene": "#SI_SE17",
    "speaker": "レシオン",
    "jp": "（お、水の音がするぞ……。これは\nひょっとして……）",
-   "en": "",
+   "en": "(Oh, I hear water... Could this be...?)",
    "layout": [
     [
      0,
@@ -6108,7 +6108,7 @@
    "scene": "#SI_SE17",
    "speaker": "セシル",
    "jp": "あ！",
-   "en": "",
+   "en": "Ah!",
    "layout": [
     [
      1,
@@ -6133,7 +6133,7 @@
    "scene": "#SI_SE17",
    "speaker": "レシオン",
    "jp": "よお、セシル。泳いでたのか。",
-   "en": "",
+   "en": "Hey, Cecile. Having a swim?",
    "layout": [
     [
      1,
@@ -6158,7 +6158,7 @@
    "scene": "#SI_SE17",
    "speaker": "セシル",
    "jp": "うん、せっかくプールがあるんだ\nから、一度は泳いでみようと思って\nね。",
-   "en": "",
+   "en": "Yeah. We've got a pool and everything, so I figured I should try it at least once.",
    "layout": [
     [
      1,
@@ -6183,7 +6183,7 @@
    "scene": "#SI_SE17",
    "speaker": "レシオン",
    "jp": "うーん、そうだな。",
-   "en": "",
+   "en": "Hmmm, good point.",
    "layout": [
     [
      1,
@@ -6208,7 +6208,7 @@
    "scene": "#SI_SE17",
    "speaker": "セシル",
    "jp": "ちょっと……何、ちらちら見てる\nのよ。ばれてるわよ、視線の行方。",
-   "en": "",
+   "en": "Hey... What are you sneaking peeks at? I can tell exactly where your eyes are going.",
    "layout": [
     [
      1,
@@ -6233,7 +6233,7 @@
    "scene": "#SI_SE17",
    "speaker": "レシオン",
    "jp": "な…何言ってんだよ。いまさらお\n前の水着姿見たって仕方ないだろ。",
-   "en": "",
+   "en": "Wh-what are you talking about? Like seeing you in a swimsuit is any big deal.",
    "layout": [
     [
      1,
@@ -6258,7 +6258,7 @@
    "scene": "#SI_SE17",
    "speaker": "レシオン",
    "jp": "初等部の頃、近所の川で散々泳い\nだ仲なんだから。",
-   "en": "",
+   "en": "We swam in the river by our houses all the time back in primary school.",
    "layout": [
     [
      1,
@@ -6283,7 +6283,7 @@
    "scene": "#SI_SE17",
    "speaker": "セシル",
    "jp": "初等部って……あんたねー。あの\n頃と一緒にしないでよ。体の発育の\n度合いがまるっきり違うんだから。",
-   "en": "",
+   "en": "Primary school...? Give me a break! I'm not built like I was back then, you know!",
    "layout": [
     [
      1,
@@ -6308,7 +6308,7 @@
    "scene": "#SI_SE17",
    "speaker": "セシル",
    "jp": "それって、すごく失礼な発言よ。",
-   "en": "",
+   "en": "That was an incredibly rude thing to say.",
    "layout": [
     [
      1,
@@ -6333,7 +6333,7 @@
    "scene": "#SI_SE17",
    "speaker": "レシオン",
    "jp": "それは、そうなんだよな。どれど\nれ。",
-   "en": "",
+   "en": "Now that you mention it, you're right. Let's have a look.",
    "layout": [
     [
      1,
@@ -6358,7 +6358,7 @@
    "scene": "#SI_SE17",
    "speaker": "セシル",
    "jp": "ちょっと……止めてよ、恥ずかし\nいでしょ！　少し見ないあいだに、\n変態になったんじゃないの！？",
-   "en": "",
+   "en": "Hey... stop it, that's embarrassing![p]I take my eyes off you for a bit, and you turn into a pervert!?",
    "layout": [
     [
      1,
@@ -6383,7 +6383,7 @@
    "scene": "#SI_SE17",
    "speaker": "レシオン",
    "jp": "ひどい言いようだな。分かった、\n変態男は立ち去るよ。",
-   "en": "",
+   "en": "That's a terrible thing to call me. Fine, the pervert will be on his way.",
    "layout": [
     [
      1,
@@ -6408,7 +6408,7 @@
    "scene": "#SI_SE17",
    "speaker": "セシル",
    "jp": "全くもう……初等部の頃とは違う\nのね、あなたも。",
-   "en": "",
+   "en": "Honestly... You're not like you were in primary school either, are you?",
    "layout": [
     [
      1,
@@ -6433,7 +6433,7 @@
    "scene": "#SI_SE18",
    "speaker": "セシル",
    "jp": "すっごい湖…！　きれい、水澄ん\nでるね。",
-   "en": "",
+   "en": "What an amazing lake...! It's beautiful. The water's so clear.",
    "layout": [
     [
      1,
@@ -6458,7 +6458,7 @@
    "scene": "#SI_SE18",
    "speaker": "レシオン",
    "jp": "ここって、セラで一番高いところ\nにある湖なんだってね。",
-   "en": "",
+   "en": "They say this is the highest lake in all of Cera.",
    "layout": [
     [
      1,
@@ -6483,7 +6483,7 @@
    "scene": "#SI_SE18",
    "speaker": "セシル",
    "jp": "ふーん。どうやって水が溜まった\nんだろうね？",
-   "en": "",
+   "en": "Huh. I wonder how the water collected up here.",
    "layout": [
     [
      1,
@@ -6508,7 +6508,7 @@
    "scene": "#SI_SE18",
    "speaker": "レシオン",
    "jp": "あ、そうか。流れてくる川もなさ\nそうだし……チロルさんなら、わか\nるんだろうけど。",
-   "en": "",
+   "en": "Oh, good point. I don't see any river flowing in... I bet Tirol-san would know.",
    "layout": [
     [
      1,
@@ -6533,7 +6533,7 @@
    "scene": "#SI_SE18",
    "speaker": "レシオン",
    "jp": "……あれ、なにしてるのセシル？",
-   "en": "",
+   "en": "...Huh? What are you doing, Cecile?",
    "layout": [
     [
      1,
@@ -6558,7 +6558,7 @@
    "scene": "#SI_SE18",
    "speaker": "セシル",
    "jp": "んー？　ここがセラで一番高いの\nなら、弓が星まで届くかと思って。",
-   "en": "",
+   "en": "Hmm? If this is the highest place in Cera, I thought my arrow might reach the stars.",
    "layout": [
     [
      1,
@@ -6583,7 +6583,7 @@
    "scene": "#SI_SE18",
    "speaker": "レシオン",
    "jp": "ま、まさか……そりゃセシルの弓\nの腕は認めるけど、星までなんて…",
-   "en": "",
+   "en": "C-come on... I'll admit you're good with a bow, Cecile, but the stars...?",
    "layout": [
     [
      1,
@@ -6608,7 +6608,7 @@
    "scene": "#SI_SE18",
    "speaker": "セシル",
    "jp": "あら、聞いたことない？　天に向\nかって弓を射た名人の話を。",
-   "en": "",
+   "en": "Oh, haven't you heard? The story of the master archer who shot at the heavens.",
    "layout": [
     [
      1,
@@ -6633,7 +6633,7 @@
    "scene": "#SI_SE18",
    "speaker": "レシオン",
    "jp": "ありゃおとぎばなしだろ。",
-   "en": "",
+   "en": "That's just a fairy tale.",
    "layout": [
     [
      1,
@@ -6658,7 +6658,7 @@
    "scene": "#SI_SE18",
    "speaker": "レシオン",
    "jp": "ふたつあったカーサのひとつを射\n落として、このセラをすごしやすい\n星にしたって……",
-   "en": "",
+   "en": "There were two Carsas, he shot one down, and that made Cera a pleasant world to live on...",
    "layout": [
     [
      1,
@@ -6683,7 +6683,7 @@
    "scene": "#SI_SE18",
    "speaker": "セシル",
    "jp": "まあ、見てなさいって。",
-   "en": "",
+   "en": "Oh, just watch me.",
    "layout": [
     [
      1,
@@ -6708,7 +6708,7 @@
    "scene": "#SI_SE18",
    "speaker": "レシオン",
    "jp": "（うわ、本当に構えているよ……\nでも、弓を構えてるセシルって、\n姿勢いいよなあ）",
-   "en": "",
+   "en": "(Whoa, she's really taking aim... But Cecile sure has good posture when she draws a bow.)",
    "layout": [
     [
      0,
@@ -6733,7 +6733,7 @@
    "scene": "#SI_SE18",
    "speaker": "レシオン",
    "jp": "（……ほら、やっぱり何も……）",
-   "en": "",
+   "en": "(...See? Nothing's happening...)",
    "layout": [
     [
      0,
@@ -6758,7 +6758,7 @@
    "scene": "#SI_SE18",
    "speaker": "レシオン",
    "jp": "って、おい！　何か落ちてきた\nぞ！　うわ、湖に……",
-   "en": "",
+   "en": "Wait, hey! Something's falling! Whoa, it's headed for the lake...",
    "layout": [
     [
      1,
@@ -6783,7 +6783,7 @@
    "scene": "#SI_SE18",
    "speaker": "セシル",
    "jp": "やったあ！　結構できるもんじゃ\nない。この分だと伝説も本当だった\nのかもねー。",
-   "en": "",
+   "en": "I did iiit! So it can be done after all. At this rate, maybe the legend was true, too.",
    "layout": [
     [
      1,
@@ -6808,7 +6808,7 @@
    "scene": "#SI_SE18",
    "speaker": "レシオン",
    "jp": "セシル、今、降ってきたのなん\nだ！？　それにそのオーブは！？",
-   "en": "",
+   "en": "Cecile, what just fell out of the sky!? And what's that Orb!?",
    "layout": [
     [
      1,
@@ -6833,7 +6833,7 @@
    "scene": "#SI_SE18",
    "speaker": "セシル",
    "jp": "次の戦闘で教えてあげるわよ。\nまあ、弓術実技Ｃランクのあなた\nには無理でしょうけど。",
-   "en": "",
+   "en": "I'll show you in the next battle.[p]Not that you could pull it off with your C rank in practical archery.",
    "layout": [
     [
      1,
@@ -6858,7 +6858,7 @@
    "scene": "#SI_SE18",
    "speaker": "レシオン",
    "jp": "く、くそー。",
-   "en": "",
+   "en": "A-aw, come ooon...",
    "layout": [
     [
      1,
@@ -6883,7 +6883,7 @@
    "scene": "#SI_SE19",
    "speaker": "セシル",
    "jp": "来たわよ！　大丈夫、あたしと\nあんたの手にかかれば、あっという\n間だって。",
-   "en": "",
+   "en": "Here they come! Don't worry, with you and me on the job, it'll be over in no time.",
    "layout": [
     [
      1,
@@ -6908,7 +6908,7 @@
    "scene": "#SI_SE20",
    "speaker": "セシル",
    "jp": "こういう原っぱ見ると、昔を思い\n出すよね。あ、あなたはいい思い出\n少ないか。",
-   "en": "",
+   "en": "A field like this takes me back. Oh, but you don't have many good memories, do you?",
    "layout": [
     [
      1,
@@ -6933,7 +6933,7 @@
    "scene": "#SI_SE20",
    "speaker": "セシル",
    "jp": "ハハ、戻ろっか？",
-   "en": "",
+   "en": "Ha ha. Shall we head back?",
    "layout": [
     [
      1,
@@ -6958,7 +6958,7 @@
    "scene": "#SI_SE21",
    "speaker": "セシル",
    "jp": "ねえ。まだこんなところに用があ\nるの？　一応、船の補給は済ませて\nおくけど。",
-   "en": "",
+   "en": "Hey, do you still have business in a place like this? I'll get the ship resupplied, anyway.",
    "layout": [
     [
      1,
@@ -6983,7 +6983,7 @@
    "scene": "#SI_SE21",
    "speaker": "セシル",
    "jp": "やることはたくさんあるんだから\nね！",
-   "en": "",
+   "en": "We've got plenty to do, you know!",
    "layout": [
     [
      1,
@@ -7008,7 +7008,7 @@
    "scene": "#SI_SE22",
    "speaker": "セシル",
    "jp": "今はモンスターいないのね。",
-   "en": "",
+   "en": "No monsters here now, I see.",
    "layout": [
     [
      1,
@@ -7033,7 +7033,7 @@
    "scene": "#SI_SE22",
    "speaker": "セシル",
    "jp": "前、抜けたときはモンスターの巣\nだったのに、普段はこんなにきれい\nな森なのね。",
-   "en": "",
+   "en": "It was a monster nest when we came through before, but it's normally such a pretty forest.",
    "layout": [
     [
      1,
@@ -7058,7 +7058,7 @@
    "scene": "#SI_SE22",
    "speaker": "セシル",
    "jp": "安心したわ、戻りましょ。",
-   "en": "",
+   "en": "That's a relief. Let's head back.",
    "layout": [
     [
      1,
@@ -7083,7 +7083,7 @@
    "scene": "#SI_SE23",
    "speaker": "セシル",
    "jp": "こんなところまで、潮の匂いがす\nる……暑いのは苦手だけどさ、今年\nは海に行きたいよね。",
-   "en": "",
+   "en": "You can smell the sea even out here...[p]I'm no good with heat, but we should go to the beach this year, don't you think?",
    "layout": [
     [
      1,
@@ -7108,7 +7108,7 @@
    "scene": "#SI_SE23",
    "speaker": "セシル",
    "jp": "これが無事終わったらさ。",
-   "en": "",
+   "en": "Once this is all safely over, I mean.",
    "layout": [
     [
      1,
@@ -7133,7 +7133,7 @@
    "scene": "#SI_SE23",
    "speaker": "セシル",
    "jp": "……船に戻ろう？",
-   "en": "",
+   "en": "...Let's go back to the ship, okay?",
    "layout": [
     [
      1,
@@ -7158,7 +7158,7 @@
    "scene": "#SI_SE24",
    "speaker": "セシル",
    "jp": "ここって見晴らしいいかと思って\nたけど、けっこう岩とか露出してる\nのね。",
-   "en": "",
+   "en": "I thought you could see for miles here, but look at all those rocks sticking up.",
    "layout": [
     [
      1,
@@ -7183,7 +7183,7 @@
    "scene": "#SI_SE24",
    "speaker": "セシル",
    "jp": "モンスターとか隠れてないかな。\nまあ、おとなしくしている分には構\nわないんだけど。",
-   "en": "",
+   "en": "Are there monsters hiding, I wonder? Well, I don't mind, as long as they behave themselves.",
    "layout": [
     [
      1,
@@ -7208,7 +7208,7 @@
    "scene": "#SI_SE24",
    "speaker": "セシル",
    "jp": "戻ろっか。",
-   "en": "",
+   "en": "Let's head back.",
    "layout": [
     [
      1,
@@ -7233,7 +7233,7 @@
    "scene": "#SI_SE25",
    "speaker": "セシル",
    "jp": "こんな辺境で、モンスターって何\nしているのかしらね。今度あった時\nに聞いてみようかしら。",
-   "en": "",
+   "en": "What do monsters even do way out here in the sticks? Maybe I'll ask next time I meet one.",
    "layout": [
     [
      1,
@@ -7258,7 +7258,7 @@
    "scene": "#SI_SE25",
    "speaker": "セシル",
    "jp": "あまり側によったことないけど。",
-   "en": "",
+   "en": "Not that I've ever gotten very close to one.",
    "layout": [
     [
      1,
@@ -7283,7 +7283,7 @@
    "scene": "#SI_SE25",
    "speaker": "セシル",
    "jp": "まあ、今はいないようだし、船に\n戻ろう？",
-   "en": "",
+   "en": "Well, there don't seem to be any now, so let's go back to the ship, okay?",
    "layout": [
     [
      1,
@@ -7308,7 +7308,7 @@
    "scene": "#SI_SE26",
    "speaker": "セシル",
    "jp": "……よかったあ、モンスターいな\nいみたい。",
-   "en": "",
+   "en": "...Oh, goood. Doesn't look like there are any monsters.",
    "layout": [
     [
      1,
@@ -7333,7 +7333,7 @@
    "scene": "#SI_SE26",
    "speaker": "セシル",
    "jp": "こういう視界のよくないところ\nだと、弓って使いづらいのよね。\n知ってた？",
-   "en": "",
+   "en": "It's hard to use a bow in places like this, where you can't see well. Did you know that?",
    "layout": [
     [
      1,
@@ -7358,7 +7358,7 @@
    "scene": "#SI_SE26",
    "speaker": "セシル",
    "jp": "アハッ、冗談よ。あんただってそ\nれぐらい知ってるわよねぇ。",
-   "en": "",
+   "en": "Aha! Just kidding. Even you know that much, right?",
    "layout": [
     [
      1,
@@ -7383,7 +7383,7 @@
    "scene": "#SI_SE26",
    "speaker": "セシル",
    "jp": "さあ、モンスターに襲われる前に\n戻りましょ。",
-   "en": "",
+   "en": "Come on, let's head back before the monsters attack us.",
    "layout": [
     [
      1,
@@ -7408,7 +7408,7 @@
    "scene": "#SI_SE27",
    "speaker": "セシル",
    "jp": "団長の指示じゃなきゃ、絶対こ\nんなところ来ることはなかったの\nにね。",
-   "en": "",
+   "en": "If not for the Commander's orders, I never would've come to a place like this.",
    "layout": [
     [
      1,
@@ -7433,7 +7433,7 @@
    "scene": "#SI_SE27",
    "speaker": "セシル",
    "jp": "モンスターもいないし、船に戻り\nましょう。",
-   "en": "",
+   "en": "There aren't any monsters either, so let's go back to the ship.",
    "layout": [
     [
      1,
@@ -7458,7 +7458,7 @@
    "scene": "#SI_SE28",
    "speaker": "セシル",
    "jp": "今度来るときは、すべて決着をつ\nけておきたいな。",
-   "en": "",
+   "en": "Next time we come here, I want to have everything settled.",
    "layout": [
     [
      1,
@@ -7483,7 +7483,7 @@
    "scene": "#SI_SE28",
    "speaker": "セシル",
    "jp": "そしたら、ゆっくり買い物とかも\nできるし。今はお尋ね者だもんね。",
-   "en": "",
+   "en": "Then we can take our time and go shopping and stuff. Right now we're wanted criminals.",
    "layout": [
     [
      1,
@@ -7508,7 +7508,7 @@
    "scene": "#SI_SE28",
    "speaker": "セシル",
    "jp": "さ、こそっと戻ろ？",
-   "en": "",
+   "en": "Okay, let's sneak on back.",
    "layout": [
     [
      1,
@@ -7533,7 +7533,7 @@
    "scene": "#SI_SE29",
    "speaker": "セシル",
    "jp": "もう！　こんなところに何の用が\nあるのよ！　余計なもめ事増やすだ\nけじゃない。",
-   "en": "",
+   "en": "Oh, come on! What business do you have here!? You're just asking for more trouble!",
    "layout": [
     [
      1,
@@ -7558,7 +7558,7 @@
    "scene": "#SI_SE29",
    "speaker": "セシル",
    "jp": "さっさと戻りましょ。",
-   "en": "",
+   "en": "Let's get out of here, and make it quick.",
    "layout": [
     [
      1,
@@ -7583,7 +7583,7 @@
    "scene": "#SI_SE30",
    "speaker": "セシル",
    "jp": "あたしは信心深い方じゃなかった\nから、あまり来た事はなかったな。",
-   "en": "",
+   "en": "I was never the religious type, so I haven't been here all that much.",
    "layout": [
     [
      1,
@@ -7608,7 +7608,7 @@
    "scene": "#SI_SE30",
    "speaker": "セシル",
    "jp": "小さいころは、あなたと一緒に\n行っていたのにね。",
-   "en": "",
+   "en": "Even though I used to go with you when we were little.",
    "layout": [
     [
      1,
@@ -7633,7 +7633,7 @@
    "scene": "#SI_SE30",
    "speaker": "セシル",
    "jp": "はい、さっさと出ましょ？",
-   "en": "",
+   "en": "Okay, let's get out of here, and fast.",
    "layout": [
     [
      1,
@@ -7658,7 +7658,7 @@
    "scene": "#SI_SE31",
    "speaker": "セシル",
    "jp": "ルルちゃんってすごいわよね。\nなんでこんな遺跡や箱船の事知って\nいるのかしら……",
-   "en": "",
+   "en": "Lulu-chan's amazing. How does she know about these ruins and the ark, I wonder...",
    "layout": [
     [
      1,
@@ -7683,7 +7683,7 @@
    "scene": "#SI_SE31",
    "speaker": "セシル",
    "jp": "ううん、疑っているんじゃないの\nよ、ただ本当に不思議……かわいい\n娘だしねっ。",
-   "en": "",
+   "en": "No, it's not that I doubt her. It's just a real mystery... And she's such a cute girl!",
    "layout": [
     [
      1,
@@ -7708,7 +7708,7 @@
    "scene": "#SI_SE31",
    "speaker": "セシル",
    "jp": "あーあ、先戻ってるわよ。",
-   "en": "",
+   "en": "Oh, well. I'm heading back first.",
    "layout": [
     [
      1,
@@ -7733,7 +7733,7 @@
    "scene": "#SI_SE32",
    "speaker": "セシル",
    "jp": "あたしも噂でしか知らなかった\nけど、すごいところよね、ここ。\n良く住めるわよねー。",
-   "en": "",
+   "en": "I'd only heard rumors, but this is some place, isn't it? I'm amazed anyone can live here.",
    "layout": [
     [
      1,
@@ -7758,7 +7758,7 @@
    "scene": "#SI_SE32",
    "speaker": "セシル",
    "jp": "アリシアは何を思いながら、ここ\nで育ったのかしら……",
-   "en": "",
+   "en": "I wonder what went through Alicia's mind, growing up here...",
    "layout": [
     [
      1,
@@ -7783,7 +7783,7 @@
    "scene": "#SI_SE32",
    "speaker": "セシル",
    "jp": "気になる？　そうでしょうね……\n先、戻ってるね。",
-   "en": "",
+   "en": "Curious about her? I figured you would be... I'll head back ahead of you.",
    "layout": [
     [
      1,
@@ -7808,7 +7808,7 @@
    "scene": "#SI_SE33",
    "speaker": "セシル",
    "jp": "たしかに『闇の塔』はすごいよ\nね、チロルさんじゃなくても、感\n動するわよ。",
-   "en": "",
+   "en": "The 'Dark Tower' really is amazing. You don't have to be Tirol-san to be moved by it.",
    "layout": [
     [
      1,
@@ -7833,7 +7833,7 @@
    "scene": "#SI_SE33",
    "speaker": "セシル",
    "jp": "さあ急ぎましょう。『闇の日』\nとの競争よ。",
-   "en": "",
+   "en": "Come on, let's hurry. We're in a race with the 'Dark Day'.",
    "layout": [
     [
      1,
@@ -7858,7 +7858,7 @@
    "scene": "#SI_SE34",
    "speaker": "セシル",
    "jp": "『神のひつぎ』に寝ているカーサ\n神って、実は幸せなやつなのかも\nね。",
-   "en": "",
+   "en": "You know, maybe the god Carsa, asleep in 'God's Coffin', is actually a lucky guy.",
    "layout": [
     [
      1,
@@ -7883,7 +7883,7 @@
    "scene": "#SI_SE34",
    "speaker": "セシル",
    "jp": "だって自分の最愛の人と、ずっと\n一緒にいれらるわけじゃない？　う\nらやましいわよねえ。",
-   "en": "",
+   "en": "I mean, he gets to be with the one he loves most, forever and ever. I'm so jealous.",
    "layout": [
     [
      1,
@@ -7908,7 +7908,7 @@
    "scene": "#SI_SE34",
    "speaker": "セシル",
    "jp": "あたしも…好きな人とだったら…",
-   "en": "",
+   "en": "If it was with someone I loved... I'd...",
    "layout": [
     [
      1,
@@ -7933,7 +7933,7 @@
    "scene": "#SI_SE34",
    "speaker": "セシル",
    "jp": "な、なに言ってんだろ、あたし。\n帰る！",
-   "en": "",
+   "en": "Wh-what am I saying!? I'm going back!",
    "layout": [
     [
      1,
@@ -7958,7 +7958,7 @@
    "scene": "#SI_SE35",
    "speaker": "セシル",
    "jp": "便利なんだけどねえ、やっぱり離\nれ離れになっちゃうかもしれないっ\nて、怖いよね。",
-   "en": "",
+   "en": "It's handy and all, but it's scary to think we might end up separated, isn't it?",
    "layout": [
     [
      1,
@@ -7983,7 +7983,7 @@
    "scene": "#SI_SE35",
    "speaker": "セシル",
    "jp": "あなたもやっぱり怖い？",
-   "en": "",
+   "en": "Are you scared too?",
    "layout": [
     [
      1,
@@ -8008,7 +8008,7 @@
    "scene": "#SI_SE35",
    "speaker": "セシル",
    "jp": "本当はシルファと離れたくないだ\nけじゃないの、全く…戻りましょ！",
-   "en": "",
+   "en": "I bet you just don't want to be separated from Silfa. Honestly... Let's head back!",
    "layout": [
     [
      1,
@@ -8033,7 +8033,7 @@
    "scene": "#SI_SE36",
    "speaker": "セシル",
    "jp": "洗礼のとき以来かな、ここにくる\nの。あなたもどうせそうでしょ……",
-   "en": "",
+   "en": "I don't think I've been here since my baptism. Same goes for you, I bet...",
    "layout": [
     [
      1,
@@ -8058,7 +8058,7 @@
    "scene": "#SI_SE36",
    "speaker": "セシル",
    "jp": "あ、そうか、小隊長に就任したと\nき来てるんだっけ。ずいぶん昔のこ\nとみたいね。",
-   "en": "",
+   "en": "Oh, right, you came here when you were made platoon captain. That feels like ages ago.",
    "layout": [
     [
      1,
@@ -8083,7 +8083,7 @@
    "scene": "#SI_SE36",
    "speaker": "セシル",
    "jp": "でも、もう少しよね。戻りましょ\nう。",
-   "en": "",
+   "en": "But we're almost there, aren't we? Let's head back.",
    "layout": [
     [
      1,
@@ -8108,7 +8108,7 @@
    "scene": "#SI_SE37",
    "speaker": "セシル",
    "jp": "うわあ、砂が巻き上がってるー。\nこ、こんなところを歩こうなんてい\nわないわよね？",
-   "en": "",
+   "en": "Whoa, the sand's really blowing. Y-you're not saying we should walk through this, are you?",
    "layout": [
     [
      1,
@@ -8133,7 +8133,7 @@
    "scene": "#SI_SE37",
    "speaker": "セシル",
    "jp": "なら戻ろう？",
-   "en": "",
+   "en": "Then let's go back, okay?",
    "layout": [
     [
      1,
@@ -8158,7 +8158,7 @@
    "scene": "#SI_SE38",
    "speaker": "セシル",
    "jp": "はあ…。こんな近くまで来たの、\n初めて。噴煙だけだったら、いつも\n見えていたんだけど。",
-   "en": "",
+   "en": "Wow... I've never been this close before. I could always see the smoke, but that's all.",
    "layout": [
     [
      1,
@@ -8183,7 +8183,7 @@
    "scene": "#SI_SE38",
    "speaker": "セシル",
    "jp": "目の前まで来ると圧巻ねえ。",
-   "en": "",
+   "en": "It's really something when it's right in front of you.",
    "layout": [
     [
      1,
@@ -8208,7 +8208,7 @@
    "scene": "#SI_SE38",
    "speaker": "セシル",
    "jp": "でも、用事ないんだよね。先に行\nこうよ。",
-   "en": "",
+   "en": "But we've got no business here, right? Let's move on.",
    "layout": [
     [
      1,
@@ -8233,7 +8233,7 @@
    "scene": "#SI_SE39",
    "speaker": "セシル",
    "jp": "ここ、魚いるかなー。",
-   "en": "",
+   "en": "I wonder if there are any fish here.",
    "layout": [
     [
      1,
@@ -8258,7 +8258,7 @@
    "scene": "#SI_SE39",
    "speaker": "セシル",
    "jp": "ほら、昔誘われたときは釣りって\n駄目だったけど、今ならのんびり釣\nり糸を垂らすのもいいかな、って。",
-   "en": "",
+   "en": "Remember when you asked me to go fishing? It wasn't my thing back then.[p]Now I think it might be nice to just sit back with a line in the water.",
    "layout": [
     [
      1,
@@ -8283,7 +8283,7 @@
    "scene": "#SI_SE39",
    "speaker": "セシル",
    "jp": "……な、何よー。私だって、似合\nわないかなって思うわよ。",
-   "en": "",
+   "en": "...Wh-what? Even I know it doesn't suit me.",
    "layout": [
     [
      1,
@@ -8308,7 +8308,7 @@
    "scene": "#SI_SE39",
    "speaker": "セシル",
    "jp": "でも……いい！　戻る！",
-   "en": "",
+   "en": "But... Never mind! I'm going back!",
    "layout": [
     [
      1,

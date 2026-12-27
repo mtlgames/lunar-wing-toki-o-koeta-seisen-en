@@ -8,7 +8,7 @@
    "scene": "#SI_R301",
    "speaker": "レシオン",
    "jp": "あれ？　えっと君は……",
-   "en": "",
+   "en": "Huh? Um, let's see, you're...",
    "layout": [
     [
      1,
@@ -33,7 +33,7 @@
    "scene": "#SI_R301",
    "speaker": "ルルル",
    "jp": "ルルルの方です。ルルさんなら、\nさっき出ていかれましたが。",
-   "en": "",
+   "en": "I'm Lululu. If you're looking for Lulu-san, she went out a moment ago.",
    "layout": [
     [
      1,
@@ -58,7 +58,7 @@
    "scene": "#SI_R301",
    "speaker": "レシオン",
    "jp": "そうか。ありがとう。",
-   "en": "",
+   "en": "I see. Thanks.",
    "layout": [
     [
      1,
@@ -83,7 +83,7 @@
    "scene": "#SI_RU01",
    "speaker": "レシオン",
    "jp": "やあ、ルルちゃん。こんにちは。",
-   "en": "",
+   "en": "Hey, Lulu-chan. Hello there.",
    "layout": [
     [
      1,
@@ -108,7 +108,7 @@
    "scene": "#SI_RU01",
    "speaker": "ルル",
    "jp": "ええと、隊長さん……聞きたい事\nあるんですけど。",
-   "en": "",
+   "en": "Um, Captain-san... there's something I'd like to ask you.",
    "layout": [
     [
      1,
@@ -133,7 +133,7 @@
    "scene": "#SI_RU01",
    "speaker": "レシオン",
    "jp": "ああいいよ。なんだい？",
-   "en": "",
+   "en": "Sure, go ahead. What is it?",
    "layout": [
     [
      1,
@@ -158,7 +158,7 @@
    "scene": "#SI_RU01",
    "speaker": "ルル",
    "jp": "はい、あの……セシルさんから、\n隊長さんは年上の女の人が好みだっ\nて聞いたんですけど……",
-   "en": "",
+   "en": "Yes, um... Cecile-san told me that you like older women, Captain-san...",
    "layout": [
     [
      1,
@@ -183,7 +183,7 @@
    "scene": "#SI_RU01",
    "speaker": "レシオン",
    "jp": "え？　あいつ、そんなこと言って\nた？",
-   "en": "",
+   "en": "What? She said that?",
    "layout": [
     [
      1,
@@ -208,7 +208,7 @@
    "scene": "#SI_RU01",
    "speaker": "レシオン",
    "jp": "きっと、俺が小さい頃にお袋亡く\nしてるからそんな想像したんだよ。",
-   "en": "",
+   "en": "I lost my mom when I was little. That must be what gave her the idea.",
    "layout": [
     [
      1,
@@ -233,7 +233,7 @@
    "scene": "#SI_RU01",
    "speaker": "ルル",
    "jp": "そうなんですか。それじゃ本当は\nどうなんですか？",
-   "en": "",
+   "en": "Oh, I see. Then what's the real answer?",
    "layout": [
     [
      1,
@@ -258,7 +258,7 @@
    "scene": "#SI_RU01",
    "speaker": null,
    "jp": "年上\n同じ年齢\n年下",
-   "en": "",
+   "en": "Someone older\\nSomeone my age\\nSomeone younger",
    "layout": [
     [
      4,
@@ -282,7 +282,7 @@
    "scene": "#SI_RU01",
    "speaker": "ルル",
    "jp": "あ……そうですか。やっぱりそう\nだったんですね。",
-   "en": "",
+   "en": "Oh... I see. So it was true after all.",
    "layout": [
     [
      1,
@@ -307,7 +307,7 @@
    "scene": "#SI_RU01",
    "speaker": "ルル",
    "jp": "やっぱり、そうなんですか。やっ\nぱり、同じ年齢の人じゃないと……\n釣り合いませんよね。",
-   "en": "",
+   "en": "I thought so. People have to be the same age... or they don't suit each other, do they?",
    "layout": [
     [
      1,
@@ -332,7 +332,7 @@
    "scene": "#SI_RU01",
    "speaker": "ルル",
    "jp": "え、そうなんですか？　年下っ\nて、何才位のことなのかな……",
-   "en": "",
+   "en": "Oh, really? When you say younger, I wonder how old that means...",
    "layout": [
     [
      1,
@@ -357,7 +357,7 @@
    "scene": "#SI_RU02",
    "speaker": "レシオン",
    "jp": "やあ、ルルちゃん。どうしたんだ\nい、何か俺に言いたそうだね。",
-   "en": "",
+   "en": "Hey, Lulu-chan. What's up? You look like you want to tell me something.",
    "layout": [
     [
      1,
@@ -382,7 +382,7 @@
    "scene": "#SI_RU02",
    "speaker": "ルル",
    "jp": "あ、そうなんです……聞いていい\nですか。あの、セシルさんと隊長さ\nんって仲がいいですよね。",
-   "en": "",
+   "en": "Oh, yes... May I ask? Um, Captain-san, you and Cecile-san get along well, don't you?",
    "layout": [
     [
      1,
@@ -407,7 +407,7 @@
    "scene": "#SI_RU02",
    "speaker": "レシオン",
    "jp": "うーん。仲がいいって言えばいい\nんだろうね。",
-   "en": "",
+   "en": "Hmm. Get along well... I guess you could say that.",
    "layout": [
     [
      1,
@@ -432,7 +432,7 @@
    "scene": "#SI_RU02",
    "speaker": "ルル",
    "jp": "やっぱり……隊長さんは明るい人\nのほうが好きなのかなって思ったん\nです。",
-   "en": "",
+   "en": "I thought so... It made me wonder if you like cheerful people better, Captain-san.",
    "layout": [
     [
      1,
@@ -457,7 +457,7 @@
    "scene": "#SI_RU02",
    "speaker": "ルル",
    "jp": "本当のところはどうなんですか？",
-   "en": "",
+   "en": "What do you really think?",
    "layout": [
     [
      1,
@@ -482,7 +482,7 @@
    "scene": "#SI_RU02",
    "speaker": null,
    "jp": "おとなしい人\n明るい人\n利発な人",
-   "en": "",
+   "en": "Someone quiet\\nSomeone cheerful\\nSomeone clever",
    "layout": [
     [
      2,
@@ -506,7 +506,7 @@
    "scene": "#SI_RU02",
    "speaker": "ルル",
    "jp": "あ……そうなんですか。",
-   "en": "",
+   "en": "Oh... is that so?",
    "layout": [
     [
      1,
@@ -531,7 +531,7 @@
    "scene": "#SI_RU02",
    "speaker": "ルル",
    "jp": "私引っ込み思案だから、嫌われて\nるのかなって、そんなこと思ったか\nら……",
-   "en": "",
+   "en": "I'm so shy, I was wondering if maybe you didn't like me...",
    "layout": [
     [
      1,
@@ -556,7 +556,7 @@
    "scene": "#SI_RU02",
    "speaker": "ルル",
    "jp": "やっぱりそうなんですか……\nすみません、私引っ込み思案で……\nあやまるのも変ですよね。",
-   "en": "",
+   "en": "I thought so... I'm sorry I'm so shy... It's strange to apologize for that, isn't it?",
    "layout": [
     [
      1,
@@ -581,7 +581,7 @@
    "scene": "#SI_RU02",
    "speaker": "ルル",
    "jp": "そうなんですか……。確かになん\nでも知ってる人って凄いですよね。",
-   "en": "",
+   "en": "I see... It's true, people who know everything are amazing, aren't they?",
    "layout": [
     [
      1,
@@ -606,7 +606,7 @@
    "scene": "#SI_RU03",
    "speaker": "レシオン",
    "jp": "あれ、ルルちゃん、本持ってるん\nだね。なんだいそれ…ああ『ケテュ\nスの歌』か。",
-   "en": "",
+   "en": "Oh, you've got a book, Lulu-chan. What is it...? Ah, 'The Song of Kethys'.",
    "layout": [
     [
      1,
@@ -631,7 +631,7 @@
    "scene": "#SI_RU03",
    "speaker": "ルル",
    "jp": "はい。パティさんに借りたんで\nす。絶対に感動するからって。",
-   "en": "",
+   "en": "Yes. Patty-san lent it to me. She said it was sure to move me.",
    "layout": [
     [
      1,
@@ -656,7 +656,7 @@
    "scene": "#SI_RU03",
    "speaker": "ルル",
    "jp": "でも私、この本の主人公みたい\nに、一目惚れってしたことないか\nら……良く分からないんです。",
-   "en": "",
+   "en": "But I've never fallen in love at first sight like the heroine... so I don't really understand it.",
    "layout": [
     [
      1,
@@ -681,7 +681,7 @@
    "scene": "#SI_RU03",
    "speaker": "ルル",
    "jp": "隊長さんはどう思いますか？",
-   "en": "",
+   "en": "What do you think, Captain-san?",
    "layout": [
     [
      1,
@@ -706,7 +706,7 @@
    "scene": "#SI_RU03",
    "speaker": null,
    "jp": "一目惚れを信じる\n一目惚れを信じない",
-   "en": "",
+   "en": "I believe in it\\nI don't believe it",
    "layout": [
     [
      1,
@@ -726,7 +726,7 @@
    "scene": "#SI_RU03",
    "speaker": "ルル",
    "jp": "そうなんですか……私にはそうい\nうこと、まだ良く分かりません。",
-   "en": "",
+   "en": "I see... I don't really understand that sort of thing yet.",
    "layout": [
     [
      1,
@@ -751,7 +751,7 @@
    "scene": "#SI_RU03",
    "speaker": "ルル",
    "jp": "あ、そうですよね…あの……相手\nの人がどういう人か、良く知ってい\nて、だから好きになるって……",
-   "en": "",
+   "en": "Oh, that's right... Um... You get to know someone well, and that's why you like them...",
    "layout": [
     [
      1,
@@ -776,7 +776,7 @@
    "scene": "#SI_RU03",
    "speaker": "ルル",
    "jp": "そういうのは分かります私にも。",
-   "en": "",
+   "en": "That, even I can understand.",
    "layout": [
     [
      1,
@@ -801,7 +801,7 @@
    "scene": "#SI_RU04",
    "speaker": "レシオン",
    "jp": "やあ、ルルちゃん。今日は凄く冷\nえるね。",
-   "en": "",
+   "en": "Hey, Lulu-chan. It's freezing today, isn't it?",
    "layout": [
     [
      1,
@@ -826,7 +826,7 @@
    "scene": "#SI_RU04",
    "speaker": "ルル",
    "jp": "そうですね。私、寒さに弱いから\nこれからの季節は大変なんです。",
-   "en": "",
+   "en": "Yes, it is. I don't do well in the cold, so this time of year is hard for me.",
    "layout": [
     [
      1,
@@ -851,7 +851,7 @@
    "scene": "#SI_RU04",
    "speaker": "ルル",
    "jp": "早く春が来るといいなって思うん\nです。隊長さんはどうですか？",
-   "en": "",
+   "en": "I keep wishing spring would hurry up and come. What about you, Captain-san?",
    "layout": [
     [
      1,
@@ -876,7 +876,7 @@
    "scene": "#SI_RU04",
    "speaker": null,
    "jp": "春\n夏\n秋\n冬",
-   "en": "",
+   "en": "Spring\\nSummer\\nAutumn\\nWinter",
    "layout": [
     [
      4,
@@ -904,7 +904,7 @@
    "scene": "#SI_RU04",
    "speaker": "ルル",
    "jp": "あ、そうなんですか。私、春には\n楽しい思い出がいっぱいあるから…\n…それで好きなんです。",
-   "en": "",
+   "en": "Oh, you too? I have lots of happy memories of spring... That's why I like it.",
    "layout": [
     [
      1,
@@ -929,7 +929,7 @@
    "scene": "#SI_RU04",
    "speaker": "ルル",
    "jp": "夏もいいですね。でも私、何だか\n毎年夏には風邪をひいちゃうんです\nよ。",
-   "en": "",
+   "en": "Summer is nice, too. But somehow, I end up catching a cold every summer.",
    "layout": [
     [
      1,
@@ -954,7 +954,7 @@
    "scene": "#SI_RU04",
    "speaker": "ルル",
    "jp": "あ、でもこの季節って、紅葉が\nきれいですよね。時々少しさびし\nくなったりしますけど。",
-   "en": "",
+   "en": "Oh, but the autumn leaves are so pretty now, aren't they? They do make me a little sad sometimes.",
    "layout": [
     [
      1,
@@ -979,7 +979,7 @@
    "scene": "#SI_RU04",
    "speaker": "ルル",
    "jp": "冬って寒くないですか。",
-   "en": "",
+   "en": "Isn't winter cold?",
    "layout": [
     [
      1,
@@ -1004,7 +1004,7 @@
    "scene": "#SI_RU04",
    "speaker": "ルル",
    "jp": "あ、寒いのは当たり前ですけ\nど……でも確かに雪が降るとう\nれしいですよね。",
-   "en": "",
+   "en": "Oh, of course it's cold... But it's true, it does make you happy when it snows.",
    "layout": [
     [
      1,
@@ -1029,7 +1029,7 @@
    "scene": "#SI_RU05",
    "speaker": "レシオン",
    "jp": "やあ、ルルちゃん。この船の中何\nもなくてごめんよ。退屈だろ。",
-   "en": "",
+   "en": "Hey, Lulu-chan. Sorry there's nothing to do on this ship. You must be bored.",
    "layout": [
     [
      1,
@@ -1054,7 +1054,7 @@
    "scene": "#SI_RU05",
    "speaker": "ルル",
    "jp": "あ、そんなことないです。",
-   "en": "",
+   "en": "Oh, no, not at all.",
    "layout": [
     [
      1,
@@ -1079,7 +1079,7 @@
    "scene": "#SI_RU05",
    "speaker": "ルル",
    "jp": "みなさんが私のこと構ってくれま\nすし、今は読んでる本が有りますか\nら。",
-   "en": "",
+   "en": "Everyone is so nice about keeping me company, and I have a book to read right now.",
    "layout": [
     [
      1,
@@ -1104,7 +1104,7 @@
    "scene": "#SI_RU05",
    "speaker": "レシオン",
    "jp": "そういえばルルちゃん、よく本を\n読んでるみたいだけど、読書が好き\nなんだね。",
-   "en": "",
+   "en": "Come to think of it, you're always reading, Lulu-chan. You must really like books.",
    "layout": [
     [
      1,
@@ -1129,7 +1129,7 @@
    "scene": "#SI_RU05",
    "speaker": "ルル",
    "jp": "そうですね……。あの、隊長さん\nが一番好きな趣味は何ですか。",
-   "en": "",
+   "en": "Yes, I suppose so... Um, what's your very favorite hobby, Captain-san?",
    "layout": [
     [
      1,
@@ -1154,7 +1154,7 @@
    "scene": "#SI_RU05",
    "speaker": null,
    "jp": "読書\nスポーツ\n楽器演奏\n絵を描く\n釣り",
-   "en": "",
+   "en": "Reading\\nSports\\nPlaying music\\nDrawing\\nFishing",
    "layout": [
     [
      4,
@@ -1186,7 +1186,7 @@
    "scene": "#SI_RU05",
    "speaker": "ルル",
    "jp": "あ、そうだったんですか。",
-   "en": "",
+   "en": "Oh, I didn't know that.",
    "layout": [
     [
      1,
@@ -1211,7 +1211,7 @@
    "scene": "#SI_RU05",
    "speaker": "ルル",
    "jp": "あの……隊長さんのおすすめの\n本って何ですか。私も読んでみた\nいです。",
-   "en": "",
+   "en": "Um... is there a book you'd recommend, Captain-san? I'd like to read it, too.",
    "layout": [
     [
      1,
@@ -1236,7 +1236,7 @@
    "scene": "#SI_RU05",
    "speaker": "ルル",
    "jp": "そうなんですか。私、運動は苦手\nなんですよね。スポーツが得意って\nいいですよね。",
-   "en": "",
+   "en": "I see. I'm not very good at exercise. It must be nice to be good at sports.",
    "layout": [
     [
      1,
@@ -1261,7 +1261,7 @@
    "scene": "#SI_RU05",
    "speaker": "ルル",
    "jp": "あ、そうなんですか。私も、\nバイオリン習ってたけど、すぐ\nにやめちゃったんです。",
-   "en": "",
+   "en": "Oh, really? I used to take violin lessons, too, but I gave it up right away.",
    "layout": [
     [
      1,
@@ -1286,7 +1286,7 @@
    "scene": "#SI_RU05",
    "speaker": "ルル",
    "jp": "絵も描くんですか。私、あんまり\n美術館とか行ったことないから絵の\nことは分からないんです。",
-   "en": "",
+   "en": "You draw, too? I haven't been to many museums, so I don't know much about art.",
    "layout": [
     [
      1,
@@ -1311,7 +1311,7 @@
    "scene": "#SI_RU05",
    "speaker": "ルル",
    "jp": "そうなんですか。ええと……\n釣りって、お父さんがよくやっ\nてたような気がしますね。",
-   "en": "",
+   "en": "I see. Um... fishing... I have a feeling my father used to do that a lot.",
    "layout": [
     [
      1,
@@ -1336,7 +1336,7 @@
    "scene": "#SI_RU06",
    "speaker": "レシオン",
    "jp": "やあルルちゃん。もう食事はすま\nせたかい。俺はこれから食堂行くと\nころなんだけど。",
-   "en": "",
+   "en": "Hey, Lulu-chan. Have you eaten yet? I'm just on my way to the mess hall.",
    "layout": [
     [
      1,
@@ -1361,7 +1361,7 @@
    "scene": "#SI_RU06",
    "speaker": "ルル",
    "jp": "ええと、まだなんです。……食欲\nが無くって。",
-   "en": "",
+   "en": "Um, not yet... I don't have much of an appetite.",
    "layout": [
     [
      1,
@@ -1386,7 +1386,7 @@
    "scene": "#SI_RU06",
    "speaker": "レシオン",
    "jp": "船内食まずいだろ、ごめんよ。そ\nういえばルルちゃんはどういう食べ\n物が好きなんだい？",
-   "en": "",
+   "en": "The food on this ship is awful, huh? Sorry. So what kind of food do you like, Lulu-chan?",
    "layout": [
     [
      1,
@@ -1411,7 +1411,7 @@
    "scene": "#SI_RU06",
    "speaker": "ルル",
    "jp": "ええと……昔から何だかお年寄り\n料理が好きみたいで、あっさりした\nものが好きなんです。",
-   "en": "",
+   "en": "Um... I've always seemed to like old people's food. I like things that are light.",
    "layout": [
     [
      1,
@@ -1436,7 +1436,7 @@
    "scene": "#SI_RU06",
    "speaker": "ルル",
    "jp": "隊長さんはどういう食べ物が好き\nなんですか？",
-   "en": "",
+   "en": "What kind of food do you like, Captain-san?",
    "layout": [
     [
      1,
@@ -1461,7 +1461,7 @@
    "scene": "#SI_RU06",
    "speaker": null,
    "jp": "あっさり系\nこってり系\nピリ辛",
-   "en": "",
+   "en": "Something light\\nSomething rich\\nSomething spicy",
    "layout": [
     [
      2,
@@ -1485,7 +1485,7 @@
    "scene": "#SI_RU06",
    "speaker": "ルル",
    "jp": "あ、隊長さんもそうなんですか。\n別にあっさりしてたって、お年寄り\n料理じゃないんですよね。",
-   "en": "",
+   "en": "Oh, you too, Captain-san? So light food isn't just for old people after all, is it?",
    "layout": [
     [
      1,
@@ -1510,7 +1510,7 @@
    "scene": "#SI_RU06",
    "speaker": "ルル",
    "jp": "そうなんですか。私は、油物食べ\nると気持ち悪くなっちゃうんです。",
-   "en": "",
+   "en": "I see. When I eat greasy food, it makes me feel sick.",
    "layout": [
     [
      1,
@@ -1535,7 +1535,7 @@
    "scene": "#SI_RU06",
    "speaker": "ルル",
    "jp": "そうなんですか。私、辛いものは\n全然駄目です。やっぱり子供ですよ\nね。",
-   "en": "",
+   "en": "I see. I can't eat spicy things at all. I really am a child, aren't I?",
    "layout": [
     [
      1,
@@ -1560,7 +1560,7 @@
    "scene": "#SI_RU07",
    "speaker": "ルル",
    "jp": "そうだ、隊長さん知ってまし\nたか？　有名な俳優さんが離婚\nしたって話。",
-   "en": "",
+   "en": "Oh, Captain-san, did you hear? They say a famous actor got divorced.",
    "layout": [
     [
      1,
@@ -1585,7 +1585,7 @@
    "scene": "#SI_RU07",
    "speaker": "レシオン",
    "jp": "ああ、知ってるよ。グラーフ・\nメイスだろ。電撃結婚から、たった\n半年で破局だってね。",
-   "en": "",
+   "en": "Yeah, I heard. Graf Mace, right? A whirlwind marriage, and it was over in just half a year.",
    "layout": [
     [
      1,
@@ -1610,7 +1610,7 @@
    "scene": "#SI_RU07",
    "speaker": "レシオン",
    "jp": "何でルルちゃんがそんなことを？",
-   "en": "",
+   "en": "How come you know about that, Lulu-chan?",
    "layout": [
     [
      1,
@@ -1635,7 +1635,7 @@
    "scene": "#SI_RU07",
    "speaker": "ルル",
    "jp": "愛し合っていても、育った環境が\n違うとうまく行かないものだって、\nセシルさんが言ってたんですけど…",
-   "en": "",
+   "en": "Cecile-san said that even if two people love each other,[p]it doesn't work out when they had different upbringings...",
    "layout": [
     [
      1,
@@ -1660,7 +1660,7 @@
    "scene": "#SI_RU07",
    "speaker": "ルル",
    "jp": "そういうものなんですか？",
-   "en": "",
+   "en": "Is that really how it is?",
    "layout": [
     [
      1,
@@ -1685,7 +1685,7 @@
    "scene": "#SI_RU07",
    "speaker": null,
    "jp": "育った環境は重要\n育った環境は関係ない",
-   "en": "",
+   "en": "Upbringing matters\\nIt doesn't matter",
    "layout": [
     [
      1,
@@ -1705,7 +1705,7 @@
    "scene": "#SI_RU07",
    "speaker": "ルル",
    "jp": "そういうものなんですか。",
-   "en": "",
+   "en": "So that's how it is.",
    "layout": [
     [
      1,
@@ -1730,7 +1730,7 @@
    "scene": "#SI_RU07",
    "speaker": "ルル",
    "jp": "私は子供だから分からないのかも\nしれないけど……何だかそれって寂\nしいですよね。",
-   "en": "",
+   "en": "Maybe I don't understand because I'm a child... but somehow, that seems sad.",
    "layout": [
     [
      1,
@@ -1755,7 +1755,7 @@
    "scene": "#SI_RU07",
    "speaker": "ルル",
    "jp": "そうですよね。だって、私だって\nみなさんとは突然出会って仲良くし\nてもらってるんですから……",
-   "en": "",
+   "en": "That's right, isn't it? I mean, I met all of you out of nowhere, and you've been so kind to me...",
    "layout": [
     [
      1,
@@ -1780,7 +1780,7 @@
    "scene": "#SI_RU07",
    "speaker": "ルル",
    "jp": "身分とか、生まれとか関係ないで\nすよ。",
-   "en": "",
+   "en": "Your rank and your birth don't matter at all.",
    "layout": [
     [
      1,
@@ -1805,7 +1805,7 @@
    "scene": "#SI_RU08",
    "speaker": "ルル",
    "jp": "あ、隊長さん。これから食堂で、\nみなさんと紅茶飲むんですけど、",
-   "en": "",
+   "en": "Oh, Captain-san. We're all going to have tea in the mess hall now.",
    "layout": [
     [
      1,
@@ -1830,7 +1830,7 @@
    "scene": "#SI_RU08",
    "speaker": "ルル",
    "jp": "良かったら一緒にどうですか。",
-   "en": "",
+   "en": "Would you like to join us?",
    "layout": [
     [
      1,
@@ -1855,7 +1855,7 @@
    "scene": "#SI_RU08",
    "speaker": "レシオン",
    "jp": "ああ、いいよ。ルルちゃん紅茶が\n好きなんだね。砂糖もレモンも入れ\nないんだって？",
-   "en": "",
+   "en": "Sure, I'd love to. You like tea, don't you, Lulu-chan? I hear you take it without sugar or lemon.",
    "layout": [
     [
      1,
@@ -1880,7 +1880,7 @@
    "scene": "#SI_RU08",
    "speaker": "ルル",
    "jp": "みなさんから、好みが渋いって言\nわれちゃいました。",
-   "en": "",
+   "en": "Everyone told me I have the tastes of an old lady.",
    "layout": [
     [
      1,
@@ -1905,7 +1905,7 @@
    "scene": "#SI_RU08",
    "speaker": "ルル",
    "jp": "そう言えば隊長さんはどんな飲み\n物が好きなんですか。",
-   "en": "",
+   "en": "By the way, what do you like to drink, Captain-san?",
    "layout": [
     [
      1,
@@ -1930,7 +1930,7 @@
    "scene": "#SI_RU08",
    "speaker": null,
    "jp": "紅茶\nコーヒー\nハーブティー\nココア",
-   "en": "",
+   "en": "Tea\\nCoffee\\nHerbal tea\\nCocoa",
    "layout": [
     [
      4,
@@ -1958,7 +1958,7 @@
    "scene": "#SI_RU08",
    "speaker": "ルル",
    "jp": "あ、やっぱりそうなんですか。そ\nうですよね。やっぱり紅茶っておい\nしいですよね。",
-   "en": "",
+   "en": "Oh, I thought so! Yes, tea really is delicious, isn't it?",
    "layout": [
     [
      1,
@@ -1983,7 +1983,7 @@
    "scene": "#SI_RU08",
    "speaker": "ルル",
    "jp": "そうなんですか。私、コーヒーは\n飲めないっていうより飲んだことが\n無いんです。",
-   "en": "",
+   "en": "I see. It's not so much that I can't drink coffee. I've just never tried it.",
    "layout": [
     [
      1,
@@ -2008,7 +2008,7 @@
    "scene": "#SI_RU08",
    "speaker": "ルル",
    "jp": "ふーん。ハーブティーってどうい\nう味がするんですか。一度飲んでみ\nたいです。",
-   "en": "",
+   "en": "Ohh. What does herbal tea taste like? I'd like to try it sometime.",
    "layout": [
     [
      1,
@@ -2033,7 +2033,7 @@
    "scene": "#SI_RU08",
    "speaker": "ルル",
    "jp": "あ、私もココアは好きですね。\nちょっと口がさっぱりしないです\nけど。",
-   "en": "",
+   "en": "Oh, I like cocoa, too. It does leave your mouth a little sticky, though.",
    "layout": [
     [
      1,
@@ -2058,7 +2058,7 @@
    "scene": "#SI_RU09",
    "speaker": "レシオン",
    "jp": "あれ。一人で何してるんだい？",
-   "en": "",
+   "en": "Huh? What are you doing here all by yourself?",
    "layout": [
     [
      1,
@@ -2083,7 +2083,7 @@
    "scene": "#SI_RU09",
    "speaker": "ルル",
    "jp": "あ、隊長さん……ちょっと考え事\nしてて。",
-   "en": "",
+   "en": "Oh, Captain-san... I was just thinking about something.",
    "layout": [
     [
      1,
@@ -2108,7 +2108,7 @@
    "scene": "#SI_RU09",
    "speaker": "レシオン",
    "jp": "何にしても風邪をひくよ。中に\n入ったほうがいいよ。",
-   "en": "",
+   "en": "Well, whatever it is, you'll catch a cold. You'd better come inside.",
    "layout": [
     [
      1,
@@ -2133,7 +2133,7 @@
    "scene": "#SI_RU09",
    "speaker": "ルル",
    "jp": "あの……隊長さん、私思い出した\nんです。",
-   "en": "",
+   "en": "Um... Captain-san, I've remembered.",
    "layout": [
     [
      1,
@@ -2158,7 +2158,7 @@
    "scene": "#SI_RU09",
    "speaker": "ルル",
    "jp": "私がいつどこで生まれたのか……\nルルルさんがひつぎの中で眠ってい\nたのを見て、思い出したんです。",
-   "en": "",
+   "en": "When and where I was born... I saw Lululu-san asleep in the coffin, and it came back to me.",
    "layout": [
     [
      1,
@@ -2183,7 +2183,7 @@
    "scene": "#SI_RU09",
    "speaker": "レシオン",
    "jp": "そうなんだ……",
-   "en": "",
+   "en": "Oh... I see...",
    "layout": [
     [
      1,
@@ -2208,7 +2208,7 @@
    "scene": "#SI_RU09",
    "speaker": "ルル",
    "jp": "あの……私、この時代の人間じゃ\nなかったんです。",
-   "en": "",
+   "en": "Um... it turns out I'm not from this time.",
    "layout": [
     [
      1,
@@ -2233,7 +2233,7 @@
    "scene": "#SI_RU09",
    "speaker": "レシオン",
    "jp": "……と、いうと？",
-   "en": "",
+   "en": "...What do you mean?",
    "layout": [
     [
      1,
@@ -2258,7 +2258,7 @@
    "scene": "#SI_RU09",
    "speaker": "ルル",
    "jp": "私、５千年前のエルセリオの時代\nに生きてた子なんです。",
-   "en": "",
+   "en": "I'm a child who lived in the age of Elserio, five thousand years ago.",
    "layout": [
     [
      1,
@@ -2283,7 +2283,7 @@
    "scene": "#SI_RU09",
    "speaker": "レシオン",
    "jp": "え？　５千年前？",
-   "en": "",
+   "en": "What? Five thousand years ago?",
    "layout": [
     [
      1,
@@ -2308,7 +2308,7 @@
    "scene": "#SI_RU09",
    "speaker": "レシオン",
    "jp": "……確かに、あの箱船も５千年前\nのもので、ルルルちゃんもその時代\nの子だってことになるけど……",
-   "en": "",
+   "en": "...It's true that the ark is five thousand years old,[p]and that'd make Lululu-chan a child of that age, too...",
    "layout": [
     [
      1,
@@ -2333,7 +2333,7 @@
    "scene": "#SI_RU09",
    "speaker": "レシオン",
    "jp": "君もそうなのか。",
-   "en": "",
+   "en": "And so are you?",
    "layout": [
     [
      1,
@@ -2358,7 +2358,7 @@
    "scene": "#SI_RU09",
    "speaker": "ルル",
    "jp": "そうなんです。同じようなひつぎ\nに入って、５千年眠りつづけていた\nんです。",
-   "en": "",
+   "en": "Yes. I was put in a coffin just like hers, and I slept for five thousand years.",
    "layout": [
     [
      1,
@@ -2383,7 +2383,7 @@
    "scene": "#SI_RU09",
    "speaker": "レシオン",
    "jp": "そうだったんだ…でも一体何で？",
-   "en": "",
+   "en": "So that's what happened... But why on earth?",
    "layout": [
     [
      1,
@@ -2408,7 +2408,7 @@
    "scene": "#SI_RU09",
    "speaker": "ルル",
    "jp": "エルセリオの人たちは、\n『大破局』で世界が滅びるって思っ\nたから……",
-   "en": "",
+   "en": "The people of Elserio thought the 'Great Catastrophe' would destroy the world...",
    "layout": [
     [
      1,
@@ -2433,7 +2433,7 @@
    "scene": "#SI_RU09",
    "speaker": "ルル",
    "jp": "ごく限られた人間だけをひつぎに\n入れて眠らせたんです……私もその\n一人だったんです。",
-   "en": "",
+   "en": "So they put just a chosen few in coffins, and made them sleep... I was one of them.",
    "layout": [
     [
      1,
@@ -2458,7 +2458,7 @@
    "scene": "#SI_RU09",
    "speaker": "レシオン",
    "jp": "なるほどね……ルルちゃんたちに\n未来を託したってことか。",
-   "en": "",
+   "en": "I see... So they entrusted the future to you and the others, Lulu-chan.",
    "layout": [
     [
      1,
@@ -2483,7 +2483,7 @@
    "scene": "#SI_RU09",
    "speaker": "レシオン",
    "jp": "でも、結局世界が滅びるようなこ\nともなかった。",
-   "en": "",
+   "en": "But in the end, the world wasn't destroyed after all.",
    "layout": [
     [
      1,
@@ -2508,7 +2508,7 @@
    "scene": "#SI_RU09",
    "speaker": "ルル",
    "jp": "それで……",
-   "en": "",
+   "en": "And so...",
    "layout": [
     [
      1,
@@ -2533,7 +2533,7 @@
    "scene": "#SI_RU09",
    "speaker": "ルル",
    "jp": "私のお母さんとお父さんは選ばれ\nなくって……家族のうち私だけが、\n『ひつぎ』に入ることになって……",
-   "en": "",
+   "en": "My mother and father weren't chosen...[p]I was the only one in my family to go into a 'coffin'...",
    "layout": [
     [
      1,
@@ -2558,7 +2558,7 @@
    "scene": "#SI_RU09",
    "speaker": "ルル",
    "jp": "だから、私……この時代にたった\n一人で目覚めたんです……",
-   "en": "",
+   "en": "So I... I woke up in this age all alone...",
    "layout": [
     [
      1,
@@ -2583,7 +2583,7 @@
    "scene": "#SI_RU09",
    "speaker": "ルル",
    "jp": "もう友達も家族もとっくに死ん\nじゃってて……",
-   "en": "",
+   "en": "My friends and my family all died such a long time ago...",
    "layout": [
     [
      1,
@@ -2608,7 +2608,7 @@
    "scene": "#SI_RU09",
    "speaker": "レシオン",
    "jp": "…………",
-   "en": "",
+   "en": "......",
    "layout": [
     [
      1,
@@ -2633,7 +2633,7 @@
    "scene": "#SI_RU09",
    "speaker": "ルル",
    "jp": "……すみません。",
-   "en": "",
+   "en": "...I'm sorry.",
    "layout": [
     [
      1,
@@ -2658,7 +2658,7 @@
    "scene": "#SI_RU09",
    "speaker": "レシオン",
    "jp": "いいんだよ。悲しいときは泣いた\nほうがいいよ。",
-   "en": "",
+   "en": "It's all right. When you're sad, it's better to cry.",
    "layout": [
     [
      1,
@@ -2683,7 +2683,7 @@
    "scene": "#SI_RU09",
    "speaker": "ルル",
    "jp": "ありがとう……ございます……",
-   "en": "",
+   "en": "Thank you... very much...",
    "layout": [
     [
      1,
@@ -2708,7 +2708,7 @@
    "scene": "#SI_RU10",
    "speaker": "ルルル",
    "jp": "あ、隊長さん。どうしたんです\nか。",
-   "en": "",
+   "en": "Oh, Captain-san. Is something the matter?",
    "layout": [
     [
      1,
@@ -2733,7 +2733,7 @@
    "scene": "#SI_RU10",
    "speaker": "レシオン",
    "jp": "あのさ。おいしいクッキーが手に\n入ったみたいなんだ。",
-   "en": "",
+   "en": "Hey, listen. It looks like we got hold of some really good cookies.",
    "layout": [
     [
      1,
@@ -2758,7 +2758,7 @@
    "scene": "#SI_RU10",
    "speaker": "レシオン",
    "jp": "ルルちゃんの分を持ってきたんだ\nけど。",
-   "en": "",
+   "en": "I brought you your share, Lulu-chan.",
    "layout": [
     [
      1,
@@ -2783,7 +2783,7 @@
    "scene": "#SI_RU10",
    "speaker": "ルルル",
    "jp": "あ……ありがとうございます。",
-   "en": "",
+   "en": "Oh... thank you very much.",
    "layout": [
     [
      1,
@@ -2808,7 +2808,7 @@
    "scene": "#SI_RU10",
    "speaker": "レシオン",
    "jp": "ええと……君はルルルちゃんか。\nごめんよ。ルルちゃんはどこにいっ\nたのかな。",
-   "en": "",
+   "en": "Um... you're Lululu-chan, aren't you? Sorry about that. Do you know where Lulu-chan went?",
    "layout": [
     [
      1,
@@ -2833,7 +2833,7 @@
    "scene": "#SI_RU10",
    "speaker": "ルルル",
    "jp": "多分、休憩室で編み物してると思\nいます。",
-   "en": "",
+   "en": "I think she's probably knitting in the lounge.",
    "layout": [
     [
      1,
@@ -2858,7 +2858,7 @@
    "scene": "#SI_RU10",
    "speaker": "レシオン",
    "jp": "あ、なるほどね。",
-   "en": "",
+   "en": "Ah, I get it.",
    "layout": [
     [
      1,
@@ -2883,7 +2883,7 @@
    "scene": "#SI_RU10",
    "speaker": "レシオン",
    "jp": "あれ、それじゃそこにある少し編\nんだものはルルルちゃんがやってる\nものかい。",
-   "en": "",
+   "en": "Wait, then is that bit of knitting over there yours, Lululu-chan?",
    "layout": [
     [
      1,
@@ -2908,7 +2908,7 @@
    "scene": "#SI_RU10",
    "speaker": "ルルル",
    "jp": "そうなんです。船のなかで退屈だ\nから、ルルさんに教わって少し編ん\nでみたんですけど……",
-   "en": "",
+   "en": "Yes. It gets boring on the ship, so I had Lulu-san teach me, and I tried knitting a little...",
    "layout": [
     [
      1,
@@ -2933,7 +2933,7 @@
    "scene": "#SI_RU10",
    "speaker": "ルルル",
    "jp": "やっぱり駄目ですね、根気が続か\nないみたいです。",
-   "en": "",
+   "en": "But it's no good. I don't seem to have the patience for it.",
    "layout": [
     [
      1,
@@ -2958,7 +2958,7 @@
    "scene": "#SI_RU10",
    "speaker": "レシオン",
    "jp": "なるほど、ルルちゃんとルルル\nちゃんは少し性格違うのかな。",
-   "en": "",
+   "en": "I see. Maybe you and Lulu-chan have slightly different personalities, Lululu-chan.",
    "layout": [
     [
      1,
@@ -2983,7 +2983,7 @@
    "scene": "#SI_RU10",
    "speaker": "ルルル",
    "jp": "ええと……あんまり違わないと思\nいますけど……ルルさんの場合は目\n的があるから続くんだと思います。",
-   "en": "",
+   "en": "Um... I don't think we're very different...[p]I think Lulu-san can keep at it because she has a goal.",
    "layout": [
     [
      1,
@@ -3008,7 +3008,7 @@
    "scene": "#SI_RU10",
    "speaker": "レシオン",
    "jp": "目的って？",
-   "en": "",
+   "en": "A goal?",
    "layout": [
     [
      1,
@@ -3033,7 +3033,7 @@
    "scene": "#SI_RU10",
    "speaker": "ルルル",
    "jp": "あのマフラー、隊長さんにプレゼ\nントするみたいです。",
-   "en": "",
+   "en": "It seems she's going to give you that scarf as a present, Captain-san.",
    "layout": [
     [
      1,
@@ -3058,7 +3058,7 @@
    "scene": "#SI_RU10",
    "speaker": "ルルル",
    "jp": "何だか、ルルさんって隊長さんの\nこと好きみたいですよ。",
-   "en": "",
+   "en": "I get the feeling that Lulu-san likes you, Captain-san.",
    "layout": [
     [
      1,
@@ -3083,7 +3083,7 @@
    "scene": "#SI_RU10",
    "speaker": "レシオン",
    "jp": "そ、そんなことはないだろ。",
-   "en": "",
+   "en": "N-no, that can't be right.",
    "layout": [
     [
      1,
@@ -3108,7 +3108,7 @@
    "scene": "#SI_RU10",
    "speaker": "ルルル",
    "jp": "本当です……。だってそんなよう\nなこと話してましたから。",
-   "en": "",
+   "en": "It's true... She was saying something like that, after all.",
    "layout": [
     [
      1,
@@ -3133,7 +3133,7 @@
    "scene": "#SI_RU10",
    "speaker": "レシオン",
    "jp": "それ……なんかの勘違いじゃない\nのかな？",
-   "en": "",
+   "en": "Are you sure... you didn't misunderstand something?",
    "layout": [
     [
      1,
@@ -3158,7 +3158,7 @@
    "scene": "#SI_RU10",
    "speaker": "ルルル",
    "jp": "違わないと思います……。私も初\nめは、そんな話聞いてても良く分か\nらなかったんですけど……",
-   "en": "",
+   "en": "I don't think so... At first, I didn't really understand it either, when she told me...",
    "layout": [
     [
      1,
@@ -3183,7 +3183,7 @@
    "scene": "#SI_RU10",
    "speaker": "ルルル",
    "jp": "少し分かるようになってきまし\nた。",
-   "en": "",
+   "en": "But I've started to understand it a little.",
    "layout": [
     [
      1,
@@ -3208,7 +3208,7 @@
    "scene": "#SI_RU10",
    "speaker": "レシオン",
    "jp": "分かるって？",
-   "en": "",
+   "en": "Understand what?",
    "layout": [
     [
      1,
@@ -3233,7 +3233,7 @@
    "scene": "#SI_RU10",
    "speaker": "ルルル",
    "jp": "だから、隊長さんって凄くいい人\nだなって、分かるような気がするか\nら……",
-   "en": "",
+   "en": "Well, that you're a very good person, Captain-san... I feel I can see that now...",
    "layout": [
     [
      1,
@@ -3258,7 +3258,7 @@
    "scene": "#SI_RU10",
    "speaker": "レシオン",
    "jp": "ハハハ……何にしてもほめてくれ\nてありがとう。",
-   "en": "",
+   "en": "Hahaha... Well, anyway, thanks for the compliment.",
    "layout": [
     [
      1,
@@ -3283,7 +3283,7 @@
    "scene": "#SI_RU10",
    "speaker": "レシオン",
    "jp": "それじゃ、ついでにルルルちゃん\nも俺のために編み物してくれないか\nな。",
-   "en": "",
+   "en": "Then while you're at it, Lululu-chan, how about knitting something for me, too?",
    "layout": [
     [
      1,
@@ -3308,7 +3308,7 @@
    "scene": "#SI_RU10",
    "speaker": "ルルル",
    "jp": "そうですね……。でも、やっぱり\n私には根気が続きそうもないです。",
-   "en": "",
+   "en": "Let me see... But I really don't think my patience would last.",
    "layout": [
     [
      1,
@@ -3333,7 +3333,7 @@
    "scene": "#SI_RU10",
    "speaker": "ルルル",
    "jp": "好きな人のために編み物をする\nなんてきっと無理ですね。",
-   "en": "",
+   "en": "Knitting something for a person I like... I'm sure I could never do it.",
    "layout": [
     [
      1,
@@ -3358,7 +3358,7 @@
    "scene": "#SI_RU10",
    "speaker": "レシオン",
    "jp": "冗談だよ、ハハ。",
-   "en": "",
+   "en": "I'm only joking, haha.",
    "layout": [
     [
      1,
@@ -3383,7 +3383,7 @@
    "scene": "#SI_RU11",
    "speaker": "チロル",
    "jp": "あ、一人で何してるの。戦術の\n研究？",
-   "en": "",
+   "en": "Oh, what are you up to all alone? Studying tactics?",
    "layout": [
     [
      1,
@@ -3408,7 +3408,7 @@
    "scene": "#SI_RU11",
    "speaker": "レシオン",
    "jp": "ああチロルさん、そうなんです。",
-   "en": "",
+   "en": "Oh, Tirol-san. Yes, I am.",
    "layout": [
     [
      1,
@@ -3433,7 +3433,7 @@
    "scene": "#SI_RU11",
    "speaker": "レシオン",
    "jp": "これからますます戦闘が激しく\nなるだろうから、今までのデータ\nを研究してるんです。",
-   "en": "",
+   "en": "The fighting's only going to get fiercer from here on, so I'm studying our data so far.",
    "layout": [
     [
      1,
@@ -3458,7 +3458,7 @@
    "scene": "#SI_RU11",
    "speaker": "チロル",
    "jp": "さすがは隊長ね。すごいわね。",
-   "en": "",
+   "en": "That's our captain! I'm impressed.",
    "layout": [
     [
      1,
@@ -3483,7 +3483,7 @@
    "scene": "#SI_RU11",
    "speaker": "レシオン",
    "jp": "当たり前ですよ。だってみんなの\n命を預かってるんですから。",
-   "en": "",
+   "en": "It's only natural. I hold everyone's lives in my hands, after all.",
    "layout": [
     [
      1,
@@ -3508,7 +3508,7 @@
    "scene": "#SI_RU11",
    "speaker": "チロル",
    "jp": "そうよね。特にルルちゃんみたい\nな小さな子まで一緒に戦ってくれて\nるんだものね。",
-   "en": "",
+   "en": "That's true. And we've even got a little girl like Lulu-chan fighting alongside us.",
    "layout": [
     [
      1,
@@ -3533,7 +3533,7 @@
    "scene": "#SI_RU11",
    "speaker": "レシオン",
    "jp": "そうですよね。本来はあんな未来\nある子供が、戦うべきじゃないんで\nすから。",
-   "en": "",
+   "en": "You're right. A child with her future ahead of her shouldn't have to fight at all.",
    "layout": [
     [
      1,
@@ -3558,7 +3558,7 @@
    "scene": "#SI_RU11",
    "speaker": "チロル",
    "jp": "それを言ったら、あたしも君も未\n来ある子供よ。あたしは大人になり\nかけてるけど。",
-   "en": "",
+   "en": "By that logic, you and I are children with futures, too! Though I'm nearly a grown-up.",
    "layout": [
     [
      1,
@@ -3583,7 +3583,7 @@
    "scene": "#SI_RU11",
    "speaker": "レシオン",
    "jp": "でも、ともかく、ルルちゃんは\nいい子ですよね。",
-   "en": "",
+   "en": "Well, anyway, Lulu-chan's a good kid, isn't she?",
    "layout": [
     [
      1,
@@ -3608,7 +3608,7 @@
    "scene": "#SI_RU11",
    "speaker": "チロル",
    "jp": "そうよね。とんでもなくいい子よ\nね。",
-   "en": "",
+   "en": "She sure is. She's an unbelievably good kid.",
    "layout": [
     [
      1,
@@ -3633,7 +3633,7 @@
    "scene": "#SI_RU11",
    "speaker": "チロル",
    "jp": "あの子を見てると、この世界も、\n捨てたもんじゃ無いって思うわね。",
-   "en": "",
+   "en": "When I look at that girl, I start to think this world isn't so bad after all.",
    "layout": [
     [
      1,
@@ -3658,7 +3658,7 @@
    "scene": "#SI_RU11",
    "speaker": "チロル",
    "jp": "…ただ、ついでに付け加えると、\nちょっと、ませ過ぎよね。",
-   "en": "",
+   "en": "...Only, if I may add a little footnote, she's a bit too precocious.",
    "layout": [
     [
      1,
@@ -3683,7 +3683,7 @@
    "scene": "#SI_RU11",
    "speaker": "レシオン",
    "jp": "ませてますかね？",
-   "en": "",
+   "en": "Precocious? Is she?",
    "layout": [
     [
      1,
@@ -3708,7 +3708,7 @@
    "scene": "#SI_RU11",
    "speaker": "チロル",
    "jp": "そうよ。君とセシルとかが仲良く\n話してると寂しそうにしてるもの。",
-   "en": "",
+   "en": "Sure she is. When you're chatting away with Cecile or somebody, she looks so lonely.",
    "layout": [
     [
      1,
@@ -3733,7 +3733,7 @@
    "scene": "#SI_RU11",
    "speaker": "レシオン",
    "jp": "どういう意味ですかそれ？",
-   "en": "",
+   "en": "What do you mean by that?",
    "layout": [
     [
      1,
@@ -3758,7 +3758,7 @@
    "scene": "#SI_RU11",
    "speaker": "チロル",
    "jp": "やきもち焼いてるってことよ。",
-   "en": "",
+   "en": "I mean she's jealous.",
    "layout": [
     [
      1,
@@ -3783,7 +3783,7 @@
    "scene": "#SI_RU11",
    "speaker": "レシオン",
    "jp": "……何にですか？",
-   "en": "",
+   "en": "...Jealous of what?",
    "layout": [
     [
      1,
@@ -3808,7 +3808,7 @@
    "scene": "#SI_RU11",
    "speaker": "チロル",
    "jp": "君……。あのさー。ルルちゃんっ\nてあなたに憧れてるのよ。",
-   "en": "",
+   "en": "Oh, you... Listen here. Lulu-chan looks up to you. She adores you!",
    "layout": [
     [
      1,
@@ -3833,7 +3833,7 @@
    "scene": "#SI_RU11",
    "speaker": "レシオン",
    "jp": "……そんなことあるんですか。",
-   "en": "",
+   "en": "...Is that even possible?",
    "layout": [
     [
      1,
@@ -3858,7 +3858,7 @@
    "scene": "#SI_RU11",
    "speaker": "チロル",
    "jp": "駄目ねー、君は。危ない危ない。",
-   "en": "",
+   "en": "You're hopeless, you know that? Oh, this is risky, very risky.",
    "layout": [
     [
      1,
@@ -3883,7 +3883,7 @@
    "scene": "#SI_RU11",
    "speaker": "チロル",
    "jp": "気をつけなさいよ。幼い少女が、\n年上のお兄さんに対して抱く、淡く\n美しい恋なんだからね。",
-   "en": "",
+   "en": "You be careful, now. A little girl's crush on an older boy is a sweet, delicate thing.",
    "layout": [
     [
      1,
@@ -3908,7 +3908,7 @@
    "scene": "#SI_RU11",
    "speaker": "チロル",
    "jp": "くれぐれも傷つけちゃ駄目よ。",
-   "en": "",
+   "en": "Whatever you do, don't you hurt her feelings.",
    "layout": [
     [
      1,
@@ -3933,7 +3933,7 @@
    "scene": "#SI_RU11",
    "speaker": "レシオン",
    "jp": "そうなんですか……",
-   "en": "",
+   "en": "Is that right...?",
    "layout": [
     [
      1,
@@ -3958,7 +3958,7 @@
    "scene": "#SI_RU12",
    "speaker": "ルル",
    "jp": "あの……隊長さん。いいですか。",
-   "en": "",
+   "en": "Um... Captain-san. May I come in?",
    "layout": [
     [
      1,
@@ -3983,7 +3983,7 @@
    "scene": "#SI_RU12",
    "speaker": "レシオン",
    "jp": "ルルちゃんか。開けていいよ。",
-   "en": "",
+   "en": "Lulu-chan? Sure, it's open.",
    "layout": [
     [
      1,
@@ -4008,7 +4008,7 @@
    "scene": "#SI_RU12",
    "speaker": "レシオン",
    "jp": "どうしたんだい。何か用？",
-   "en": "",
+   "en": "What's the matter? Did you need something?",
    "layout": [
     [
      1,
@@ -4033,7 +4033,7 @@
    "scene": "#SI_RU12",
    "speaker": "ルル",
    "jp": "ええと……その……",
-   "en": "",
+   "en": "Um... well...",
    "layout": [
     [
      1,
@@ -4058,7 +4058,7 @@
    "scene": "#SI_RU12",
    "speaker": "レシオン",
    "jp": "あれ、何持ってるんだい。あ、巻\nき尺じゃないか。",
-   "en": "",
+   "en": "Huh, what's that you've got? Oh, it's a tape measure.",
    "layout": [
     [
      1,
@@ -4083,7 +4083,7 @@
    "scene": "#SI_RU12",
    "speaker": "ルル",
    "jp": "あ、そう……なんです。ええと、\n隊長さんの、肩幅とか計らせてほし\nいんです。",
-   "en": "",
+   "en": "Oh, yes... it is. Um, I'd like to measure your shoulders and things, Captain-san.",
    "layout": [
     [
      1,
@@ -4108,7 +4108,7 @@
    "scene": "#SI_RU12",
    "speaker": "レシオン",
    "jp": "え、肩幅？　そりゃまたなんで。",
-   "en": "",
+   "en": "Huh, my shoulders? What on earth for?",
    "layout": [
     [
      1,
@@ -4133,7 +4133,7 @@
    "scene": "#SI_RU12",
    "speaker": "ルル",
    "jp": "ええと……私、編み物しようって\n思ってて……もう編んでる途中なん\nですけど。",
-   "en": "",
+   "en": "Um... I thought I'd do some knitting... Well, I've already started, actually.",
    "layout": [
     [
      1,
@@ -4158,7 +4158,7 @@
    "scene": "#SI_RU12",
    "speaker": "ルル",
    "jp": "それで……練習のために隊長さん\nのサイズに合わせてセーター作ろう\nかなって思って……それで。",
-   "en": "",
+   "en": "And... for practice, I thought I might make a sweater in your size, Captain-san... So...",
    "layout": [
     [
      1,
@@ -4183,7 +4183,7 @@
    "scene": "#SI_RU12",
    "speaker": "レシオン",
    "jp": "ああ、そうか。それで、サイズを\n計らなきゃいけないんだね。",
-   "en": "",
+   "en": "Oh, I get it. So that's why you need to take my measurements.",
    "layout": [
     [
      1,
@@ -4208,7 +4208,7 @@
    "scene": "#SI_RU12",
    "speaker": "レシオン",
    "jp": "それじゃ、立ったほうがいいね。",
-   "en": "",
+   "en": "Then I'd better stand up.",
    "layout": [
     [
      1,
@@ -4233,7 +4233,7 @@
    "scene": "#SI_RU12",
    "speaker": "レシオン",
    "jp": "でも、大丈夫なのかい。いきなり\nセーター編むなんて。あ、でもルル\nちゃんは器用だから平気かな。",
-   "en": "",
+   "en": "But will you be okay, starting right off with a sweater?[p]Oh, but you're good with your hands, Lulu-chan. You'll be fine.",
    "layout": [
     [
      1,
@@ -4258,7 +4258,7 @@
    "scene": "#SI_RU12",
    "speaker": "ルル",
    "jp": "ええと……前に一度少しだけ編ん\nだ事があるみたいです。習った覚え\nないんですけど……",
-   "en": "",
+   "en": "Um... it seems I've knitted a little before. I don't remember learning how, though...",
    "layout": [
     [
      1,
@@ -4283,7 +4283,7 @@
    "scene": "#SI_RU12",
    "speaker": "レシオン",
    "jp": "楽しみだな。完成するの楽しみに\nしてるよ。",
-   "en": "",
+   "en": "I can't wait. I'll be looking forward to seeing it finished.",
    "layout": [
     [
      1,
@@ -4308,7 +4308,7 @@
    "scene": "#SI_RU12",
    "speaker": "ルル",
    "jp": "はい。頑張ります。",
-   "en": "",
+   "en": "Yes. I'll do my best.",
    "layout": [
     [
      1,
@@ -4333,7 +4333,7 @@
    "scene": "#SI_RU13",
    "speaker": "ルル",
    "jp": "あ、隊長さん。こんにちは。",
-   "en": "",
+   "en": "Oh, Captain-san. Hello.",
    "layout": [
     [
      1,
@@ -4358,7 +4358,7 @@
    "scene": "#SI_RU13",
    "speaker": "レシオン",
    "jp": "やあルルちゃん、何持ってるの。",
-   "en": "",
+   "en": "Hey, Lulu-chan, what have you got there?",
    "layout": [
     [
      1,
@@ -4383,7 +4383,7 @@
    "scene": "#SI_RU13",
    "speaker": "ルル",
    "jp": "あ……こ、これは。",
-   "en": "",
+   "en": "Oh... th-this is...",
    "layout": [
     [
      1,
@@ -4408,7 +4408,7 @@
    "scene": "#SI_RU13",
    "speaker": "レシオン",
    "jp": "あ、そう言えば今日パティの指導\nで、クッキーを焼くんだって言って\nなかったっけ。出来たんだね。",
-   "en": "",
+   "en": "Oh, right, didn't you say Patty was going to teach you to bake cookies today? So they're done!",
    "layout": [
     [
      1,
@@ -4433,7 +4433,7 @@
    "scene": "#SI_RU13",
    "speaker": "ルル",
    "jp": "あ……そうなんですけど……これ\nは……",
-   "en": "",
+   "en": "Oh... yes, but... these are...",
    "layout": [
     [
      1,
@@ -4458,7 +4458,7 @@
    "scene": "#SI_RU13",
    "speaker": "レシオン",
    "jp": "どうだった？　じょうずに焼けた\nかい。",
-   "en": "",
+   "en": "How did it go? Did they turn out well?",
    "layout": [
     [
      1,
@@ -4483,7 +4483,7 @@
    "scene": "#SI_RU13",
    "speaker": "ルル",
    "jp": "ごめんなさい……あの、大失敗\nしちゃったんです。",
-   "en": "",
+   "en": "I'm sorry... Um, they were a complete failure.",
    "layout": [
     [
      1,
@@ -4508,7 +4508,7 @@
    "scene": "#SI_RU13",
    "speaker": "ルル",
    "jp": "だから……食べるのはもちろん\n……見せることも出来ないです。",
-   "en": "",
+   "en": "So... you can't eat them, of course... and I can't even let you see them.",
    "layout": [
     [
      1,
@@ -4533,7 +4533,7 @@
    "scene": "#SI_RU13",
    "speaker": "レシオン",
    "jp": "そうだったんだ……あ、でも、\nせっかく作ったんだから一応味見\nしたいな。",
-   "en": "",
+   "en": "Oh, I see... But you went to all that trouble, so I'd still like to try a taste.",
    "layout": [
     [
      1,
@@ -4558,7 +4558,7 @@
    "scene": "#SI_RU13",
    "speaker": "ルル",
    "jp": "だ、駄目です。石みたいに固い\nから食べたら歯が欠けちゃいます。\nまずくて病気になっちゃうかも……",
-   "en": "",
+   "en": "Y-you can't! They're hard as rocks, so you'd chip a tooth.[p]And they taste so bad, you might even get sick...",
    "layout": [
     [
      1,
@@ -4583,7 +4583,7 @@
    "scene": "#SI_RU13",
    "speaker": "レシオン",
    "jp": "そうか……まあ、失敗を繰り返し\nて上手になっていくんだ。最初は\nうまく行かなくて当たり前だよ。",
-   "en": "",
+   "en": "I see... Well, you learn from your mistakes.[p]It's only natural to get things wrong at first.",
    "layout": [
     [
      1,
@@ -4608,7 +4608,7 @@
    "scene": "#SI_RU13",
    "speaker": "ルル",
    "jp": "そうですか……",
-   "en": "",
+   "en": "Do you think so...?",
    "layout": [
     [
      1,
@@ -4633,7 +4633,7 @@
    "scene": "#SI_RU13",
    "speaker": "レシオン",
    "jp": "涙ぐまなくたっていいよ。今度、\nうまく作れたときには、食べさせて\nおくれよ。期待してるから。",
-   "en": "",
+   "en": "Hey, no need for tears. When you make a good batch, let me have some, okay? I'm counting on it.",
    "layout": [
     [
      1,
@@ -4658,7 +4658,7 @@
    "scene": "#SI_RU13",
    "speaker": "ルル",
    "jp": "はい……。頑張ります。",
-   "en": "",
+   "en": "Yes... I'll do my best.",
    "layout": [
     [
      1,
@@ -4683,7 +4683,7 @@
    "scene": "#SI_RU14",
    "speaker": "レシオン",
    "jp": "あれ、ルルちゃん珍しいね。一人\nでこんな遅くに食事かい？",
-   "en": "",
+   "en": "Oh, Lulu-chan, this is unusual. Eating all alone, this late?",
    "layout": [
     [
      1,
@@ -4708,7 +4708,7 @@
    "scene": "#SI_RU14",
    "speaker": "ルル",
    "jp": "あ、はい。お昼寝してたら寝過\nごしちゃって……こんな時間になっ\nちゃったんです。",
-   "en": "",
+   "en": "Oh, yes. I was taking a nap, and I overslept... and before I knew it, it was this late.",
    "layout": [
     [
      1,
@@ -4733,7 +4733,7 @@
    "scene": "#SI_RU14",
    "speaker": "レシオン",
    "jp": "ハハ、なるほどね。",
-   "en": "",
+   "en": "Haha, I see.",
    "layout": [
     [
      1,
@@ -4758,7 +4758,7 @@
    "scene": "#SI_RU14",
    "speaker": "ルル",
    "jp": "あの……隊長さんはお腹とかすい\nてませんよね。",
-   "en": "",
+   "en": "Um... you wouldn't happen to be hungry, would you, Captain-san?",
    "layout": [
     [
      1,
@@ -4783,7 +4783,7 @@
    "scene": "#SI_RU14",
    "speaker": "レシオン",
    "jp": "そうだね、特にすいてないけど…\n…お茶でも飲むことにするかな。",
-   "en": "",
+   "en": "Well, no, not especially... But I think I'll have some tea or something.",
    "layout": [
     [
      1,
@@ -4808,7 +4808,7 @@
    "scene": "#SI_RU14",
    "speaker": "レシオン",
    "jp": "ルルちゃんも一人だと寂しいだろ\nうから。",
-   "en": "",
+   "en": "You'd be lonely all by yourself, Lulu-chan.",
    "layout": [
     [
      1,
@@ -4833,7 +4833,7 @@
    "scene": "#SI_RU14",
    "speaker": "ルル",
    "jp": "あ、ありがとうございます……。\n実はそうだったんです。",
-   "en": "",
+   "en": "Th-thank you very much... To tell the truth, I was.",
    "layout": [
     [
      1,
@@ -4858,7 +4858,7 @@
    "scene": "#SI_RU14",
    "speaker": "レシオン",
    "jp": "俺もそれは分かるよ。小さいころ\nからずっと一人で食べてたからね。",
-   "en": "",
+   "en": "I know how that feels. I've always eaten alone, ever since I was little.",
    "layout": [
     [
      1,
@@ -4883,7 +4883,7 @@
    "scene": "#SI_RU14",
    "speaker": "ルル",
    "jp": "隊長さん……お母さんもお父さん\nもいないんですよね。セシルさんか\nら聞きました。",
-   "en": "",
+   "en": "Captain-san... you don't have a mother or a father, do you? Cecile-san told me.",
    "layout": [
     [
      1,
@@ -4908,7 +4908,7 @@
    "scene": "#SI_RU14",
    "speaker": "レシオン",
    "jp": "うん、そうだよ。親父はどこかで\n生きてるだろうけど。",
-   "en": "",
+   "en": "Yeah, that's right. Though my old man's probably alive somewhere.",
    "layout": [
     [
      1,
@@ -4933,7 +4933,7 @@
    "scene": "#SI_RU14",
    "speaker": "ルル",
    "jp": "会えるといいですね。",
-   "en": "",
+   "en": "I hope you get to see him.",
    "layout": [
     [
      1,
@@ -4958,7 +4958,7 @@
    "scene": "#SI_RU14",
    "speaker": "レシオン",
    "jp": "……それほど会いたいとも思わな\nいんだよ。",
-   "en": "",
+   "en": "...I don't really want to see him all that much.",
    "layout": [
     [
      1,
@@ -4983,7 +4983,7 @@
    "scene": "#SI_RU14",
    "speaker": "ルル",
    "jp": "……どうしてですか？",
-   "en": "",
+   "en": "...Why not?",
    "layout": [
     [
      1,
@@ -5008,7 +5008,7 @@
    "scene": "#SI_RU14",
    "speaker": "レシオン",
    "jp": "親父がベルガードだったお陰で、\nハーフの俺は苦労したからね。",
-   "en": "",
+   "en": "Thanks to my old man being a Belgard, I'm a half-blood, and I had a hard time of it.",
    "layout": [
     [
      1,
@@ -5033,7 +5033,7 @@
    "scene": "#SI_RU14",
    "speaker": "レシオン",
    "jp": "しかも、その俺を子供の時におっ\nぽりだしてどこかに行っちゃったん\nだ。勝手な親父だよ。",
-   "en": "",
+   "en": "And then he dumped me when I was a kid and went off somewhere. He only ever thought of himself.",
    "layout": [
     [
      1,
@@ -5058,7 +5058,7 @@
    "scene": "#SI_RU14",
    "speaker": "ルル",
    "jp": "でも、この世界に生きてるかもし\nれないんですよね……だったら、会\nえたほうがいいですよ。",
-   "en": "",
+   "en": "But he might be alive in this world, right? Then it'd be better if you could see him.",
    "layout": [
     [
      1,
@@ -5083,7 +5083,7 @@
    "scene": "#SI_RU14",
    "speaker": "ルル",
    "jp": "だって……私なんか、いつどこで\n生まれたのか、どうして今生きてる\nのか良く覚えてなくて……",
-   "en": "",
+   "en": "I mean... I don't really remember when or where I was born, or why I'm alive now...",
    "layout": [
     [
      1,
@@ -5108,7 +5108,7 @@
    "scene": "#SI_RU14",
    "speaker": "レシオン",
    "jp": "確かにそうだよな……会える可能\n性があるのに会いたくないなんて、\nぜいたくだよな。",
-   "en": "",
+   "en": "You're right... I guess I'm spoiled. I might get to see him, and I don't even want to.",
    "layout": [
     [
      1,
@@ -5133,7 +5133,7 @@
    "scene": "#SI_RU14",
    "speaker": "レシオン",
    "jp": "ルルちゃんもきっと会えるよ……\n家族に。",
-   "en": "",
+   "en": "I'm sure you'll get to see them, too, Lulu-chan... your family.",
    "layout": [
     [
      1,
@@ -5158,7 +5158,7 @@
    "scene": "#SI_RU15",
    "speaker": "レシオン",
    "jp": "（お、水の音がするぞ……。これは\nひょっとして……）",
-   "en": "",
+   "en": "(Oh, I hear water... Could this be...?)",
    "layout": [
     [
      0,
@@ -5183,7 +5183,7 @@
    "scene": "#SI_RU15",
    "speaker": "レシオン",
    "jp": "ああ、だれかと思ったらルルちゃ\nんか。",
-   "en": "",
+   "en": "Oh, it's just you, Lulu-chan. I was wondering who it was.",
    "layout": [
     [
      1,
@@ -5208,7 +5208,7 @@
    "scene": "#SI_RU15",
    "speaker": "ルル",
    "jp": "た、隊長……さん。",
-   "en": "",
+   "en": "C-Captain-san...",
    "layout": [
     [
      1,
@@ -5233,7 +5233,7 @@
    "scene": "#SI_RU15",
    "speaker": "レシオン",
    "jp": "まさか、ルルちゃんまでこのプー\nル利用してるとは思わなかったよ。\n泳ぐの得意なのかい？",
-   "en": "",
+   "en": "I never thought you'd be using this pool too, Lulu-chan. Are you a good swimmer?",
    "layout": [
     [
      1,
@@ -5258,7 +5258,7 @@
    "scene": "#SI_RU15",
    "speaker": "ルル",
    "jp": "ええと、それほど……このプール\nの縦の長さ泳ぐのが精一杯です……",
-   "en": "",
+   "en": "Um, not very... Swimming one length of this pool is the most I can do...",
    "layout": [
     [
      1,
@@ -5283,7 +5283,7 @@
    "scene": "#SI_RU15",
    "speaker": "レシオン",
    "jp": "へえ、そうなんだ。俺は子供のこ\nろはいつも川で泳いでたな……",
-   "en": "",
+   "en": "Oh, really? When I was a kid, I was always swimming in the river...",
    "layout": [
     [
      1,
@@ -5308,7 +5308,7 @@
    "scene": "#SI_RU15",
    "speaker": "レシオン",
    "jp": "久しぶりに、俺も一泳ぎしてみる\nかな。",
-   "en": "",
+   "en": "Maybe I'll go for a swim, too. It's been a while.",
    "layout": [
     [
      1,
@@ -5333,7 +5333,7 @@
    "scene": "#SI_RU15",
    "speaker": "ルル",
    "jp": "…………",
-   "en": "",
+   "en": "......",
    "layout": [
     [
      1,
@@ -5358,7 +5358,7 @@
    "scene": "#SI_RU15",
    "speaker": "レシオン",
    "jp": "（あれ、泳ぎだしちゃった）",
-   "en": "",
+   "en": "(Huh? She swam off.)",
    "layout": [
     [
      0,
@@ -5383,7 +5383,7 @@
    "scene": "#SI_RU15",
    "speaker": "レシオン",
    "jp": "（何だか、ルルちゃん様子が変だよ\nな）",
-   "en": "",
+   "en": "(Lulu-chan's acting kind of strange.)",
    "layout": [
     [
      0,
@@ -5408,7 +5408,7 @@
    "scene": "#SI_RU15",
    "speaker": "レシオン",
    "jp": "（あ、まさか……恥ずかしがってる\nってこと……か）",
-   "en": "",
+   "en": "(Oh, don't tell me... she's feeling shy?)",
    "layout": [
     [
      0,
@@ -5433,7 +5433,7 @@
    "scene": "#SI_RU15",
    "speaker": "レシオン",
    "jp": "（ううむ……セシルなんか、あの年\n頃でも平気で川べりで着替えしてた\nと思うけど）",
-   "en": "",
+   "en": "(Hmm... At that age, Cecile didn't think twice about getting changed by the river.)",
    "layout": [
     [
      0,
@@ -5458,7 +5458,7 @@
    "scene": "#SI_RU16",
    "speaker": "レシオン",
    "jp": "本当にこっちなの、ルルちゃん。",
-   "en": "",
+   "en": "Are you sure it's this way, Lulu-chan?",
    "layout": [
     [
      1,
@@ -5483,7 +5483,7 @@
    "scene": "#SI_RU16",
    "speaker": "ルル",
    "jp": "はい……信じてください……確か\nに呼ばれたんです。自信ないですけ\nど……",
-   "en": "",
+   "en": "Yes... Please believe me... I'm certain something called me. I'm not very confident, but...",
    "layout": [
     [
      1,
@@ -5508,7 +5508,7 @@
    "scene": "#SI_RU16",
    "speaker": "レシオン",
    "jp": "そりゃ信じているけど……そうい\nえばここって、ルルちゃんと最初に\n出会った場所だね。",
-   "en": "",
+   "en": "Of course I believe you... Come to think of it, this is where we first met you, Lulu-chan.",
    "layout": [
     [
      1,
@@ -5533,7 +5533,7 @@
    "scene": "#SI_RU16",
    "speaker": "ルル",
    "jp": "私……そのときに、何かを忘れて\nきたんです、きっと。記憶だけじゃ\nなくって、何か大切な……",
-   "en": "",
+   "en": "I'm sure... I left something here then. Not just my memories, something important...",
    "layout": [
     [
      1,
@@ -5558,7 +5558,7 @@
    "scene": "#SI_RU16",
    "speaker": "レシオン",
    "jp": "……よし。俺も手伝うからさ。も\nう少し頑張ってみようよ。",
-   "en": "",
+   "en": "...All right. I'll help you look. Let's keep at it a little longer.",
    "layout": [
     [
      1,
@@ -5583,7 +5583,7 @@
    "scene": "#SI_RU16",
    "speaker": "ルル",
    "jp": "ありがとうございます、隊長さん\n…私、迷惑かけてばっかりですね。",
-   "en": "",
+   "en": "Thank you, Captain-san... I keep causing you trouble, don't I?",
    "layout": [
     [
      1,
@@ -5608,7 +5608,7 @@
    "scene": "#SI_RU16",
    "speaker": "レシオン",
    "jp": "ルルちゃん……",
-   "en": "",
+   "en": "Lulu-chan...",
    "layout": [
     [
      1,
@@ -5633,7 +5633,7 @@
    "scene": "#SI_RU16",
    "speaker": "ルル",
    "jp": "私、隊長さんの役に立ちたい……\n足手まといになるのは嫌なんです…",
-   "en": "",
+   "en": "I want to be of use to you, Captain-san... I don't want to be a burden...",
    "layout": [
     [
      1,
@@ -5658,7 +5658,7 @@
    "scene": "#SI_RU16",
    "speaker": "ルル",
    "jp": "私がもっとしっかりしてれば……\n私が……",
-   "en": "",
+   "en": "If only I were more dependable... If only I...",
    "layout": [
     [
      1,
@@ -5683,7 +5683,7 @@
    "scene": "#SI_RU16",
    "speaker": "レシオン",
    "jp": "ルルちゃん、そんなに一人で背負\nい込まないで。迷惑だなんて、誰も\n思っていないよ。",
-   "en": "",
+   "en": "Lulu-chan, don't try to carry it all by yourself. Nobody thinks you're a bother.",
    "layout": [
     [
      1,
@@ -5708,7 +5708,7 @@
    "scene": "#SI_RU16",
    "speaker": "レシオン",
    "jp": "ルルちゃんがいてくれて、本当に\n良かったと思っている。それどころ\nか、いつも助けてもらって……",
-   "en": "",
+   "en": "I'm really glad you're with us, Lulu-chan. If anything, you're always helping me...",
    "layout": [
     [
      1,
@@ -5733,7 +5733,7 @@
    "scene": "#SI_RU16",
    "speaker": "ルル",
    "jp": "隊長さん……嬉しいです、私……\nありがとうございます。",
-   "en": "",
+   "en": "Captain-san... I'm so happy... Thank you very much.",
    "layout": [
     [
      1,
@@ -5758,7 +5758,7 @@
    "scene": "#SI_RU16",
    "speaker": "レシオン",
    "jp": "……あれ？",
-   "en": "",
+   "en": "...Huh?",
    "layout": [
     [
      1,
@@ -5783,7 +5783,7 @@
    "scene": "#SI_RU16",
    "speaker": "ルル",
    "jp": "え？　なんですか？　…キャッ！\nなんですかこの光……集まって……",
-   "en": "",
+   "en": "Huh? What is it? ...Eek! What is this light...? It's gathering...",
    "layout": [
     [
      1,
@@ -5808,7 +5808,7 @@
    "scene": "#SI_RU16",
    "speaker": "レシオン",
    "jp": "オーブ？　ルルちゃん、探し物っ\nて、もしかして……",
-   "en": "",
+   "en": "An Orb? Lulu-chan, is this what you were looking for...?",
    "layout": [
     [
      1,
@@ -5833,7 +5833,7 @@
    "scene": "#SI_RU16",
    "speaker": "ルル",
    "jp": "はい……よかった、こんなところ\nにいたんですね。",
-   "en": "",
+   "en": "Yes... Thank goodness. So this is where you were.",
    "layout": [
     [
      1,
@@ -5858,7 +5858,7 @@
    "scene": "#SI_RU16",
    "speaker": "ルル",
    "jp": "……これで私、もう少し役に立て\nると思います。",
-   "en": "",
+   "en": "...With this, I think I can be a little more useful.",
    "layout": [
     [
      1,
@@ -5883,7 +5883,7 @@
    "scene": "#SI_RU17",
    "speaker": "ルル",
    "jp": "敵が来ます、隊長さん！　私、皆\nさんを呼んできます。",
-   "en": "",
+   "en": "Enemies are coming, Captain-san! I'll go and get everyone.",
    "layout": [
     [
      1,
@@ -5908,7 +5908,7 @@
    "scene": "#SI_RU18",
    "speaker": "ルル",
    "jp": "うわあ、なんか草を見るの久しぶ\nりな気がします。",
-   "en": "",
+   "en": "Oh, wow, I feel like I haven't seen grass in such a long time.",
    "layout": [
     [
      1,
@@ -5933,7 +5933,7 @@
    "scene": "#SI_RU18",
    "speaker": "ルル",
    "jp": "なんでもないことなのに…すぐ、\n戻りますから…少しだけ、い、一緒\nにいてくれませんか？",
-   "en": "",
+   "en": "It's nothing special, but...[p]I'll go back soon... so could you s-stay with me, just for a little while?",
    "layout": [
     [
      1,
@@ -5958,7 +5958,7 @@
    "scene": "#SI_RU19",
    "speaker": "ルル",
    "jp": "いいですよね。人がいるところっ\nて、あったかくって……",
-   "en": "",
+   "en": "It's nice, isn't it? Places with people in them feel so warm...",
    "layout": [
     [
      1,
@@ -5983,7 +5983,7 @@
    "scene": "#SI_RU19",
    "speaker": "ルル",
    "jp": "え……と、隊長さん、最近無理し\nてませんか？　何かつらそうで……\nごめんなさい、生意気言って。",
-   "en": "",
+   "en": "Um... Captain-san, haven't you been pushing yourself lately? You look worn out...[p]I'm sorry, that was rude of me.",
    "layout": [
     [
      1,
@@ -6008,7 +6008,7 @@
    "scene": "#SI_RU19",
    "speaker": "ルル",
    "jp": "一緒にいますから……人が側にい\nるって、いいですよね……",
-   "en": "",
+   "en": "I'll stay with you... It's nice to have someone by your side, isn't it...?",
    "layout": [
     [
      1,
@@ -6033,7 +6033,7 @@
    "scene": "#SI_RU20",
    "speaker": "ルル",
    "jp": "ここでは確か……あれ？　えっと\n……ご、ごめんなさい、ここには用\nがないと思います。",
-   "en": "",
+   "en": "I think this is where... Huh? Um...[p]I-I'm sorry, I don't think there's anything for us to do here.",
    "layout": [
     [
      1,
@@ -6058,7 +6058,7 @@
    "scene": "#SI_RU20",
    "speaker": "ルル",
    "jp": "自信ないですけど……先を急いだ\n方がいいです。",
-   "en": "",
+   "en": "I'm not very sure, but... I think we should hurry on ahead.",
    "layout": [
     [
      1,
@@ -6083,7 +6083,7 @@
    "scene": "#SI_RU21",
    "speaker": "ルル",
    "jp": "ここは隊長さんと会った……",
-   "en": "",
+   "en": "This is where I met you, Captain-san...",
    "layout": [
     [
      1,
@@ -6108,7 +6108,7 @@
    "scene": "#SI_RU21",
    "speaker": "ルル",
    "jp": "あの時私すごく混乱してたのに、\n隊長さんの顔を見たら、すーっと落\nち着けたんです。",
-   "en": "",
+   "en": "I was so confused then, but when I saw your face, Captain-san, I felt calm right away.",
    "layout": [
     [
      1,
@@ -6133,7 +6133,7 @@
    "scene": "#SI_RU21",
    "speaker": "ルル",
    "jp": "どうしてでしょう……へろろー。\n……もう、戻りましょう？",
-   "en": "",
+   "en": "I wonder why... Fwehwehhh... Shall we go back now?",
    "layout": [
     [
      1,
@@ -6158,7 +6158,7 @@
    "scene": "#SI_RU22",
    "speaker": "ルル",
    "jp": "えっと、今、ここにはモンスター\nはいないはずです。いないはずなん\nです。",
-   "en": "",
+   "en": "Um, there shouldn't be any monsters here right now. There really shouldn't be.",
    "layout": [
     [
      1,
@@ -6183,7 +6183,7 @@
    "scene": "#SI_RU22",
    "speaker": "ルル",
    "jp": "他の所へ行きましょう。",
-   "en": "",
+   "en": "Let's go somewhere else.",
    "layout": [
     [
      1,
@@ -6208,7 +6208,7 @@
    "scene": "#SI_RU23",
    "speaker": "ルル",
    "jp": "えっと……ここにはなにもないと\n思うんですけど……隊長さん、何か\n感じたんですか？",
-   "en": "",
+   "en": "Um... I don't think there's anything here... Did you sense something, Captain-san?",
    "layout": [
     [
      1,
@@ -6233,7 +6233,7 @@
    "scene": "#SI_RU23",
    "speaker": "ルル",
    "jp": "……でも、ほんとに何もないと\n思いますよ？　戻ってお茶にしま\nしょう？",
-   "en": "",
+   "en": "...But I really don't think there's anything here. Shall we go back and have some tea?",
    "layout": [
     [
      1,
@@ -6258,7 +6258,7 @@
    "scene": "#SI_RU24",
    "speaker": "ルル",
    "jp": "た、隊長さーん、足元ぐずぐずで\n歩きにくいです。",
-   "en": "",
+   "en": "C-Captain-saaan, the ground's all squishy. It's hard to walk.",
    "layout": [
     [
      1,
@@ -6283,7 +6283,7 @@
    "scene": "#SI_RU24",
    "speaker": "ルル",
    "jp": "せっかくパティさんにもらった靴\nが汚れちゃうんで船に戻りますね。",
-   "en": "",
+   "en": "I'll get the shoes Patty-san gave me all dirty, so I'm going back to the ship.",
    "layout": [
     [
      1,
@@ -6308,7 +6308,7 @@
    "scene": "#SI_RU25",
    "speaker": "ルル",
    "jp": "『闇の天球』…なんでしょうか、\nすごく引っかかるんですけど……\nやっぱしわかんないです。",
-   "en": "",
+   "en": "The 'Dark Sphere'... I wonder why it bothers me so much... It's no use, I don't know.",
    "layout": [
     [
      1,
@@ -6333,7 +6333,7 @@
    "scene": "#SI_RU25",
    "speaker": "ルル",
    "jp": "隊長さん、戻りませんか？",
-   "en": "",
+   "en": "Captain-san, shall we go back?",
    "layout": [
     [
      1,
@@ -6358,7 +6358,7 @@
    "scene": "#SI_RU26",
    "speaker": "ルル",
    "jp": "……隊長さん、後悔していません\nか？　こんな華やかなところを、離\nれることになって……",
-   "en": "",
+   "en": "...Captain-san, don't you have any regrets? About leaving such a splendid place...",
    "layout": [
     [
      1,
@@ -6383,7 +6383,7 @@
    "scene": "#SI_RU26",
    "speaker": "ルル",
    "jp": "で、でも頑張ってくださいね。\n私、応援してますから……",
-   "en": "",
+   "en": "B-but please do your best. I'll be cheering for you...",
    "layout": [
     [
      1,
@@ -6408,7 +6408,7 @@
    "scene": "#SI_RU27",
    "speaker": "ルル",
    "jp": "あ、あの……隊長さん？　もうこ\nこには用がないと思います。",
-   "en": "",
+   "en": "U-um... Captain-san? I don't think there's anything left for us to do here.",
    "layout": [
     [
      1,
@@ -6433,7 +6433,7 @@
    "scene": "#SI_RU27",
    "speaker": "ルル",
    "jp": "船に、戻りませんか？　何か気分\nが良くないんです。",
-   "en": "",
+   "en": "Shall we go back to the ship? I don't feel very well.",
    "layout": [
     [
      1,
@@ -6458,7 +6458,7 @@
    "scene": "#SI_RU28",
    "speaker": "ルル",
    "jp": "わ、私、こういう建物に来た事な\nいんです。",
-   "en": "",
+   "en": "I-I've never been in a building like this before.",
    "layout": [
     [
      1,
@@ -6483,7 +6483,7 @@
    "scene": "#SI_RU28",
    "speaker": "ルル",
    "jp": "きれいですよね。",
-   "en": "",
+   "en": "It's beautiful, isn't it?",
    "layout": [
     [
      1,
@@ -6508,7 +6508,7 @@
    "scene": "#SI_RU28",
    "speaker": "ルル",
    "jp": "こんなきれいなところに暮らして\nいるのに、どうして教会の人は悪い\n人になるんでしょう。",
-   "en": "",
+   "en": "The church people live in such a beautiful place, so why do they turn into bad people?",
    "layout": [
     [
      1,
@@ -6533,7 +6533,7 @@
    "scene": "#SI_RU28",
    "speaker": "ルル",
    "jp": "私、よくわからないです。隊長さ\nん、帰りましょう？",
-   "en": "",
+   "en": "I don't really understand it. Captain-san, shall we go home?",
    "layout": [
     [
      1,
@@ -6558,7 +6558,7 @@
    "scene": "#SI_RU29",
    "speaker": "ルル",
    "jp": "やっぱり何度来ても懐かしいで\nす。最近少しずつ昔のことを思い\n出しているんです。",
-   "en": "",
+   "en": "This place always takes me back. Lately I've been remembering the past, bit by bit.",
    "layout": [
     [
      1,
@@ -6583,7 +6583,7 @@
    "scene": "#SI_RU29",
    "speaker": "ルル",
    "jp": "でも、隊長さん……たちとの思い\n出も大切にしたいです。",
-   "en": "",
+   "en": "But I want to treasure my memories with you, too, Captain-san... All of you.",
    "layout": [
     [
      1,
@@ -6608,7 +6608,7 @@
    "scene": "#SI_RU29",
    "speaker": "ルル",
    "jp": "ご、ごめんなさい、先に戻りま\nす……",
-   "en": "",
+   "en": "I-I'm sorry, I'll go back ahead of you...",
    "layout": [
     [
      1,
@@ -6633,7 +6633,7 @@
    "scene": "#SI_RU30",
    "speaker": "ルル",
    "jp": "ここでやったパーティ、楽しかっ\nたですよね。またやりたいなあ。",
-   "en": "",
+   "en": "The party we had here was fun, wasn't it? I'd love to do it again.",
    "layout": [
     [
      1,
@@ -6658,7 +6658,7 @@
    "scene": "#SI_RU30",
    "speaker": "ルル",
    "jp": "船の中だと、みんな一緒に食事\nを取ることって、難しいんですも\nのね。",
-   "en": "",
+   "en": "It's hard for us all to have a meal together on the ship, isn't it?",
    "layout": [
     [
      1,
@@ -6683,7 +6683,7 @@
    "scene": "#SI_RU30",
    "speaker": "ルル",
    "jp": "…ま、また子供っぽいって言われ\nちゃいますね。先、戻ってますね。",
-   "en": "",
+   "en": "...O-oh, you'll all say I'm being childish again. I'll go on back first.",
    "layout": [
     [
      1,
@@ -6708,7 +6708,7 @@
    "scene": "#SI_RU31",
    "speaker": "ルル",
    "jp": "え……と、やっぱりアリスト神殿\nと同じ感覚がします。",
-   "en": "",
+   "en": "Um... it really does feel the same as Arist Temple.",
    "layout": [
     [
      1,
@@ -6733,7 +6733,7 @@
    "scene": "#SI_RU31",
    "speaker": "ルル",
    "jp": "なんなのでしょうか……うー、\nやっぱりわからないです、ごめん\nなさい。先に戻っていてください。",
-   "en": "",
+   "en": "What could it be...? Ohh, I just don't know. I'm sorry. Please go on back without me.",
    "layout": [
     [
      1,
@@ -6758,7 +6758,7 @@
    "scene": "#SI_RU31",
    "speaker": "ルル",
    "jp": "私はもう少しここにいます。",
-   "en": "",
+   "en": "I'll stay here a little longer.",
    "layout": [
     [
      1,
@@ -6783,7 +6783,7 @@
    "scene": "#SI_RU32",
    "speaker": "ルル",
    "jp": "『神のひつぎ』には神様はいない\nんです。その代わり…なんでしたっ\nけ、やっぱり思い出せません。",
-   "en": "",
+   "en": "There's no god in 'God's Coffin'. Instead, there's... what was it? I can't remember.",
    "layout": [
     [
      1,
@@ -6808,7 +6808,7 @@
    "scene": "#SI_RU32",
    "speaker": "ルル",
    "jp": "へろー。次来るときには、わかる\nと思うんですけど……",
-   "en": "",
+   "en": "Fwehhh... I think I'll know by the next time we come here...",
    "layout": [
     [
      1,
@@ -6833,7 +6833,7 @@
    "scene": "#SI_RU33",
    "speaker": "ルル",
    "jp": "ルルルさん大丈夫でしょうか？\n自分のことなのにすごい不安です。",
-   "en": "",
+   "en": "Do you think Lululu-san is all right? I know she's me, but I'm so worried.",
    "layout": [
     [
      1,
@@ -6858,7 +6858,7 @@
    "scene": "#SI_RU33",
    "speaker": "ルル",
    "jp": "先のことがわからないのが普通な\nのに……",
-   "en": "",
+   "en": "Though it's normal not to know what's going to happen...",
    "layout": [
     [
      1,
@@ -6883,7 +6883,7 @@
    "scene": "#SI_RU33",
    "speaker": "ルル",
    "jp": "隊長さん、普通の私でも、ここに\nいていいですよね？　私、頑張りま\nすから……",
-   "en": "",
+   "en": "Captain-san, may I stay here, even if I'm just plain me? I'll do my best...",
    "layout": [
     [
      1,
@@ -6908,7 +6908,7 @@
    "scene": "#SI_RU33",
    "speaker": "ルル",
    "jp": "先、戻っててもいいですか？",
-   "en": "",
+   "en": "May I go on back first?",
    "layout": [
     [
      1,
@@ -6933,7 +6933,7 @@
    "scene": "#SI_RU34",
    "speaker": "ルル",
    "jp": "あと少しですね……隊長さん頑張\nりましょ。きっと上手くいきます。\n私、そう信じてますから。",
-   "en": "",
+   "en": "Just a little more... Let's do our best, Captain-san. I'm sure it'll go well. I believe that.",
    "layout": [
     [
      1,
@@ -6958,7 +6958,7 @@
    "scene": "#SI_RU34",
    "speaker": "ルル",
    "jp": "さあ、早く行きましょう。",
-   "en": "",
+   "en": "Come on, let's hurry and go.",
    "layout": [
     [
      1,
@@ -6983,7 +6983,7 @@
    "scene": "#SI_RU35",
    "speaker": "ルル",
    "jp": "た、隊長さん、これが砂漠なんで\nすか……風の音と、砂の音しかしま\nせんね……",
-   "en": "",
+   "en": "C-Captain-san, so this is a desert... All I can hear is the wind and the sand...",
    "layout": [
     [
      1,
@@ -7008,7 +7008,7 @@
    "scene": "#SI_RU35",
    "speaker": "ルル",
    "jp": "この様子じゃ、ここには何もない\nと思います。戻りましょう。",
-   "en": "",
+   "en": "From the look of it, I don't think there's anything here. Let's go back.",
    "layout": [
     [
      1,
@@ -7033,7 +7033,7 @@
    "scene": "#SI_RU36",
    "speaker": "ルル",
    "jp": "た、隊長さん、危ないです！\nここは危険です！　戻りましょう！\nここにいちゃ駄目なんです！",
-   "en": "",
+   "en": "C-Captain-san, look out! It's dangerous here! Let's go back! We mustn't stay here!",
    "layout": [
     [
      1,
@@ -7058,7 +7058,7 @@
    "scene": "#SI_RU36",
    "speaker": "ルル",
    "jp": "…ご、ごめんなさい、興奮して…\nでも、お願いです、戻りましょう？",
-   "en": "",
+   "en": "...I-I'm sorry, I got carried away... But please, can we go back?",
    "layout": [
     [
      1,
@@ -7083,7 +7083,7 @@
    "scene": "#SI_RU37",
    "speaker": "ルル",
    "jp": "うわ…きれいですね、隊長さん。\n水面がきらきら光って……きゃっ、\nつめたーい。",
-   "en": "",
+   "en": "Oh, wow... It's so pretty, Captain-san. The water's all sparkly... Eek, that's cooold!",
    "layout": [
     [
      1,
@@ -7108,7 +7108,7 @@
    "scene": "#SI_RU37",
    "speaker": "ルル",
    "jp": "お魚とかいるんですか、ここ？\n……あっ、また一人ではしゃい\nじゃって……",
-   "en": "",
+   "en": "Are there any fish in here? ...Oh, there I go again, getting excited all by myself...",
    "layout": [
     [
      1,
@@ -7133,7 +7133,7 @@
    "scene": "#SI_RU37",
    "speaker": "ルル",
    "jp": "でも、いいですよね少しぐらい。",
-   "en": "",
+   "en": "But it's all right to have a little fun, isn't it?",
    "layout": [
     [
      1,
@@ -7158,7 +7158,7 @@
    "scene": "#SI_RU37",
    "speaker": "ルル",
    "jp": "隊長さんもどうですか？",
-   "en": "",
+   "en": "Won't you join me, Captain-san?",
    "layout": [
     [
      1,

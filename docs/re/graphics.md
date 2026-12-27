@@ -1,24 +1,38 @@
 # Japanese drawn as graphics
 
 Source of the survey: `python -X utf8 tools/tim.py sweep` (every TIM on the disc, sheets in `work/sweep/`) and one
-frame every 2 s of the three movies. Not yet confirmed by a marker-build tour (phase 5/8 must add what it finds).
+frame every 2 s of the three movies. Not yet confirmed by a tour of the English build (phase 8 must add what it finds).
 
-| ID | File : entry | What | Notes |
-|---|---|---|---|
-| G1 | `BIN/BGALL.TIM` slot 128-129, also `BIN/BG_128.TIM`, `BG_129.TIM` | prologue narration, 2 screens over planet art | seen in game at NEW GAME; find which copy each program loads |
-| G2 | `BIN/BGALL.TIM` slots 130-133 | epilogue narration screens | 132/133 look alike |
-| G3 | `BIN/BG_134.TIM` | title logo: small ルナ・ウイング and 時を越えた聖戦 around English LUNAR WING | keep LUNAR WING, redo the two Japanese lines (D5) |
-| G4 | `DATA/PACKAGE/EVENT.PAC` : `title.tim`, `se_logo.tim` | title screen with PUSH START (same logo) and publisher logos (guess) | 16bpp pieces in a layout `tim.py` can't assemble; dump VRAM to rebuild |
-| G5 | `DATA/PACKAGE/COMMON.PAC` : `common.tim` | character name labels in the battle status window (レシオン ...) | rest of the atlas is English |
-| G6 | `COMMON.PAC` : `fm_parts.tim` | formation screen: button help (ステータス, サーチ, 加える, 外す, 情報, 編成終了, 終了) and 敵を殲滅せよ！ | |
-| G7 | `COMMON.PAC` : `units.tim` | button help アイテム一覧, ユニット選択, 終了 | |
-| G8 | `DATA/PACKAGE/FIELD.PAC` : `title00.tim` .. `title26.tim` | 26 mission cards: place name and objective (144x48 each) | there is no title06 |
-| G9 | `DATA/TIM/WORLD/W_PARTS.TIM` | world map: menu (地域移動, ミルカの店, セーブ), 28 place names, 目的地まで N日 | |
-| G10 | `DATA/TIM/SHIPBG/S_PARTS.TIM` | airship: room-name buttons, 目的地まで, two ship name cards | |
-| G11 | `XA/STAFFEND.STR` | staff roll burned into the movie | D3: English. Re-encoding the movie puts game footage in the patch: prefer drawing over it or re-encoding only text macroblocks; decide in phase 7 |
+`tools/gfx.py` draws G1-G10 from `gfx/text.tsv`, `tools/staffroll.py` draws G11 from `gfx/staffroll.tsv`. Both have
+`edits()` for `build.pack()` and write original | English sheets to `build/gfx/`. State: **redrawn** = English drawn and
+seen on its sheet, not yet in game.
+
+| ID | File : entry | What | State | Notes |
+|---|---|---|---|---|
+| G1 | `BIN/BGALL.TIM` slot 128-129, also `BIN/BG_128.TIM`, `BG_129.TIM` | prologue narration, 2 screens over planet art | redrawn | the single files equal the slots byte for byte, so both copies are drawn |
+| G2 | `BIN/BGALL.TIM` slots 130-133 | epilogue narration screens | redrawn | 131 = 132 = 133 |
+| G3 | `BIN/BG_134.TIM` | title logo: small ルナ・ウイング and 時を越えた聖戦 around English LUNAR WING | redrawn | subtitle in English, the kana reading removed (D9) |
+| G4 | `DATA/PACKAGE/EVENT.PAC` : `title.tim`, `se_logo.tim` | title screen (same logo) and publisher logos | redrawn | `se_logo.tim` holds 株式会社タカラ; format below |
+| G5 | `DATA/PACKAGE/COMMON.PAC` : `common.tim` | character name labels in the battle status window (レシオン ...) | redrawn | rest of the atlas is English |
+| G6 | `COMMON.PAC` : `fm_parts.tim` | formation screen: button help and 敵を殲滅せよ！ | redrawn | the game shows the help as one block 64 px wide: x 17-63 is free for a label |
+| G7 | `COMMON.PAC` : `units.tim` | button help アイテム一覧, ユニット選択, 終了 | redrawn | |
+| G8 | `DATA/PACKAGE/FIELD.PAC` : `title00.tim` .. `title26.tim` | 26 mission cards: place name and objective (144x48 each) | redrawn | there is no title06 |
+| G9 | `DATA/TIM/WORLD/W_PARTS.TIM` | world map: menu, 28 place names, 目的地まで N日 | redrawn | the 日 after the number is blanked: "Days to arrival" |
+| G10 | `DATA/TIM/SHIPBG/S_PARTS.TIM` | airship: room-name buttons, 目的地まで, two ship name cards | redrawn | |
+| G11 | `XA/STAFFEND.STR` | staff roll burned into the movie | redrawn | 37 cards; "LUNAR WING STAFF" and "Makiko Yayoi Chie Tama" were English already |
 
 Already English: `b_end.tim`, `menu.tim`, `T_NEW/T_CONT.TIM`, `MC01/MC02/MCALL.TIM` (LOAD/SAVE), `EPISOD1-5.TIM`,
 `start.tim`, BGALL slot 135 ("fin").
 No text: the other BGALL slots, SPALL sprites (sheets viewed at half size), `0BW.PAC`, the rest of `FIELD.PAC`,
 `SHIPBG/BG_1xx`, `WORLD/BG_*`, `WSE.DAT`. BGALL slot 73 shows two books whose cover lettering is too small to read:
 zoom in game.
+
+## Tiled pictures: `title.tim`, `se_logo.tim` (verified: the tiles assemble into the known pictures)
+A TIM marked 16bpp whose "palette" block holds colours and whose picture block holds 4bpp 16x16 tiles, each with its own
+16 colours. Tile n: page p = n >> 8, r = n & 255; pixels at tile column p*16 + r//16, row r%16; colours in row r of
+colour block p (16 words wide). `title.tim`: 32 x 30 tiles = 512x480; `se_logo.tim`: 20 x 15 = 320x240.
+
+## Staff roll movie (verified: exact bit roundtrip, and ffmpeg decodes the new frames to the same picture)
+224x80, 15 fps, 4,811 frames, bitstream version 3, qscale 1, 8 or 9 video sectors per frame. White text on black, blended in
+a straight ramp with a sepia picture before and after; the text never moves, the picture slides in. So the English
+frame = frame + weight * (English card - Japanese card). Only luma blocks under text are encoded again.

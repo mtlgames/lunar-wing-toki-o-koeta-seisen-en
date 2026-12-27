@@ -8,7 +8,7 @@
    "scene": "#SI_PA01",
    "speaker": "レシオン",
    "jp": "よおパティ、さっきセシルと激論\n戦わせてたみたいだけど、何で盛り\n上がってたんだ？",
-   "en": "",
+   "en": "Hey, Patty. You and Cecile were really going at it just now. What's got you so worked up?",
    "layout": [
     [
      1,
@@ -33,7 +33,7 @@
    "scene": "#SI_PA01",
    "speaker": "パティ",
    "jp": "あ、そうなのよー聞いて聞いて。\nセシルはさー、男の人は同い年じゃ\nないと駄目だって言うの。",
-   "en": "",
+   "en": "Oh, yeah, listen, listen! Cecile says a guy's no good unless he's the same age as you!",
    "layout": [
     [
      1,
@@ -58,7 +58,7 @@
    "scene": "#SI_PA01",
    "speaker": "パティ",
    "jp": "パティはね、一歳でもいいから年\n上じゃないといやなの。",
-   "en": "",
+   "en": "Patty wants somebody older. Even one year's fine, but he's gotta be older!",
    "layout": [
     [
      1,
@@ -83,7 +83,7 @@
    "scene": "#SI_PA01",
    "speaker": "パティ",
    "jp": "少年はどうかな、女の人の年齢に\n好みってある？",
-   "en": "",
+   "en": "How about you, Kid? Do you like women to be a certain age?",
    "layout": [
     [
      1,
@@ -108,7 +108,7 @@
    "scene": "#SI_PA01",
    "speaker": null,
    "jp": "年上\n同じ年齢\n年下",
-   "en": "",
+   "en": "Someone older\\nSomeone my age\\nSomeone younger",
    "layout": [
     [
      4,
@@ -132,7 +132,7 @@
    "scene": "#SI_PA01",
    "speaker": "パティ",
    "jp": "えー？　少年って、年上が好みな\nんだー。パティは年下の男の子って\nだけで全然駄目なんだー。",
-   "en": "",
+   "en": "Whaaat? You like 'em older, Kid? If a boy's younger than Patty, he's out!",
    "layout": [
     [
      1,
@@ -157,7 +157,7 @@
    "scene": "#SI_PA01",
    "speaker": "パティ",
    "jp": "あ、そっかー。少年ってセシルと\n付き合い長いからそう思うんだよ。\n考え方似てるんだね。",
-   "en": "",
+   "en": "Oh, I get it. You've known Cecile so long, Kid, that's why. You two think alike!",
    "layout": [
     [
      1,
@@ -182,7 +182,7 @@
    "scene": "#SI_PA01",
    "speaker": "パティ",
    "jp": "あ、そうなんだー！　ふーん。",
-   "en": "",
+   "en": "Oh, is that sooo? Hmmm!",
    "layout": [
     [
      1,
@@ -207,7 +207,7 @@
    "scene": "#SI_PA02",
    "speaker": "パティ",
    "jp": "ねえねえ、少年。聞いちゃったん\nだけど、少年とセシルの付き合いっ\nて子供のころからなんだって？",
-   "en": "",
+   "en": "Hey, hey, Kid! I heard you and Cecile go all the way back to when you were little?",
    "layout": [
     [
      1,
@@ -232,7 +232,7 @@
    "scene": "#SI_PA02",
    "speaker": "パティ",
    "jp": "やっぱりウマが合うっていうか、\n相性がいいのかな？",
-   "en": "",
+   "en": "So you two just click, huh? Maybe you're a good match?",
    "layout": [
     [
      1,
@@ -257,7 +257,7 @@
    "scene": "#SI_PA02",
    "speaker": "レシオン",
    "jp": "うーん、どうなんだろ。特に考え\nたこと無いけど。",
-   "en": "",
+   "en": "Hmm, I wonder. I've never really thought about it.",
    "layout": [
     [
      1,
@@ -282,7 +282,7 @@
    "scene": "#SI_PA02",
    "speaker": "パティ",
    "jp": "あのさ、少年ってどういう性格の\n人が好きなの？",
-   "en": "",
+   "en": "So, um, what kind of personality do you like, Kid?",
    "layout": [
     [
      1,
@@ -307,7 +307,7 @@
    "scene": "#SI_PA02",
    "speaker": null,
    "jp": "おとなしい人\n明るい人\n利発な人",
-   "en": "",
+   "en": "Someone quiet\\nSomeone cheerful\\nSomeone clever",
    "layout": [
     [
      2,
@@ -331,7 +331,7 @@
    "scene": "#SI_PA02",
    "speaker": "パティ",
    "jp": "あ、やっぱりー？　まさかさ、\nパティのこと、うるさい奴って\n思ってない？",
-   "en": "",
+   "en": "Oh, I knew iiit! Wait, you don't think Patty's a loudmouth, do you?",
    "layout": [
     [
      1,
@@ -356,7 +356,7 @@
    "scene": "#SI_PA02",
    "speaker": "パティ",
    "jp": "あ、そうなんだー、うれしいな。\nパティ、少年にうるさい奴って思わ\nれてるかと思ってたの。",
-   "en": "",
+   "en": "Oh, reeeally? I'm so glad! Patty was worried you thought she was a loudmouth, Kid.",
    "layout": [
     [
      1,
@@ -381,7 +381,7 @@
    "scene": "#SI_PA02",
    "speaker": "パティ",
    "jp": "そっかー。そうだよね、頭のいい\n人ってお話面白いよね。",
-   "en": "",
+   "en": "I seee. Yeah, smart people are fun to talk to, aren't they?",
    "layout": [
     [
      1,
@@ -406,7 +406,7 @@
    "scene": "#SI_PA03",
    "speaker": "パティ",
    "jp": "しょうねーん聞いてよー。\nセシルったらひどいんだよ。",
-   "en": "",
+   "en": "Kiiid, listen to this! Cecile's being so mean!",
    "layout": [
     [
      1,
@@ -431,7 +431,7 @@
    "scene": "#SI_PA03",
    "speaker": "パティ",
    "jp": "『ケテュスの歌』を、ボロクソに\n言うんだもん。パティが読んで何度\nも泣いた小説なのにぃ。",
-   "en": "",
+   "en": "She totally trashed 'The Song of Kethys'! And Patty cried over that novel so many tiiimes!",
    "layout": [
     [
      1,
@@ -456,7 +456,7 @@
    "scene": "#SI_PA03",
    "speaker": "レシオン",
    "jp": "へー、そりゃまた何で。",
-   "en": "",
+   "en": "Huh. What's she got against it?",
    "layout": [
     [
      1,
@@ -481,7 +481,7 @@
    "scene": "#SI_PA03",
    "speaker": "パティ",
    "jp": "あのお話みたいな一目惚れは、\nけしからんって言うの。",
-   "en": "",
+   "en": "She says falling in love at first sight like in that story is a disgrace!",
    "layout": [
     [
      1,
@@ -506,7 +506,7 @@
    "scene": "#SI_PA03",
    "speaker": "パティ",
    "jp": "パティなんか、一目惚れしか信じ\nられないって思うんだ。",
-   "en": "",
+   "en": "Patty thinks love at first sight is the only kind you can believe in.",
    "layout": [
     [
      1,
@@ -531,7 +531,7 @@
    "scene": "#SI_PA03",
    "speaker": "パティ",
    "jp": "だってそうでしょ。一目見て好き\nになれないんだったら、一生好きに\nなんてなれっこないもん。",
-   "en": "",
+   "en": "I mean, it's true! If you can't love somebody at first sight, you never ever will.",
    "layout": [
     [
      1,
@@ -556,7 +556,7 @@
    "scene": "#SI_PA03",
    "speaker": "パティ",
    "jp": "少年はどう思う？",
-   "en": "",
+   "en": "What do you think, Kid?",
    "layout": [
     [
      1,
@@ -581,7 +581,7 @@
    "scene": "#SI_PA03",
    "speaker": null,
    "jp": "一目惚れを信じる\n一目惚れを信じない",
-   "en": "",
+   "en": "I believe in it\\nI don't believe it",
    "layout": [
     [
      1,
@@ -601,7 +601,7 @@
    "scene": "#SI_PA03",
    "speaker": "パティ",
    "jp": "あ、そうだよね。やっぱりそうだ\nよ！　一目惚れ以外は、ニセモノの\n恋に決まってるよね。",
-   "en": "",
+   "en": "Oh, right? I knew it! If it's not love at first sight, it's gotta be fake love!",
    "layout": [
     [
      1,
@@ -626,7 +626,7 @@
    "scene": "#SI_PA03",
    "speaker": "パティ",
    "jp": "そうなんだー。長い付き合いのな\nかで芽生える恋ってやつー？",
-   "en": "",
+   "en": "Ohhh, I see. So you mean the kind of love that grows when you've known somebody for ages?",
    "layout": [
     [
      1,
@@ -651,7 +651,7 @@
    "scene": "#SI_PA03",
    "speaker": "パティ",
    "jp": "あ、やっぱり少年の本命って、\nセシルー？",
-   "en": "",
+   "en": "Oh, so it's Ceciiile you really like, Kid?",
    "layout": [
     [
      1,
@@ -676,7 +676,7 @@
    "scene": "#SI_PA04",
    "speaker": "レシオン",
    "jp": "よお、パティ。",
-   "en": "",
+   "en": "Hey, Patty.",
    "layout": [
     [
      1,
@@ -701,7 +701,7 @@
    "scene": "#SI_PA04",
    "speaker": "パティ",
    "jp": "あ、しょうねーん。今日はすっご\nく冷え込むね。やだなーこれから冬\nが来るんだよねー。",
-   "en": "",
+   "en": "Oh, Kiiid! It's freezing today, huh? Yuck, and winter's still on its waaay.",
    "layout": [
     [
      1,
@@ -726,7 +726,7 @@
    "scene": "#SI_PA04",
    "speaker": "パティ",
    "jp": "少年は好きな季節ってある？",
-   "en": "",
+   "en": "Do you have a favorite season, Kid?",
    "layout": [
     [
      1,
@@ -751,7 +751,7 @@
    "scene": "#SI_PA04",
    "speaker": null,
    "jp": "春\n夏\n秋\n冬",
-   "en": "",
+   "en": "Spring\\nSummer\\nAutumn\\nWinter",
    "layout": [
     [
      4,
@@ -779,7 +779,7 @@
    "scene": "#SI_PA04",
    "speaker": "パティ",
    "jp": "あ、やっぱりそうだよね。春は、\n最高だよね。",
-   "en": "",
+   "en": "Oh, I knew it! Spring's the best, isn't it?",
    "layout": [
     [
      1,
@@ -804,7 +804,7 @@
    "scene": "#SI_PA04",
    "speaker": "パティ",
    "jp": "スキーも水泳もお花見も出来るし\n暖房もいらないもんね。",
-   "en": "",
+   "en": "You can ski, swim, and go see the blossoms, and you don't even need the heating on!",
    "layout": [
     [
      1,
@@ -829,7 +829,7 @@
    "scene": "#SI_PA04",
    "speaker": "パティ",
    "jp": "夏もいいんだけどね。パティ、\n暑がりだから、バテちゃうんだ。",
-   "en": "",
+   "en": "Summer's nice too, but Patty can't take the heat. I just wilt.",
    "layout": [
     [
      1,
@@ -854,7 +854,7 @@
    "scene": "#SI_PA04",
    "speaker": "パティ",
    "jp": "毎年夏になると、何キロかやせ\nちゃうの。",
-   "en": "",
+   "en": "Every year when summer comes, I lose a few kilos.",
    "layout": [
     [
      1,
@@ -879,7 +879,7 @@
    "scene": "#SI_PA04",
    "speaker": "パティ",
    "jp": "あ、そうなんだ。少年って詩人な\nんだね。",
-   "en": "",
+   "en": "Oh, really? You're quite the poet, Kid.",
    "layout": [
     [
      1,
@@ -904,7 +904,7 @@
    "scene": "#SI_PA04",
    "speaker": "パティ",
    "jp": "パティは何だか寂しくなっちゃっ\nて嫌なんだ、この季節。",
-   "en": "",
+   "en": "Patty doesn't like this season. It makes me kinda lonely.",
    "layout": [
     [
      1,
@@ -929,7 +929,7 @@
    "scene": "#SI_PA04",
    "speaker": "パティ",
    "jp": "へーそうなんだ。冬が好きって人\nも意外にいるんだね。",
-   "en": "",
+   "en": "Huh, really? I guess there are more people who like winter than you'd think.",
    "layout": [
     [
      1,
@@ -954,7 +954,7 @@
    "scene": "#SI_PA04",
    "speaker": "パティ",
    "jp": "そう言えば、セシルも冬が好き\nだって言ってた。",
-   "en": "",
+   "en": "Come to think of it, Cecile said she likes winter too.",
    "layout": [
     [
      1,
@@ -979,7 +979,7 @@
    "scene": "#SI_PA05",
    "speaker": "パティ",
    "jp": "あーあ。それにしても、狭い船の\n中に押し込められてると、楽しみが\n少ないよね。",
-   "en": "",
+   "en": "Awww, man. When you're cooped up in a cramped ship like this, there's not much fun to be had.",
    "layout": [
     [
      1,
@@ -1004,7 +1004,7 @@
    "scene": "#SI_PA05",
    "speaker": "パティ",
    "jp": "せめてピアノが置いてあればいい\nんだけどなー。",
-   "en": "",
+   "en": "If we at least had a piano on boooard...",
    "layout": [
     [
      1,
@@ -1029,7 +1029,7 @@
    "scene": "#SI_PA05",
    "speaker": "レシオン",
    "jp": "へえ、パティってピアノ弾けるん\nだ。",
-   "en": "",
+   "en": "Huh, you can play the piano, Patty?",
    "layout": [
     [
      1,
@@ -1054,7 +1054,7 @@
    "scene": "#SI_PA05",
    "speaker": "パティ",
    "jp": "見かけによらないって思ったで\nしょー。少年の趣味って何ー？",
-   "en": "",
+   "en": "You're thinking I don't look the type, aren't youuu? What's your hobby, Kid?",
    "layout": [
     [
      1,
@@ -1079,7 +1079,7 @@
    "scene": "#SI_PA05",
    "speaker": null,
    "jp": "読書\nスポーツ\n楽器演奏\n絵を描く\n釣り",
-   "en": "",
+   "en": "Reading\\nSports\\nPlaying music\\nDrawing\\nFishing",
    "layout": [
     [
      4,
@@ -1111,7 +1111,7 @@
    "scene": "#SI_PA05",
    "speaker": "パティ",
    "jp": "そっかー。パティは読みやすい本\nならいいって感じかなー。",
-   "en": "",
+   "en": "I seee. Patty's okay with books, I guess, if they're easy to read.",
    "layout": [
     [
      1,
@@ -1136,7 +1136,7 @@
    "scene": "#SI_PA05",
    "speaker": "パティ",
    "jp": "あ、それとラブロマンスじゃない\nと読む気しないんだ。",
-   "en": "",
+   "en": "Oh, and if it's not a love story, I don't feel like reading it.",
    "layout": [
     [
      1,
@@ -1161,7 +1161,7 @@
    "scene": "#SI_PA05",
    "speaker": "パティ",
    "jp": "ふーん。スポーツもたまにはいい\nよね。負けると悔しいんだけど。",
-   "en": "",
+   "en": "Hmmm. Sports are nice once in a while. I hate losing, though.",
    "layout": [
     [
      1,
@@ -1186,7 +1186,7 @@
    "scene": "#SI_PA05",
    "speaker": "パティ",
    "jp": "あ、少年って楽器弾くんだー。\nなんかうれしいな。ねえねえ、\nいつか二人で合奏しようよ。",
-   "en": "",
+   "en": "Oh, you play an instrument, Kid? That makes me so happy! Hey, let's play a duet someday!",
    "layout": [
     [
      1,
@@ -1211,7 +1211,7 @@
    "scene": "#SI_PA05",
    "speaker": "パティ",
    "jp": "パティ絵は全然駄目だなー。学校\nの美術の時間って拷問だったよー。",
-   "en": "",
+   "en": "Patty's hopeless at drawing. Art class at school was tortuuure!",
    "layout": [
     [
      1,
@@ -1236,7 +1236,7 @@
    "scene": "#SI_PA05",
    "speaker": "パティ",
    "jp": "へー釣りって面白いの。何だか\n退屈そうだなって思うんだけど。",
-   "en": "",
+   "en": "Huh, is fishing fun? It always looks kinda boring to me.",
    "layout": [
     [
      1,
@@ -1261,7 +1261,7 @@
    "scene": "#SI_PA06",
    "speaker": "パティ",
    "jp": "ところでさー。船内食って激まず\nだねー。お腹空くたんびにユーウツ\nになるんだ。",
-   "en": "",
+   "en": "You know, the food on this ship is suuuper gross! I get depressed every time I'm hungry.",
    "layout": [
     [
      1,
@@ -1286,7 +1286,7 @@
    "scene": "#SI_PA06",
    "speaker": "レシオン",
    "jp": "それは俺も同感だよ。所で\nパティってどんな料理が好き\nなんだ？",
-   "en": "",
+   "en": "I'm with you there. So what kind of food do you like, Patty?",
    "layout": [
     [
      1,
@@ -1311,7 +1311,7 @@
    "scene": "#SI_PA06",
    "speaker": "パティ",
    "jp": "そりゃ何といっても、こってりし\nた油料理で決まりだよー。",
-   "en": "",
+   "en": "Nothing beats rich, greasy fried food! That's the only way to gooo!",
    "layout": [
     [
      1,
@@ -1336,7 +1336,7 @@
    "scene": "#SI_PA06",
    "speaker": "パティ",
    "jp": "そういう少年こそ、どんな料理が\n好きなの？",
-   "en": "",
+   "en": "What about you, Kid? What kind of food do you like?",
    "layout": [
     [
      1,
@@ -1361,7 +1361,7 @@
    "scene": "#SI_PA06",
    "speaker": null,
    "jp": "あっさり系\nこってり系\nピリ辛",
-   "en": "",
+   "en": "Something light\\nSomething rich\\nSomething spicy",
    "layout": [
     [
      2,
@@ -1385,7 +1385,7 @@
    "scene": "#SI_PA06",
    "speaker": "パティ",
    "jp": "へーそうなんだ。いわゆる大人の\n味って奴だね。そういうのちょっと\n物足りないなー。",
-   "en": "",
+   "en": "Huh, really? So you've got what they call grown-up tastes. That wouldn't fill me uuup.",
    "layout": [
     [
      1,
@@ -1410,7 +1410,7 @@
    "scene": "#SI_PA06",
    "speaker": "パティ",
    "jp": "少年もそうなんだ！　なんかうれ\nしいな。",
-   "en": "",
+   "en": "You too, Kid!? That makes me kinda happy!",
    "layout": [
     [
      1,
@@ -1435,7 +1435,7 @@
    "scene": "#SI_PA06",
    "speaker": "パティ",
    "jp": "パティおいしいお店知ってるから\n教えてあげるよ。",
-   "en": "",
+   "en": "Patty knows a really yummy place, so I'll tell you where it is.",
    "layout": [
     [
      1,
@@ -1460,7 +1460,7 @@
    "scene": "#SI_PA06",
    "speaker": "パティ",
    "jp": "ふーん、パティは辛いの苦手だ\nなー。カレーの好みも激甘のお子\n様カレーなんだ。",
-   "en": "",
+   "en": "Hmmm, Patty's no good with spicy stuff. Even my curry has to be the super-sweet kiddie kind.",
    "layout": [
     [
      1,
@@ -1485,7 +1485,7 @@
    "scene": "#SI_PA07",
    "speaker": "パティ",
    "jp": "そうだ、少年聞いたー？　俳優の\nグラーフ・メイスが離婚したんだっ\nてー。",
-   "en": "",
+   "en": "Oh yeah, Kid, did you heeear? That actor, Graf Mace, got divorced!",
    "layout": [
     [
      1,
@@ -1510,7 +1510,7 @@
    "scene": "#SI_PA07",
    "speaker": "レシオン",
    "jp": "ああ、知ってるよ。電撃結婚か\nら、たった半年で破局だってね。",
-   "en": "",
+   "en": "Yeah, I heard. A whirlwind marriage, and it fell apart after just half a year.",
    "layout": [
     [
      1,
@@ -1535,7 +1535,7 @@
    "scene": "#SI_PA07",
    "speaker": "パティ",
    "jp": "やっぱりパティが思ってたとおり\nになったよー。",
-   "en": "",
+   "en": "Patty knew it would turn out like thiiis!",
    "layout": [
     [
      1,
@@ -1560,7 +1560,7 @@
    "scene": "#SI_PA07",
    "speaker": "パティ",
    "jp": "いくら愛し合ってても育った環境\nが違うとうまく行かないんだねー。",
-   "en": "",
+   "en": "However much you love each other, it won't work if you grew up in different worlds, huh?",
    "layout": [
     [
      1,
@@ -1585,7 +1585,7 @@
    "scene": "#SI_PA07",
    "speaker": "パティ",
    "jp": "少年はどう思う？",
-   "en": "",
+   "en": "What do you think, Kid?",
    "layout": [
     [
      1,
@@ -1610,7 +1610,7 @@
    "scene": "#SI_PA07",
    "speaker": null,
    "jp": "育った環境は重要\n育った環境は関係ない",
-   "en": "",
+   "en": "Upbringing matters\\nIt doesn't matter",
    "layout": [
     [
      1,
@@ -1630,7 +1630,7 @@
    "scene": "#SI_PA07",
    "speaker": "パティ",
    "jp": "そうだよねー。",
-   "en": "",
+   "en": "Exaaactly!",
    "layout": [
     [
      1,
@@ -1655,7 +1655,7 @@
    "scene": "#SI_PA07",
    "speaker": "パティ",
    "jp": "やっぱり貴族は貴族同士ベルガー\nドはベルガード同士、セラードはセ\nラード同士がうまくいくんだよ。",
-   "en": "",
+   "en": "Nobles do best with nobles, Belgards with Belgards, and Cerards with Cerards.",
    "layout": [
     [
      1,
@@ -1680,7 +1680,7 @@
    "scene": "#SI_PA07",
    "speaker": "パティ",
    "jp": "だってパティと少年も騎士同士で\n相性カンペキじゃない。",
-   "en": "",
+   "en": "I mean, look at you and Patty, Kid! We're both knights, and we're a perfect match!",
    "layout": [
     [
      1,
@@ -1705,7 +1705,7 @@
    "scene": "#SI_PA07",
    "speaker": "パティ",
    "jp": "そうかなー。やっぱり、生まれが\n違うとフィーリングが根本から合わ\nないってパティは思うけどなー。",
-   "en": "",
+   "en": "You think sooo? Patty thinks people from different worlds just don't click, period.",
    "layout": [
     [
      1,
@@ -1730,7 +1730,7 @@
    "scene": "#SI_PA07",
    "speaker": "パティ",
    "jp": "絶対そうだよ。",
-   "en": "",
+   "en": "I'm sure of it.",
    "layout": [
     [
      1,
@@ -1755,7 +1755,7 @@
    "scene": "#SI_PA08",
    "speaker": "パティ",
    "jp": "ねえ、聞いてよー。みんなで紅茶\n飲むことになってるから、パティも\n付き合うんだけどさ。",
-   "en": "",
+   "en": "Hey, listen to this! Everybody has tea together, so Patty has to join in, right?",
    "layout": [
     [
      1,
@@ -1780,7 +1780,7 @@
    "scene": "#SI_PA08",
    "speaker": "パティ",
    "jp": "お茶とかコーヒーとかって好き\nじゃないからうれしくないんだよ\nね。",
-   "en": "",
+   "en": "But I don't like tea or coffee or any of that, so it's no fun for me.",
    "layout": [
     [
      1,
@@ -1805,7 +1805,7 @@
    "scene": "#SI_PA08",
    "speaker": "レシオン",
    "jp": "へえ、それじゃパティは、どんな\n飲み物が好きなんだ？",
-   "en": "",
+   "en": "Huh. So what do you like to drink, Patty?",
    "layout": [
     [
      1,
@@ -1830,7 +1830,7 @@
    "scene": "#SI_PA08",
    "speaker": "パティ",
    "jp": "何といってもココアよ。これから\nの季節はココアで決まりだよー。",
-   "en": "",
+   "en": "Cocoa, of course! Once it gets cold, it's cocoa all the waaay!",
    "layout": [
     [
      1,
@@ -1855,7 +1855,7 @@
    "scene": "#SI_PA08",
    "speaker": "パティ",
    "jp": "そういう少年は何が一番好きな\nの？",
-   "en": "",
+   "en": "What about you, Kid? What do you like best?",
    "layout": [
     [
      1,
@@ -1880,7 +1880,7 @@
    "scene": "#SI_PA08",
    "speaker": null,
    "jp": "紅茶\nコーヒー\nハーブティー\nココア",
-   "en": "",
+   "en": "Tea\\nCoffee\\nHerbal tea\\nCocoa",
    "layout": [
     [
      4,
@@ -1908,7 +1908,7 @@
    "scene": "#SI_PA08",
    "speaker": "パティ",
    "jp": "へえーやっぱり少年も紅茶好きな\nんだー。パティもミルクティーなら\n嫌いじゃないよ。",
-   "en": "",
+   "en": "Ohhh, so you like tea too, Kid. Well, Patty doesn't mind it if it's milk tea.",
    "layout": [
     [
      1,
@@ -1933,7 +1933,7 @@
    "scene": "#SI_PA08",
    "speaker": "パティ",
    "jp": "そっかー。パティ、コーヒーは\n全然飲めないんだー。",
-   "en": "",
+   "en": "I seee. Patty can't drink coffee at all.",
    "layout": [
     [
      1,
@@ -1958,7 +1958,7 @@
    "scene": "#SI_PA08",
    "speaker": "パティ",
    "jp": "ミルクとお砂糖いっぱい入れた\n『お子様コーヒー』なら平気だけ\nど。",
-   "en": "",
+   "en": "I'm okay with 'kiddie coffee', though, with loads of milk and sugar in it.",
    "layout": [
     [
      1,
@@ -1983,7 +1983,7 @@
    "scene": "#SI_PA08",
    "speaker": "パティ",
    "jp": "え？　ハーブティーってどういう\nの？　なんか、薬草みたいな匂いが\nするんじゃないの？",
-   "en": "",
+   "en": "Huh? What's herbal tea like? Doesn't it smell kinda like medicine?",
    "layout": [
     [
      1,
@@ -2008,7 +2008,7 @@
    "scene": "#SI_PA08",
    "speaker": "パティ",
    "jp": "え、少年もココア好きなんだー。",
-   "en": "",
+   "en": "Ohhh, you like cocoa too, Kid?",
    "layout": [
     [
      1,
@@ -2033,7 +2033,7 @@
    "scene": "#SI_PA08",
    "speaker": "パティ",
    "jp": "ねえねえ、なんとかしてココアを\n手に入れて、二人で飲もうよー。",
-   "en": "",
+   "en": "Hey, hey, let's get hold of some cocoa somehow and drink it together, just the two of uuus!",
    "layout": [
     [
      1,
@@ -2058,7 +2058,7 @@
    "scene": "#SI_PA09",
    "speaker": "レシオン",
    "jp": "よお、パティ。",
-   "en": "",
+   "en": "Hey, Patty.",
    "layout": [
     [
      1,
@@ -2083,7 +2083,7 @@
    "scene": "#SI_PA09",
    "speaker": "パティ",
    "jp": "あ、少年。ちょっといい？",
-   "en": "",
+   "en": "Oh, Kid. Got a minute?",
    "layout": [
     [
      1,
@@ -2108,7 +2108,7 @@
    "scene": "#SI_PA09",
    "speaker": "パティ",
    "jp": "え？　何か話でもあるのか。",
-   "en": "",
+   "en": "Huh? Is there something you want to talk about?",
    "layout": [
     [
      1,
@@ -2133,7 +2133,7 @@
    "scene": "#SI_PA09",
    "speaker": "パティ",
    "jp": "あのさー、セシルからついに聞き\n出しちゃったんだけどさー。",
-   "en": "",
+   "en": "You know, I finally got it out of Cecile...",
    "layout": [
     [
      1,
@@ -2158,7 +2158,7 @@
    "scene": "#SI_PA09",
    "speaker": "パティ",
    "jp": "……少年とセシルって、別に付き\n合ってる訳じゃないんだってー？",
-   "en": "",
+   "en": "...Sooo, you and Cecile aren't actually going out, are you, Kid?",
    "layout": [
     [
      1,
@@ -2183,7 +2183,7 @@
    "scene": "#SI_PA09",
    "speaker": "レシオン",
    "jp": "ああ、そんなことか。そうだよ、\nただの腐れ縁だもの。",
-   "en": "",
+   "en": "Oh, is that all? That's right. We're just stuck with each other, nothing more.",
    "layout": [
     [
      1,
@@ -2208,7 +2208,7 @@
    "scene": "#SI_PA09",
    "speaker": "パティ",
    "jp": "お兄様にも、そのこと聞き出そう\nとしてたんだけど、",
-   "en": "",
+   "en": "I was trying to get it out of my brother too,",
    "layout": [
     [
      1,
@@ -2233,7 +2233,7 @@
    "scene": "#SI_PA09",
    "speaker": "パティ",
    "jp": "『そんなことは知らん』ってずっ\nと教えてくれなかったんだ。",
-   "en": "",
+   "en": "but he'd only ever say, 'I know nothing of such matters.' He never told me!",
    "layout": [
     [
      1,
@@ -2258,7 +2258,7 @@
    "scene": "#SI_PA09",
    "speaker": "レシオン",
    "jp": "ああ、団長は本当に知らなかった\nと思うよ。興味無さそうだもんな。",
-   "en": "",
+   "en": "Yeah, I think the Commander really didn't know. He doesn't seem interested in that stuff.",
    "layout": [
     [
      1,
@@ -2283,7 +2283,7 @@
    "scene": "#SI_PA09",
    "speaker": "パティ",
    "jp": "それじゃさ、今後お付き合いする\n予定とか、どっちかが告白する予定\nとかは無いの？",
-   "en": "",
+   "en": "So, um, any plans to go out later on? Or for one of you to confess to the other?",
    "layout": [
     [
      1,
@@ -2308,7 +2308,7 @@
    "scene": "#SI_PA09",
    "speaker": "レシオン",
    "jp": "…ん。今まで無かったんだから、\n無いような気がするけど……",
-   "en": "",
+   "en": "...Hmm. It hasn't happened so far, so I doubt it ever will, but...",
    "layout": [
     [
      1,
@@ -2333,7 +2333,7 @@
    "scene": "#SI_PA09",
    "speaker": "パティ",
    "jp": "あ、そっか。良かった。",
-   "en": "",
+   "en": "Oh, okay. That's good.",
    "layout": [
     [
      1,
@@ -2358,7 +2358,7 @@
    "scene": "#SI_PA09",
    "speaker": "レシオン",
    "jp": "良かったって、何で……？",
-   "en": "",
+   "en": "Good? Why is that good...?",
    "layout": [
     [
      1,
@@ -2383,7 +2383,7 @@
    "scene": "#SI_PA09",
    "speaker": "パティ",
    "jp": "だってさ、この船の中で恋人同士\nがいるなんてパティが寂しすぎるも\nん。",
-   "en": "",
+   "en": "I mean, if there was a couple on this ship, Patty would be way too lonely!",
    "layout": [
     [
      1,
@@ -2408,7 +2408,7 @@
    "scene": "#SI_PA09",
    "speaker": "パティ",
    "jp": "そうでしょ。パティ、彼氏いない\nんだから。",
-   "en": "",
+   "en": "Right? 'Cause Patty doesn't have a boyfriend.",
    "layout": [
     [
      1,
@@ -2433,7 +2433,7 @@
    "scene": "#SI_PA09",
    "speaker": "レシオン",
    "jp": "ああーなるほどねー。だったら\n彼氏作ればいいんだよ。",
-   "en": "",
+   "en": "Ahhh, I get it. Then why not just find yourself a boyfriend?",
    "layout": [
     [
      1,
@@ -2458,7 +2458,7 @@
    "scene": "#SI_PA09",
    "speaker": "レシオン",
    "jp": "パティなら団長みたいな人がいい\nなんてぜいたく言うのやめれば、す\nぐに恋人の二人や三人出来るよ。",
-   "en": "",
+   "en": "If you'd quit being picky and holding out for a man like the Commander, Patty,[p]you'd have two or three boyfriends in no time.",
    "layout": [
     [
      1,
@@ -2483,7 +2483,7 @@
    "scene": "#SI_PA09",
    "speaker": "パティ",
    "jp": "中々むずかしいんだよねー、それ\nが。",
-   "en": "",
+   "en": "Yeah, well, that's the hard paaart.",
    "layout": [
     [
      1,
@@ -2508,7 +2508,7 @@
    "scene": "#SI_PA10",
    "speaker": "レシオン",
    "jp": "よお、パティ。珍しいな。星空で\nも眺めてるのか。",
-   "en": "",
+   "en": "Hey, Patty. This is a rare sight. Are you gazing at the stars?",
    "layout": [
     [
      1,
@@ -2533,7 +2533,7 @@
    "scene": "#SI_PA10",
    "speaker": "パティ",
    "jp": "あ、少年。アハハ……別に違う\nよ。パティに、そんな上品な趣味\n無いよー。",
-   "en": "",
+   "en": "Oh, Kid. Ahaha... no, not really. Patty's not into anything that claaassy.",
    "layout": [
     [
      1,
@@ -2558,7 +2558,7 @@
    "scene": "#SI_PA10",
    "speaker": "レシオン",
    "jp": "団長がいなくて寂しいんじゃない\nか。",
-   "en": "",
+   "en": "You miss the Commander, don't you?",
    "layout": [
     [
      1,
@@ -2583,7 +2583,7 @@
    "scene": "#SI_PA10",
    "speaker": "パティ",
    "jp": "ううん。そんなんじゃないよ。\n確かに、パティにとってお兄様っ\nて太陽みたいな人だけどね……",
-   "en": "",
+   "en": "Nuh-uh, it's not that. Sure, to Patty, my brother's like the sun, but...",
    "layout": [
     [
      1,
@@ -2608,7 +2608,7 @@
    "scene": "#SI_PA10",
    "speaker": "レシオン",
    "jp": "理想の男性像って、やっぱり団長\nみたいな人なのかな。",
-   "en": "",
+   "en": "So is your ideal man someone like the Commander, after all?",
    "layout": [
     [
      1,
@@ -2633,7 +2633,7 @@
    "scene": "#SI_PA10",
    "speaker": "パティ",
    "jp": "うん、そう。だって、今までに\n好きになった人って、みんなお兄\n様に似てる所あるもん。",
-   "en": "",
+   "en": "Yep! I mean, everybody I've ever liked has been like my brother in some way.",
    "layout": [
     [
      1,
@@ -2658,7 +2658,7 @@
    "scene": "#SI_PA10",
    "speaker": "レシオン",
    "jp": "その人たちって大変だなー。比較\nの対象が、よりによって団長か。そ\nりゃ勝ち目はないよ。",
-   "en": "",
+   "en": "Those poor guys. Compared to the Commander, of all people? They'd never stand a chance.",
    "layout": [
     [
      1,
@@ -2683,7 +2683,7 @@
    "scene": "#SI_PA10",
    "speaker": "パティ",
    "jp": "少年もそう思うよね！　お兄様よ\nり素敵な人なんている訳ないよね。",
-   "en": "",
+   "en": "You think so too, Kid! There can't be anybody more wonderful than my brother, right?",
    "layout": [
     [
      1,
@@ -2708,7 +2708,7 @@
    "scene": "#SI_PA10",
    "speaker": "レシオン",
    "jp": "あ、でもさー。",
-   "en": "",
+   "en": "Oh, but you know...",
    "layout": [
     [
      1,
@@ -2733,7 +2733,7 @@
    "scene": "#SI_PA10",
    "speaker": "レシオン",
    "jp": "いずれはパティもお嫁に行かな\nきゃいけないんだから、団長離れ\nしなきゃいけないんじゃないか。",
-   "en": "",
+   "en": "You'll have to marry someday too, Patty. Shouldn't you let go of the Commander?",
    "layout": [
     [
      1,
@@ -2758,7 +2758,7 @@
    "scene": "#SI_PA10",
    "speaker": "レシオン",
    "jp": "団長と結婚するわけにいかないも\nんな。",
-   "en": "",
+   "en": "It's not like you can marry the Commander.",
    "layout": [
     [
      1,
@@ -2783,7 +2783,7 @@
    "scene": "#SI_PA10",
    "speaker": "パティ",
    "jp": "あ、そういえばパティ、子供のこ\nろ、本気でお兄様と結婚したいって\n思ってた。",
-   "en": "",
+   "en": "Oh, that reminds me. When Patty was little, I seriously wanted to marry my brother.",
    "layout": [
     [
      1,
@@ -2808,7 +2808,7 @@
    "scene": "#SI_PA10",
    "speaker": "レシオン",
    "jp": "しかもさ。考えたくも無いだろう\nけど、団長だっていずれは身を固め\nるときが来るだろ。",
-   "en": "",
+   "en": "And you won't want to think about it, but someday the Commander will settle down too.",
    "layout": [
     [
      1,
@@ -2833,7 +2833,7 @@
    "scene": "#SI_PA10",
    "speaker": "レシオン",
    "jp": "あれだけいい男なら、女性はほっ\nとくはずないもんな。",
-   "en": "",
+   "en": "A man like that? Women are never going to leave him alone.",
    "layout": [
     [
      1,
@@ -2858,7 +2858,7 @@
    "scene": "#SI_PA10",
    "speaker": "パティ",
    "jp": "それ考えたくないよー。",
-   "en": "",
+   "en": "I don't wanna think about thaaat!",
    "layout": [
     [
      1,
@@ -2883,7 +2883,7 @@
    "scene": "#SI_PA10",
    "speaker": "パティ",
    "jp": "パティさ、お兄様が結婚すること\nになったら相手の女、毒殺してやろ\nうと思ってるんだ。",
-   "en": "",
+   "en": "You know, if my brother ever gets married, Patty's gonna poison the woman.",
    "layout": [
     [
      1,
@@ -2908,7 +2908,7 @@
    "scene": "#SI_PA10",
    "speaker": "レシオン",
    "jp": "おいおい……それって、あんまり\n冗談に聞こえないんだけど。",
-   "en": "",
+   "en": "Hey, hey... That doesn't sound much like a joke.",
    "layout": [
     [
      1,
@@ -2933,7 +2933,7 @@
    "scene": "#SI_PA10",
    "speaker": "パティ",
    "jp": "だからね、パティがお兄様と全然\n違う男の人を、好きになればいいの\nかもね。",
-   "en": "",
+   "en": "So maybe Patty should just fall for a guy who's totally different from my brother.",
    "layout": [
     [
      1,
@@ -2958,7 +2958,7 @@
    "scene": "#SI_PA10",
    "speaker": "レシオン",
    "jp": "そうだよな。そうすれば、団長の\n結婚相手も殺されずにすむもんな。",
-   "en": "",
+   "en": "Good idea. Then the Commander's bride gets to live, too.",
    "layout": [
     [
      1,
@@ -2983,7 +2983,7 @@
    "scene": "#SI_PA10",
    "speaker": "パティ",
    "jp": "あ、そうだ少年。お兄様と全然似\nてない人を好きになる練習台になっ\nてよ。",
-   "en": "",
+   "en": "Oh, I know, Kid! Let me practice on you! Practice liking somebody who's nothing like my brother!",
    "layout": [
     [
      1,
@@ -3008,7 +3008,7 @@
    "scene": "#SI_PA10",
    "speaker": "パティ",
    "jp": "少年なら適任だもん。",
-   "en": "",
+   "en": "You're perfect for the job, Kid!",
    "layout": [
     [
      1,
@@ -3033,7 +3033,7 @@
    "scene": "#SI_PA10",
    "speaker": "レシオン",
    "jp": "なんだよ、それ。団長と違って、\nまるで冴えなくてかっこ悪いって\n意味にとれるんだけど……",
-   "en": "",
+   "en": "What's that supposed to mean? It sounds like I'm dull and uncool, unlike the Commander...",
    "layout": [
     [
      1,
@@ -3058,7 +3058,7 @@
    "scene": "#SI_PA10",
    "speaker": "レシオン",
    "jp": "何だか、すごーくひっかかるな。",
-   "en": "",
+   "en": "Something about that reeeally bugs me.",
    "layout": [
     [
      1,
@@ -3083,7 +3083,7 @@
    "scene": "#SI_PA10",
    "speaker": "パティ",
    "jp": "アハハハ。少年ヒクツだよー。",
-   "en": "",
+   "en": "Ahahaha! You're sooo down on yourself, Kid!",
    "layout": [
     [
      1,
@@ -3108,7 +3108,7 @@
    "scene": "#SI_PA10",
    "speaker": "レシオン",
    "jp": "まあどうせ、俺はパティのお兄様\nにはなれないさ。",
-   "en": "",
+   "en": "Well, sorry I can't be your brother, Patty.",
    "layout": [
     [
      1,
@@ -3133,7 +3133,7 @@
    "scene": "#SI_PA10",
    "speaker": "パティ",
    "jp": "ウフフ。でもさ、少年のおかげで\n少し元気になったよ。本当は、少し\nさびしかったんだ。",
-   "en": "",
+   "en": "Heehee. But you cheered me up a bit, Kid. To tell the truth, I was a little lonely.",
    "layout": [
     [
      1,
@@ -3158,7 +3158,7 @@
    "scene": "#SI_PA11",
    "speaker": "レシオン",
    "jp": "よお、アリシア。調べ物してるの\nか。",
-   "en": "",
+   "en": "Hey, Alicia. Looking something up?",
    "layout": [
     [
      1,
@@ -3183,7 +3183,7 @@
    "scene": "#SI_PA11",
    "speaker": "アリシア",
    "jp": "調べ物って言うより娯楽ね。ここ\nにいると本当に飽きないわ。",
-   "en": "",
+   "en": "I'd call it entertainment rather than research. One never gets bored in here.",
    "layout": [
     [
      1,
@@ -3208,7 +3208,7 @@
    "scene": "#SI_PA11",
    "speaker": "レシオン",
    "jp": "いつも一人でいるんだな。",
-   "en": "",
+   "en": "You're always by yourself, aren't you?",
    "layout": [
     [
      1,
@@ -3233,7 +3233,7 @@
    "scene": "#SI_PA11",
    "speaker": "アリシア",
    "jp": "そうね……。まあ、孤独なことは\n嫌いじゃないから、平気よ。",
-   "en": "",
+   "en": "I suppose so... Well, I don't dislike solitude, so I'm fine.",
    "layout": [
     [
      1,
@@ -3258,7 +3258,7 @@
    "scene": "#SI_PA11",
    "speaker": "レシオン",
    "jp": "パティなんかは君に対して、なん\nとなく敬遠してるしね。",
-   "en": "",
+   "en": "And Patty, for one, sort of keeps her distance from you.",
    "layout": [
     [
      1,
@@ -3283,7 +3283,7 @@
    "scene": "#SI_PA11",
    "speaker": "アリシア",
    "jp": "残念ね。私の片思いで終わりそ\nう。",
-   "en": "",
+   "en": "A pity. It seems my love will go unrequited.",
    "layout": [
     [
      1,
@@ -3308,7 +3308,7 @@
    "scene": "#SI_PA11",
    "speaker": "レシオン",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "layout": [
     [
      1,
@@ -3333,7 +3333,7 @@
    "scene": "#SI_PA11",
    "speaker": "アリシア",
    "jp": "私ね、この船の女の人で彼女が\n一番好きなのよ。知らなかったで\nしょ？",
-   "en": "",
+   "en": "Of all the women on this ship, I like her best. You didn't know that, did you?",
    "layout": [
     [
      1,
@@ -3358,7 +3358,7 @@
    "scene": "#SI_PA11",
    "speaker": "レシオン",
    "jp": "へえーそうなんだ。パティって、\nむしろアリシアなんかには苦手な\nタイプかと思った。",
-   "en": "",
+   "en": "Huh, really? I'd have thought Patty was the type you couldn't stand, Alicia.",
    "layout": [
     [
      1,
@@ -3383,7 +3383,7 @@
    "scene": "#SI_PA11",
    "speaker": "アリシア",
    "jp": "そんなこと無いわよ。だって凄く\nかわいいじゃない。頭なでなでした\nくなるって思わない？",
-   "en": "",
+   "en": "Not at all. She's terribly cute, after all. Don't you ever want to pat her on the head?",
    "layout": [
     [
      1,
@@ -3408,7 +3408,7 @@
    "scene": "#SI_PA11",
    "speaker": "アリシア",
    "jp": "気持ち悪がられるだろうから、\nやらないけど。",
-   "en": "",
+   "en": "I won't, of course. She'd only find it creepy.",
    "layout": [
     [
      1,
@@ -3433,7 +3433,7 @@
    "scene": "#SI_PA11",
    "speaker": "レシオン",
    "jp": "へえーそういうものかー。それ、\nパティに伝えとこうか？",
-   "en": "",
+   "en": "Huh, so that's how it is. Should I pass that on to Patty?",
    "layout": [
     [
      1,
@@ -3458,7 +3458,7 @@
    "scene": "#SI_PA11",
    "speaker": "アリシア",
    "jp": "や、止めてよ。恥ずかしいじゃな\nい。でも、なんにしてもあの子かわ\nいいわよ。",
-   "en": "",
+   "en": "D-don't you dare! It's embarrassing. Still, whatever you say, that girl is cute.",
    "layout": [
     [
      1,
@@ -3483,7 +3483,7 @@
    "scene": "#SI_PA11",
    "speaker": "アリシア",
    "jp": "男の人にはもてるんでしょうね。",
-   "en": "",
+   "en": "I imagine she's popular with men.",
    "layout": [
     [
      1,
@@ -3508,7 +3508,7 @@
    "scene": "#SI_PA11",
    "speaker": "レシオン",
    "jp": "そうだな……もてるのかもな。",
-   "en": "",
+   "en": "Yeah... she might be, at that.",
    "layout": [
     [
      1,
@@ -3533,7 +3533,7 @@
    "scene": "#SI_PA11",
    "speaker": "アリシア",
    "jp": "でも、彼女の恋人って大変よね。\n比較の対象が、あの騎士団長さんだ\nものね。",
-   "en": "",
+   "en": "I pity whoever dates her. He'd have to measure up to Knight Commander-san.",
    "layout": [
     [
      1,
@@ -3558,7 +3558,7 @@
    "scene": "#SI_PA11",
    "speaker": "レシオン",
    "jp": "たまったもんじゃないよな。団長\nがいい男の基準なんだから。",
-   "en": "",
+   "en": "It'd be unbearable. When the Commander's your standard for a good man...",
    "layout": [
     [
      1,
@@ -3583,7 +3583,7 @@
    "scene": "#SI_PA11",
    "speaker": "アリシア",
    "jp": "ま、頑張ってね。応援してるわ。",
-   "en": "",
+   "en": "Well, do your best. I'll be rooting for you.",
    "layout": [
     [
      1,
@@ -3608,7 +3608,7 @@
    "scene": "#SI_PA11",
    "speaker": "レシオン",
    "jp": "え、俺？",
-   "en": "",
+   "en": "Huh? Me?",
    "layout": [
     [
      1,
@@ -3633,7 +3633,7 @@
    "scene": "#SI_PA11",
    "speaker": "アリシア",
    "jp": "違うの？　彼女、あなたにかなり\n惚れきってるわよ。",
-   "en": "",
+   "en": "Am I wrong? She's quite head over heels for you, you know.",
    "layout": [
     [
      1,
@@ -3658,7 +3658,7 @@
    "scene": "#SI_PA11",
    "speaker": "レシオン",
    "jp": "な、何を根拠にそんなこと……",
-   "en": "",
+   "en": "Wh-what makes you say that...?",
    "layout": [
     [
      1,
@@ -3683,7 +3683,7 @@
    "scene": "#SI_PA11",
    "speaker": "アリシア",
    "jp": "根拠も何も……そんなの誰でも分\nかるでしょ。",
-   "en": "",
+   "en": "What makes me say it...? Anyone can see that much.",
    "layout": [
     [
      1,
@@ -3708,7 +3708,7 @@
    "scene": "#SI_PA11",
    "speaker": "アリシア",
    "jp": "だって、彼女、お兄さんを見るの\nと同じ目で、あなたを見てるもの。",
-   "en": "",
+   "en": "She looks at you exactly the way she looks at her brother.",
    "layout": [
     [
      1,
@@ -3733,7 +3733,7 @@
    "scene": "#SI_PA11",
    "speaker": "レシオン",
    "jp": "そ、そういうものなのかなー？",
-   "en": "",
+   "en": "I-is that how it works...?",
    "layout": [
     [
      1,
@@ -3758,7 +3758,7 @@
    "scene": "#SI_PA11",
    "speaker": "パティ",
    "jp": "あ、やっぱりここにいたんだー。\nしょうねーん！　今みんなでお茶\n飲んでるから、少年も……",
-   "en": "",
+   "en": "Oh, I knew you'd be heeere! Kiiid! We're all having tea now, so come and...",
    "layout": [
     [
      1,
@@ -3783,7 +3783,7 @@
    "scene": "#SI_PA11",
    "speaker": "レシオン",
    "jp": "ああ、パティ。食堂だろ？　すぐ\n行くよ。",
-   "en": "",
+   "en": "Oh, Patty. In the mess hall, right? I'll be right there.",
    "layout": [
     [
      1,
@@ -3808,7 +3808,7 @@
    "scene": "#SI_PA11",
    "speaker": "パティ",
    "jp": "あ……別にいいよ、無理して来な\nくても。お邪魔しちゃったね。",
-   "en": "",
+   "en": "Oh... it's fine, you don't have to force yourself. Sorry I interrupted.",
    "layout": [
     [
      1,
@@ -3833,7 +3833,7 @@
    "scene": "#SI_PA11",
    "speaker": "アリシア",
    "jp": "ごめんなさい……彼女に誤解され\nちゃったわね。",
-   "en": "",
+   "en": "I'm sorry... I think she got the wrong idea.",
    "layout": [
     [
      1,
@@ -3858,7 +3858,7 @@
    "scene": "#SI_PA11",
    "speaker": "レシオン",
    "jp": "いや別に……",
-   "en": "",
+   "en": "No, it's nothing...",
    "layout": [
     [
      1,
@@ -3883,7 +3883,7 @@
    "scene": "#SI_PA12",
    "speaker": "パティ",
    "jp": "少年！　……いるかな。",
-   "en": "",
+   "en": "Kid! ...Are you there?",
    "layout": [
     [
      1,
@@ -3908,7 +3908,7 @@
    "scene": "#SI_PA12",
    "speaker": "レシオン",
    "jp": "おお、パティか。開けていいぞ。",
-   "en": "",
+   "en": "Oh, is that you, Patty? Come on in.",
    "layout": [
     [
      1,
@@ -3933,7 +3933,7 @@
    "scene": "#SI_PA12",
    "speaker": "レシオン",
    "jp": "どうしたんだよ。にやにやして…",
-   "en": "",
+   "en": "What's up? You're grinning all over...",
    "layout": [
     [
      1,
@@ -3958,7 +3958,7 @@
    "scene": "#SI_PA12",
    "speaker": "パティ",
    "jp": "あ…そうかな。にやけてるかな。\nそんなことないよー。",
-   "en": "",
+   "en": "Oh... am I? Am I grinning? No, I'm nooot!",
    "layout": [
     [
      1,
@@ -3983,7 +3983,7 @@
    "scene": "#SI_PA12",
    "speaker": "レシオン",
    "jp": "そんなことあるって。何の企みだ\nよ。",
-   "en": "",
+   "en": "Yes, you are. What are you plotting?",
    "layout": [
     [
      1,
@@ -4008,7 +4008,7 @@
    "scene": "#SI_PA12",
    "speaker": "パティ",
    "jp": "実はさ、こんなもの作ってきたん\nだ。",
-   "en": "",
+   "en": "Actually, look what I made!",
    "layout": [
     [
      1,
@@ -4033,7 +4033,7 @@
    "scene": "#SI_PA12",
    "speaker": "レシオン",
    "jp": "お！　この匂いって……",
-   "en": "",
+   "en": "Oh! That smell...",
    "layout": [
     [
      1,
@@ -4058,7 +4058,7 @@
    "scene": "#SI_PA12",
    "speaker": "パティ",
    "jp": "そうだよ。クッキー焼いたんだ。",
-   "en": "",
+   "en": "That's right! I baked cookies!",
    "layout": [
     [
      1,
@@ -4083,7 +4083,7 @@
    "scene": "#SI_PA12",
    "speaker": "パティ",
    "jp": "パティ、料理は全然作れないけど\nお菓子は得意なんだ。少年の分も\n取っておいたんだよ。",
-   "en": "",
+   "en": "Patty can't cook at all, but she's great at making sweets! I saved you some too, Kid.",
    "layout": [
     [
      1,
@@ -4108,7 +4108,7 @@
    "scene": "#SI_PA12",
    "speaker": "レシオン",
    "jp": "ありがとう、パティ。丁度口寂し\nいって思ってたとこなんだ。",
-   "en": "",
+   "en": "Thanks, Patty. I was just in the mood for a little something.",
    "layout": [
     [
      1,
@@ -4133,7 +4133,7 @@
    "scene": "#SI_PA12",
    "speaker": "パティ",
    "jp": "遠慮なく食べてよ。幾らでもある\nからさ。",
-   "en": "",
+   "en": "Go on, dig in! There's plenty more.",
    "layout": [
     [
      1,
@@ -4158,7 +4158,7 @@
    "scene": "#SI_PA12",
    "speaker": "レシオン",
    "jp": "じゃ、遠慮なく…モグモグモグ…",
-   "en": "",
+   "en": "Then I won't hold back... Munch, munch, munch...",
    "layout": [
     [
      1,
@@ -4183,7 +4183,7 @@
    "scene": "#SI_PA12",
    "speaker": "レシオン",
    "jp": "……あ、何だ！　ちゃんと美味\nしいじゃないか、これ。良かった\n良かった。",
-   "en": "",
+   "en": "...Oh, hey! These are actually good! Phew, that's a relief.",
    "layout": [
     [
      1,
@@ -4208,7 +4208,7 @@
    "scene": "#SI_PA12",
    "speaker": "パティ",
    "jp": "ああーっ！　ひょっとして、まず\nいんじゃないかって、恐怖におのの\nきながら食べてたでしょー！？",
-   "en": "",
+   "en": "Aaah! You thought they'd be awful! You were trembling with fear as you ate, weren't youuu!?",
    "layout": [
     [
      1,
@@ -4233,7 +4233,7 @@
    "scene": "#SI_PA12",
    "speaker": "レシオン",
    "jp": "そ……そんなことないって！　初\nめからおいしいだろうって期待に胸\nをふくらませて食べたって！",
-   "en": "",
+   "en": "N... no, I wasn't! I bit into them with my heart full of hope, sure they'd be good!",
    "layout": [
     [
      1,
@@ -4258,7 +4258,7 @@
    "scene": "#SI_PA12",
    "speaker": "パティ",
    "jp": "もう遅いよー、少年語るに落ち\nちゃってるよー！　クツジョクだ\nよ、それー！",
-   "en": "",
+   "en": "Too laaate! You just gave yourself away, Kid! This is so humiliating!",
    "layout": [
     [
      1,
@@ -4283,7 +4283,7 @@
    "scene": "#SI_PA12",
    "speaker": "レシオン",
    "jp": "分かった、ごめん白状する……。\nまずかったら困るなって思ったこと\nは確かで……",
-   "en": "",
+   "en": "Okay, I'm sorry, I confess... It did cross my mind that I'd be in trouble if they were bad...",
    "layout": [
     [
      1,
@@ -4308,7 +4308,7 @@
    "scene": "#SI_PA12",
    "speaker": "パティ",
    "jp": "でも、おいしかったんだよね。",
-   "en": "",
+   "en": "But they were good, right?",
    "layout": [
     [
      1,
@@ -4333,7 +4333,7 @@
    "scene": "#SI_PA12",
    "speaker": "レシオン",
    "jp": "うん。",
-   "en": "",
+   "en": "Yeah.",
    "layout": [
     [
      1,
@@ -4358,7 +4358,7 @@
    "scene": "#SI_PA12",
    "speaker": "パティ",
    "jp": "じゃあ許す。作ったかいがあった\nよ。",
-   "en": "",
+   "en": "Then I forgive you. It was worth making them.",
    "layout": [
     [
      1,
@@ -4383,7 +4383,7 @@
    "scene": "#SI_PA13",
    "speaker": "パティ",
    "jp": "あ、少年。一人で何たそがれてる\nの？",
-   "en": "",
+   "en": "Oh, Kid. What are you moping about all by yourself?",
    "layout": [
     [
      1,
@@ -4408,7 +4408,7 @@
    "scene": "#SI_PA13",
    "speaker": "レシオン",
    "jp": "よお、パティか。なんか体がだる\nくてさ、疲れが取れないんだ。",
-   "en": "",
+   "en": "Hey, Patty. My body feels like lead, and I just can't shake it off.",
    "layout": [
     [
      1,
@@ -4433,7 +4433,7 @@
    "scene": "#SI_PA13",
    "speaker": "パティ",
    "jp": "分かるよ分かる。隊長さんには、\n気苦労が多いもんね。",
-   "en": "",
+   "en": "I know, I know. It's a lot of worry, being the Captain.",
    "layout": [
     [
      1,
@@ -4458,7 +4458,7 @@
    "scene": "#SI_PA13",
    "speaker": "レシオン",
    "jp": "こんな時団長がいてくれればって\n思うよ。俺は、命令を聞いてるだけ\nでいいんだから。",
-   "en": "",
+   "en": "Times like this, I wish the Commander were here. Then all I'd have to do is follow orders.",
    "layout": [
     [
      1,
@@ -4483,7 +4483,7 @@
    "scene": "#SI_PA13",
    "speaker": "パティ",
    "jp": "しっかりしなよ。お兄様も認める\n将来有望な少年なんだから。",
-   "en": "",
+   "en": "Pull yourself together! Even my brother says you're a kid with a bright future!",
    "layout": [
     [
      1,
@@ -4508,7 +4508,7 @@
    "scene": "#SI_PA13",
    "speaker": "レシオン",
    "jp": "……そのことなんだけど、本当に\n団長って俺のこと買ってくれてたの\nかな。",
-   "en": "",
+   "en": "...About that. Did the Commander really think that much of me?",
    "layout": [
     [
      1,
@@ -4533,7 +4533,7 @@
    "scene": "#SI_PA13",
    "speaker": "パティ",
    "jp": "そうみたいだよ。だって、いつも\n本当の弟のことのように話してくれ\nてたもん。",
-   "en": "",
+   "en": "Looks like it! I mean, he always talked about you like you were his real little brother.",
    "layout": [
     [
      1,
@@ -4558,7 +4558,7 @@
    "scene": "#SI_PA13",
    "speaker": "レシオン",
    "jp": "うーん。しかし団長の域に達する\nには、俺は程遠いよな。",
-   "en": "",
+   "en": "Hmm. But I'm still a long way from the Commander's level.",
    "layout": [
     [
      1,
@@ -4583,7 +4583,7 @@
    "scene": "#SI_PA13",
    "speaker": "パティ",
    "jp": "そりゃそうだよ。",
-   "en": "",
+   "en": "Well, duh!",
    "layout": [
     [
      1,
@@ -4608,7 +4608,7 @@
    "scene": "#SI_PA13",
    "speaker": "パティ",
    "jp": "だってお兄様は、ちょーぜつに\n素晴らしい人なんだから、",
-   "en": "",
+   "en": "I mean, my brother's a super-duper amazing person,",
    "layout": [
     [
      1,
@@ -4633,7 +4633,7 @@
    "scene": "#SI_PA13",
    "speaker": "パティ",
    "jp": "少年が遠ーく足元にも及ばなく\nたって、全然気にすること無いよ。",
-   "en": "",
+   "en": "so don't feel bad, Kid! You're nowhere near his level, not by a looong shot!",
    "layout": [
     [
      1,
@@ -4658,7 +4658,7 @@
    "scene": "#SI_PA13",
    "speaker": "レシオン",
    "jp": "お前なー、それまるではげましに\nなってないぞ？",
-   "en": "",
+   "en": "Hey, you... That's not cheering me up at all, you know?",
    "layout": [
     [
      1,
@@ -4683,7 +4683,7 @@
    "scene": "#SI_PA13",
    "speaker": "パティ",
    "jp": "そんなことないよ。",
-   "en": "",
+   "en": "Sure it is!",
    "layout": [
     [
      1,
@@ -4708,7 +4708,7 @@
    "scene": "#SI_PA13",
    "speaker": "パティ",
    "jp": "そりゃ、少年はすこし頼りなくっ\nてぇ、お兄様みたいに背も高くない\nしー、美形でもないけど、",
-   "en": "",
+   "en": "Okay, Kid, you're a teeeny bit unreliable, not tall like my brother, and no beauty either,",
    "layout": [
     [
      1,
@@ -4733,7 +4733,7 @@
    "scene": "#SI_PA13",
    "speaker": "パティ",
    "jp": "少しはいいところだって、きっと\nあるよー。",
-   "en": "",
+   "en": "but I'm sure you've got some good points somewheeere!",
    "layout": [
     [
      1,
@@ -4758,7 +4758,7 @@
    "scene": "#SI_PA13",
    "speaker": "レシオン",
    "jp": "わ……分かったよ。その言葉聞い\nて、俺希望が湧いてきた。明日から\n強く生きられるよ。",
-   "en": "",
+   "en": "O... okay, I get it. You've filled me with hope. Now I can face tomorrow.",
    "layout": [
     [
      1,
@@ -4783,7 +4783,7 @@
    "scene": "#SI_PA13",
    "speaker": "パティ",
    "jp": "アハハハ、少年ってからかうと、\n面白いから好きー。",
-   "en": "",
+   "en": "Ahahaha! You're so funny when I tease you, Kid. That's why I like youuu!",
    "layout": [
     [
      1,
@@ -4808,7 +4808,7 @@
    "scene": "#SI_PA13",
    "speaker": "レシオン",
    "jp": "うーん……",
-   "en": "",
+   "en": "Hmm...",
    "layout": [
     [
      1,
@@ -4833,7 +4833,7 @@
    "scene": "#SI_PA14",
    "speaker": "パティ",
    "jp": "あ、少年。どうしたの一人で。",
-   "en": "",
+   "en": "Oh, Kid. What are you doing all alone?",
    "layout": [
     [
      1,
@@ -4858,7 +4858,7 @@
    "scene": "#SI_PA14",
    "speaker": "レシオン",
    "jp": "おおパティか。別にどうしたわけ\nでもないけど。",
-   "en": "",
+   "en": "Oh, Patty. Nothing in particular.",
    "layout": [
     [
      1,
@@ -4883,7 +4883,7 @@
    "scene": "#SI_PA14",
    "speaker": "パティ",
    "jp": "ひょっとしたら少年さ、人生の袋\n小路に迷い込んで人間不信に陥って\nない？",
-   "en": "",
+   "en": "Kid, have you maybe wandered into one of life's blind alleys and lost your faith in humanity?",
    "layout": [
     [
      1,
@@ -4908,7 +4908,7 @@
    "scene": "#SI_PA14",
    "speaker": "レシオン",
    "jp": "な……なんだよ、そのお前らしく\nない文学的表現は。",
-   "en": "",
+   "en": "Wh... what's with the literary talk? That's not like you.",
    "layout": [
     [
      1,
@@ -4933,7 +4933,7 @@
    "scene": "#SI_PA14",
    "speaker": "パティ",
    "jp": "だってアリシアのことで……",
-   "en": "",
+   "en": "Well, because of Alicia...",
    "layout": [
     [
      1,
@@ -4958,7 +4958,7 @@
    "scene": "#SI_PA14",
    "speaker": "レシオン",
    "jp": "ああ、彼女は俺たちとは生きる世\n界が違うんだ……それは分かってた\nよ。",
-   "en": "",
+   "en": "Oh. She lives in a different world from us... I knew that all along.",
    "layout": [
     [
      1,
@@ -4983,7 +4983,7 @@
    "scene": "#SI_PA14",
    "speaker": "パティ",
    "jp": "少年、あいつのこと好きなんじゃ\nなかったの？　だから、傷ついてな\nいかなって思って……",
-   "en": "",
+   "en": "Didn't you like that girl, Kid? So I thought you might be hurt...",
    "layout": [
     [
      1,
@@ -5008,7 +5008,7 @@
    "scene": "#SI_PA14",
    "speaker": "レシオン",
    "jp": "お前、前にもそんなこと言ってな\nかったか？　平気だよ。",
-   "en": "",
+   "en": "Didn't you say something like that before, too? I'm fine.",
    "layout": [
     [
      1,
@@ -5033,7 +5033,7 @@
    "scene": "#SI_PA14",
    "speaker": "パティ",
    "jp": "もし、あいつも少年のこと好きな\nんだったら、そんなに簡単に船を出\nられるわけ無いよ。",
-   "en": "",
+   "en": "If she liked you too, Kid, there's no way she could've left the ship that easily.",
    "layout": [
     [
      1,
@@ -5058,7 +5058,7 @@
    "scene": "#SI_PA14",
    "speaker": "パティ",
    "jp": "結局、少年が思ってるような人\nじゃなかったんだから、早く忘れ\nたほうがいいよ。",
-   "en": "",
+   "en": "She wasn't who you thought she was, Kid. You'd better hurry up and forget her.",
    "layout": [
     [
      1,
@@ -5083,7 +5083,7 @@
    "scene": "#SI_PA14",
    "speaker": "レシオン",
    "jp": "おい、他人のことあんまり悪く\n言ったりしないほうがいいよ。",
-   "en": "",
+   "en": "Hey, you shouldn't talk so badly about other people.",
    "layout": [
     [
      1,
@@ -5108,7 +5108,7 @@
    "scene": "#SI_PA14",
    "speaker": "レシオン",
    "jp": "あいつにはあいつの事情があるっ\nてだけだよ。",
-   "en": "",
+   "en": "She's got her own reasons, that's all.",
    "layout": [
     [
      1,
@@ -5133,7 +5133,7 @@
    "scene": "#SI_PA14",
    "speaker": "パティ",
    "jp": "……何で、あいつの肩持つの？\n少年はパティたちの隊長なんだ\nよ！？",
-   "en": "",
+   "en": "...Why are you taking her side? You're Patty's captain, Kid! Ours!",
    "layout": [
     [
      1,
@@ -5158,7 +5158,7 @@
    "scene": "#SI_PA14",
    "speaker": "レシオン",
    "jp": "……",
-   "en": "",
+   "en": "...",
    "layout": [
     [
      1,
@@ -5183,7 +5183,7 @@
    "scene": "#SI_PA15",
    "speaker": "レシオン",
    "jp": "おい、パティ。俺だよ、開けてい\nいか。",
-   "en": "",
+   "en": "Hey, Patty. It's me. Can I come in?",
    "layout": [
     [
      1,
@@ -5208,7 +5208,7 @@
    "scene": "#SI_PA15",
    "speaker": "パティ",
    "jp": "うん……",
-   "en": "",
+   "en": "Yeah...",
    "layout": [
     [
      1,
@@ -5233,7 +5233,7 @@
    "scene": "#SI_PA15",
    "speaker": "パティ",
    "jp": "…………",
-   "en": "",
+   "en": "......",
    "layout": [
     [
      1,
@@ -5258,7 +5258,7 @@
    "scene": "#SI_PA15",
    "speaker": "レシオン",
    "jp": "え……とさ。",
-   "en": "",
+   "en": "Um... so...",
    "layout": [
     [
      1,
@@ -5283,7 +5283,7 @@
    "scene": "#SI_PA15",
    "speaker": "パティ",
    "jp": "…………",
-   "en": "",
+   "en": "......",
    "layout": [
     [
      1,
@@ -5308,7 +5308,7 @@
    "scene": "#SI_PA15",
    "speaker": "レシオン",
    "jp": "しょ、食事はとってるのか？",
-   "en": "",
+   "en": "A-are you eating?",
    "layout": [
     [
      1,
@@ -5333,7 +5333,7 @@
    "scene": "#SI_PA15",
    "speaker": "パティ",
    "jp": "うん……",
-   "en": "",
+   "en": "Yeah...",
    "layout": [
     [
      1,
@@ -5358,7 +5358,7 @@
    "scene": "#SI_PA15",
    "speaker": "レシオン",
    "jp": "あのさ。気持ちは分かるけど……\n元気だせよ。",
-   "en": "",
+   "en": "Listen. I know how you feel, but... cheer up, okay?",
    "layout": [
     [
      1,
@@ -5383,7 +5383,7 @@
    "scene": "#SI_PA15",
    "speaker": "パティ",
    "jp": "うん……",
-   "en": "",
+   "en": "Yeah...",
    "layout": [
     [
      1,
@@ -5408,7 +5408,7 @@
    "scene": "#SI_PA15",
    "speaker": "レシオン",
    "jp": "きっと、団長はすぐ戻ってくるっ\nて。あの団長が滅多なことでどうか\nなる訳ないさ。",
-   "en": "",
+   "en": "The Commander will be back in no time. It'd take a lot for anything to happen to him.",
    "layout": [
     [
      1,
@@ -5433,7 +5433,7 @@
    "scene": "#SI_PA15",
    "speaker": "レシオン",
    "jp": "……ごめん。こんなことしか言え\nなくって……",
-   "en": "",
+   "en": "...I'm sorry. I wish I had something better to say...",
    "layout": [
     [
      1,
@@ -5458,7 +5458,7 @@
    "scene": "#SI_PA15",
    "speaker": "パティ",
    "jp": "あのさ少年……聞いてほしんだけ\nど。",
-   "en": "",
+   "en": "Um, Kid... I want you to listen to something.",
    "layout": [
     [
      1,
@@ -5483,7 +5483,7 @@
    "scene": "#SI_PA15",
    "speaker": "レシオン",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "layout": [
     [
      1,
@@ -5508,7 +5508,7 @@
    "scene": "#SI_PA15",
    "speaker": "パティ",
    "jp": "パティさ、子供のころからお兄様\nの後追いかけて育ってきて……ずっ\nとそうだったから……",
-   "en": "",
+   "en": "Patty grew up following her brother everywhere... It's always been that way...",
    "layout": [
     [
      1,
@@ -5533,7 +5533,7 @@
    "scene": "#SI_PA15",
    "speaker": "パティ",
    "jp": "お兄様がいなくなるなんてこと、\n夢にも思ってなかった……",
-   "en": "",
+   "en": "I never even dreamed that my brother could disappear...",
    "layout": [
     [
      1,
@@ -5558,7 +5558,7 @@
    "scene": "#SI_PA15",
    "speaker": "レシオン",
    "jp": "……分かるよ、それ。",
-   "en": "",
+   "en": "...I know what you mean.",
    "layout": [
     [
      1,
@@ -5583,7 +5583,7 @@
    "scene": "#SI_PA15",
    "speaker": "パティ",
    "jp": "お兄様に一人で何でも出来るよう\nにしなさいって言われ続けてても全\n然耳貸さなかった……",
-   "en": "",
+   "en": "My brother kept telling me to learn to do things on my own, and I never listened at all...",
    "layout": [
     [
      1,
@@ -5608,7 +5608,7 @@
    "scene": "#SI_PA15",
    "speaker": "パティ",
    "jp": "パティ、駄目だよね……だから、\nいざって時にこんな風になっちゃっ\nて。",
-   "en": "",
+   "en": "Patty's hopeless, huh... That's why I end up like this when it really matters.",
    "layout": [
     [
      1,
@@ -5633,7 +5633,7 @@
    "scene": "#SI_PA15",
    "speaker": "レシオン",
    "jp": "それは分かるけど……俺だって\n子供の頃いきなり親父がいなく\nなっちゃって辛かったから。",
-   "en": "",
+   "en": "I get that... My old man suddenly vanished when I was a kid, and it was hard on me too.",
    "layout": [
     [
      1,
@@ -5658,7 +5658,7 @@
    "scene": "#SI_PA15",
    "speaker": "レシオン",
    "jp": "でもさ……",
-   "en": "",
+   "en": "But, you know...",
    "layout": [
     [
      1,
@@ -5683,7 +5683,7 @@
    "scene": "#SI_PA15",
    "speaker": "パティ",
    "jp": "少年はいいよ、強い人なんだか\nら！　少年にパティの気持ちは分\nからないよ……",
-   "en": "",
+   "en": "That's easy for you to say, Kid! You're strong! You can't understand how Patty feels...",
    "layout": [
     [
      1,
@@ -5708,7 +5708,7 @@
    "scene": "#SI_PA15",
    "speaker": "レシオン",
    "jp": "ごめん……団長とは比較できない\nよな……それじゃパティ……元気出\nせよ。",
-   "en": "",
+   "en": "Sorry... It's not the same as with the Commander... Well, Patty... cheer up.",
    "layout": [
     [
      1,
@@ -5733,7 +5733,7 @@
    "scene": "#SI_PA15",
    "speaker": "パティ",
    "jp": "少年！",
-   "en": "",
+   "en": "Kid!",
    "layout": [
     [
      1,
@@ -5758,7 +5758,7 @@
    "scene": "#SI_PA15",
    "speaker": "レシオン",
    "jp": "え……なんだ？",
-   "en": "",
+   "en": "Huh...? What is it?",
    "layout": [
     [
      1,
@@ -5783,7 +5783,7 @@
    "scene": "#SI_PA15",
    "speaker": "パティ",
    "jp": "……ごめんね、パティこそ悪かっ\nたよ……なぐさめてくれたのに……",
-   "en": "",
+   "en": "...I'm sorry. Patty's the one who was wrong... You were trying to comfort me...",
    "layout": [
     [
      1,
@@ -5808,7 +5808,7 @@
    "scene": "#SI_PA15",
    "speaker": "レシオン",
    "jp": "いいって……",
-   "en": "",
+   "en": "It's all right...",
    "layout": [
     [
      1,
@@ -5833,7 +5833,7 @@
    "scene": "#SI_PA15",
    "speaker": "パティ",
    "jp": "ありがとう……また、なぐさめに\n来てよ。",
-   "en": "",
+   "en": "Thank you... Come and comfort me again, okay?",
    "layout": [
     [
      1,
@@ -5858,7 +5858,7 @@
    "scene": "#SI_PA15",
    "speaker": "レシオン",
    "jp": "……分かった。",
-   "en": "",
+   "en": "...I will.",
    "layout": [
     [
      1,
@@ -5883,7 +5883,7 @@
    "scene": "#SI_PA16",
    "speaker": "レシオン",
    "jp": "（お、水の音がするぞ……。これは\nひょっとして……）",
-   "en": "",
+   "en": "(Oh, I hear water... Could this be...?)",
    "layout": [
     [
      0,
@@ -5908,7 +5908,7 @@
    "scene": "#SI_PA16",
    "speaker": "パティ",
    "jp": "あ、誰かと思ったー。",
-   "en": "",
+   "en": "Oh, it's youuu! I was wondering who it was.",
    "layout": [
     [
      1,
@@ -5933,7 +5933,7 @@
    "scene": "#SI_PA16",
    "speaker": "レシオン",
    "jp": "おおパティ、泳いでたのか？",
-   "en": "",
+   "en": "Oh, Patty. Were you swimming?",
    "layout": [
     [
      1,
@@ -5958,7 +5958,7 @@
    "scene": "#SI_PA16",
    "speaker": "パティ",
    "jp": "少年も泳がない？　気持ちいい\nよ。",
-   "en": "",
+   "en": "Wanna swim too, Kid? It feels great!",
    "layout": [
     [
      1,
@@ -5983,7 +5983,7 @@
    "scene": "#SI_PA16",
    "speaker": "レシオン",
    "jp": "そうだよな。プールがあるんだ\nから一度は泳ぎたいと思ってたん\nだよ。",
-   "en": "",
+   "en": "Good idea. We've got a pool, so I've been wanting to swim in it at least once.",
    "layout": [
     [
      1,
@@ -6008,7 +6008,7 @@
    "scene": "#SI_PA16",
    "speaker": "パティ",
    "jp": "パティ幸せだよー、この季節に\n泳げるなんてー。",
-   "en": "",
+   "en": "Patty's so happy! Swimming at this time of yeeear!",
    "layout": [
     [
      1,
@@ -6033,7 +6033,7 @@
    "scene": "#SI_PA16",
    "speaker": "レシオン",
    "jp": "そうかー……なるほどね。",
-   "en": "",
+   "en": "Yeah... I can see that.",
    "layout": [
     [
      1,
@@ -6058,7 +6058,7 @@
    "scene": "#SI_PA16",
    "speaker": "パティ",
    "jp": "少年さー……考えていること分か\nるよ？",
-   "en": "",
+   "en": "Kiiid... I know what you're thinking, you know?",
    "layout": [
     [
      1,
@@ -6083,7 +6083,7 @@
    "scene": "#SI_PA16",
    "speaker": "レシオン",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "layout": [
     [
      1,
@@ -6108,7 +6108,7 @@
    "scene": "#SI_PA16",
    "speaker": "パティ",
    "jp": "だって、視線が首より下のほうに\nチラチラ動くもん。パティ、胸でか\nいなーって、アハハハ。",
-   "en": "",
+   "en": "Your eyes keep darting below my neck! Like, wow, Patty's chest is huge! Ahahaha!",
    "layout": [
     [
      1,
@@ -6133,7 +6133,7 @@
    "scene": "#SI_PA16",
    "speaker": "レシオン",
    "jp": "え？　いや……その……",
-   "en": "",
+   "en": "Huh? No... I, uh...",
    "layout": [
     [
      1,
@@ -6158,7 +6158,7 @@
    "scene": "#SI_PA16",
    "speaker": "パティ",
    "jp": "いいよ。どうせ、昔からジロジロ\n見られてきたんだから。",
-   "en": "",
+   "en": "It's okay. People have always stared at me anyway.",
    "layout": [
     [
      1,
@@ -6183,7 +6183,7 @@
    "scene": "#SI_PA16",
    "speaker": "レシオン",
    "jp": "ご、ごめんって……あやまるのも\n変かな？",
-   "en": "",
+   "en": "S-sorry... or is it weird to apologize?",
    "layout": [
     [
      1,
@@ -6208,7 +6208,7 @@
    "scene": "#SI_PA16",
    "speaker": "パティ",
    "jp": "やっぱ、普通の大きさがいい\nなーって思うこともあるけどさ。",
-   "en": "",
+   "en": "Sometimes I do think a normal size would be nicer, though.",
    "layout": [
     [
      1,
@@ -6233,7 +6233,7 @@
    "scene": "#SI_PA16",
    "speaker": "パティ",
    "jp": "最近は、これはこれでいいかなっ\nて思ってる。",
-   "en": "",
+   "en": "But lately I figure they're fine the way they are.",
    "layout": [
     [
      1,
@@ -6258,7 +6258,7 @@
    "scene": "#SI_PA16",
    "speaker": "レシオン",
    "jp": "うん、それでいいよ。そう思う\nよ。",
-   "en": "",
+   "en": "Yeah, that's just fine. I think so too.",
    "layout": [
     [
      1,
@@ -6283,7 +6283,7 @@
    "scene": "#SI_PA16",
    "speaker": "パティ",
    "jp": "ちょっと、何ー？　少年って、\n実はすごくエッチー？　見損なっ\nたなー。",
-   "en": "",
+   "en": "Hey, what was thaaat? Are you secretly a huge pervert, Kid? I'm disappointed in youuu!",
    "layout": [
     [
      1,
@@ -6308,7 +6308,7 @@
    "scene": "#SI_PA16",
    "speaker": "レシオン",
    "jp": "ち……違うって！　気にする必要\n無いっていう、そういう意味だよ！",
-   "en": "",
+   "en": "N... no! I meant you don't need to worry about it! That's what I meant!",
    "layout": [
     [
      1,
@@ -6333,7 +6333,7 @@
    "scene": "#SI_PA16",
    "speaker": "パティ",
    "jp": "もう遅いよー、パティみんなに\n言いふらしてやるからねー。",
-   "en": "",
+   "en": "Too laaate! Patty's gonna tell everybody!",
    "layout": [
     [
      1,
@@ -6358,7 +6358,7 @@
    "scene": "#SI_PA16",
    "speaker": "パティ",
    "jp": "少年、大きい胸が好きで好きで\nたまらないんだってぇー！",
-   "en": "",
+   "en": "The Kid's just craaazy about big chests!",
    "layout": [
     [
      1,
@@ -6383,7 +6383,7 @@
    "scene": "#SI_PA16",
    "speaker": "レシオン",
    "jp": "ちょっ、ちょっと待てよー！\n……って聞いてないな、もう。",
-   "en": "",
+   "en": "H-hey, wait a minute! ...And she's not listening. Great.",
    "layout": [
     [
      1,
@@ -6408,7 +6408,7 @@
    "scene": "#SI_PA17",
    "speaker": "パティ",
    "jp": "いいよねー、この風、この空気！\nねーねー少年もそう思うでしょー。",
-   "en": "",
+   "en": "Isn't this niiice? This wind, this air! Hey, hey, you think so too, right, Kid?",
    "layout": [
     [
      1,
@@ -6433,7 +6433,7 @@
    "scene": "#SI_PA17",
    "speaker": "レシオン",
    "jp": "いや……ちょっと寒いかな。",
-   "en": "",
+   "en": "Well... it's a bit cold.",
    "layout": [
     [
      1,
@@ -6458,7 +6458,7 @@
    "scene": "#SI_PA17",
    "speaker": "パティ",
    "jp": "やーだなー……古来から格闘家っ\nて、こういうところで特訓してたん\nだよー。",
-   "en": "",
+   "en": "Oh, come ooon... Fighters have done special training in places like this since ancient times!",
    "layout": [
     [
      1,
@@ -6483,7 +6483,7 @@
    "scene": "#SI_PA17",
    "speaker": "パティ",
    "jp": "これぐらいじゃないと駄目なんだ\nよ。",
-   "en": "",
+   "en": "It's no good unless it's at least this cold!",
    "layout": [
     [
      1,
@@ -6508,7 +6508,7 @@
    "scene": "#SI_PA17",
    "speaker": "レシオン",
    "jp": "特訓って…そんな、アナクロな。",
-   "en": "",
+   "en": "Special training...? That's so old-fashioned.",
    "layout": [
     [
      1,
@@ -6533,7 +6533,7 @@
    "scene": "#SI_PA17",
    "speaker": "パティ",
    "jp": "へへへー。パティもやってみよう\nかな。少年、手伝ってー。",
-   "en": "",
+   "en": "Heheheee. Maybe Patty'll give it a try. Help me out, Kiiid!",
    "layout": [
     [
      1,
@@ -6558,7 +6558,7 @@
    "scene": "#SI_PA17",
    "speaker": "レシオン",
    "jp": "え？　お、おいどこに行くんだ\nよ？",
-   "en": "",
+   "en": "Huh? H-hey, where are you going?",
    "layout": [
     [
      1,
@@ -6583,7 +6583,7 @@
    "scene": "#SI_PA17",
    "speaker": "パティ",
    "jp": "おーい、パティはここだよー。",
-   "en": "",
+   "en": "Heeey! Patty's over heeere!",
    "layout": [
     [
      1,
@@ -6608,7 +6608,7 @@
    "scene": "#SI_PA17",
    "speaker": "レシオン",
    "jp": "あーあ、あんな下の方まで行っ\nちゃって……",
-   "en": "",
+   "en": "Oh, man. She's gone all the way down there...",
    "layout": [
     [
      1,
@@ -6633,7 +6633,7 @@
    "scene": "#SI_PA17",
    "speaker": "パティ",
    "jp": "しょーねーん。そこの岩こっちに\n落としてー。",
-   "en": "",
+   "en": "Kiiid! Drop that boulder down heeere!",
    "layout": [
     [
      1,
@@ -6658,7 +6658,7 @@
    "scene": "#SI_PA17",
    "speaker": "レシオン",
    "jp": "岩って……これか！？　駄目だよ\n危ないって！",
-   "en": "",
+   "en": "Boulder...? You mean this one!? No way, it's dangerous!",
    "layout": [
     [
      1,
@@ -6683,7 +6683,7 @@
    "scene": "#SI_PA17",
    "speaker": "パティ",
    "jp": "だーいじょーぶ！　はやくー！",
-   "en": "",
+   "en": "It'll be fiiine! Hurry uuup!",
    "layout": [
     [
      1,
@@ -6708,7 +6708,7 @@
    "scene": "#SI_PA17",
    "speaker": "レシオン",
    "jp": "知らないぞ、もう……よっこいせ\n…クソッ、本当に重いな…よしっ、\nパティ行ったぞ……",
-   "en": "",
+   "en": "Don't blame me... Heave-ho... Ugh, this thing's heavy! Patty, here it comes...",
    "layout": [
     [
      1,
@@ -6733,7 +6733,7 @@
    "scene": "#SI_PA17",
    "speaker": "レシオン",
    "jp": "お、おい、よけろって、危ないっ\nて……うわっ！",
-   "en": "",
+   "en": "H-hey, get out of the way, it's dangerous... Whoa!",
    "layout": [
     [
      1,
@@ -6758,7 +6758,7 @@
    "scene": "#SI_PA17",
    "speaker": "レシオン",
    "jp": "…パ、パティ……？　大丈夫か？\n今、ものすごい音が３回も……",
-   "en": "",
+   "en": "...P-Patty...? Are you okay? I just heard three incredible crashes...",
    "layout": [
     [
      1,
@@ -6783,7 +6783,7 @@
    "scene": "#SI_PA17",
    "speaker": "パティ",
    "jp": "うわーい！　本当に出来たー！\n少年のおかげだよ、ありがとー。\nね、見ててくれた？",
-   "en": "",
+   "en": "Yaaay! I really did it! It's all thanks to you, Kid! Hey, were you watching?",
    "layout": [
     [
      1,
@@ -6808,7 +6808,7 @@
    "scene": "#SI_PA17",
    "speaker": "レシオン",
    "jp": "いや見てたも何も……あれ、それ\nオーブ？",
-   "en": "",
+   "en": "Watching? I couldn't even... Wait, is that an Orb?",
    "layout": [
     [
      1,
@@ -6833,7 +6833,7 @@
    "scene": "#SI_PA17",
    "speaker": "パティ",
    "jp": "うん。次の戦闘のときはちゃんと\n見ててよー、もー。",
-   "en": "",
+   "en": "Yep! Next time we fight, keep your eyes on me, okaaay? Sheesh!",
    "layout": [
     [
      1,
@@ -6858,7 +6858,7 @@
    "scene": "#SI_PA17",
    "speaker": "レシオン",
    "jp": "う、うん。",
-   "en": "",
+   "en": "Y-yeah.",
    "layout": [
     [
      1,
@@ -6883,7 +6883,7 @@
    "scene": "#SI_PA18",
    "speaker": "パティ",
    "jp": "うわー、敵がうじゃうじゃいる\nよー。しょうねーん、いっちょや\nろっか。",
-   "en": "",
+   "en": "Whoa, the place is crawling with enemies! Kiiid, wanna go get 'em?",
    "layout": [
     [
      1,
@@ -6908,7 +6908,7 @@
    "scene": "#SI_PA19",
    "speaker": "パティ",
    "jp": "んー、ひっろいねーここ。ねえ\n少年、ここで寝っ転がっていい？\nだめ？",
-   "en": "",
+   "en": "Mmm, look at all this spaaace! Hey, Kid, can I lie down here? No?",
    "layout": [
     [
      1,
@@ -6933,7 +6933,7 @@
    "scene": "#SI_PA19",
    "speaker": "パティ",
    "jp": "ちぇー、じゃあ戻ろー。",
-   "en": "",
+   "en": "Awww. Let's go back, then.",
    "layout": [
     [
      1,
@@ -6958,7 +6958,7 @@
    "scene": "#SI_PA20",
    "speaker": "パティ",
    "jp": "少年を初めて見たときね。",
-   "en": "",
+   "en": "You know, the first time I saw you, Kid...",
    "layout": [
     [
      1,
@@ -6983,7 +6983,7 @@
    "scene": "#SI_PA20",
    "speaker": "パティ",
    "jp": "お兄様の言った通りだなって思っ\nたのと同時に、つらそうな顔をして\nいるなって思ったの。",
-   "en": "",
+   "en": "I thought, he's just like my brother said. But also, he looks like he's hurting.",
    "layout": [
     [
      1,
@@ -7008,7 +7008,7 @@
    "scene": "#SI_PA20",
    "speaker": "パティ",
    "jp": "もう大丈夫だよね。……パティも\n頑張るからさ。さあ、つぎいこー。",
-   "en": "",
+   "en": "You're all right now, aren't you? ...Patty'll do her best too. Okay, on to the neeext!",
    "layout": [
     [
      1,
@@ -7033,7 +7033,7 @@
    "scene": "#SI_PA21",
    "speaker": "パティ",
    "jp": "さあ、かかってこーい、パティが\n相手して……って、あれ？　しょう\nねーん、モンスターいないよ。",
-   "en": "",
+   "en": "Okay, bring it ooon! Patty'll take you... wait, huh? Kiiid, there's no monsters here.",
    "layout": [
     [
      1,
@@ -7058,7 +7058,7 @@
    "scene": "#SI_PA21",
    "speaker": "パティ",
    "jp": "戻ろー。",
-   "en": "",
+   "en": "Let's go baaack.",
    "layout": [
     [
      1,
@@ -7083,7 +7083,7 @@
    "scene": "#SI_PA22",
    "speaker": "パティ",
    "jp": "うっわあー、風つよーい。少年、\n戻ろうよー、髪がごわごわになっ\nちゃう。",
-   "en": "",
+   "en": "Whoaaa, it's so windy! Let's go back, Kid! My hair's getting all stiff and tangled!",
    "layout": [
     [
      1,
@@ -7108,7 +7108,7 @@
    "scene": "#SI_PA22",
    "speaker": "パティ",
    "jp": "短いけど、これでも気にしてるん\nだぞー。",
-   "en": "",
+   "en": "It may be short, but I do care about it, you knooow!",
    "layout": [
     [
      1,
@@ -7133,7 +7133,7 @@
    "scene": "#SI_PA23",
    "speaker": "パティ",
    "jp": "なんかこれだけ広いとさ、大声出\nして走り回りたいよね。",
-   "en": "",
+   "en": "When it's this big and open, don't you just wanna run around yelling?",
    "layout": [
     [
      1,
@@ -7158,7 +7158,7 @@
    "scene": "#SI_PA23",
    "speaker": "パティ",
    "jp": "パティだけかなー、そういうの。\n少年もさー、大声出して、ストレス\n発散しよ。今度でいいからさ。",
-   "en": "",
+   "en": "Is it only Patty who's like that? You should yell too, Kid, and let off some steam![p]It doesn't have to be today.",
    "layout": [
     [
      1,
@@ -7183,7 +7183,7 @@
    "scene": "#SI_PA23",
    "speaker": "パティ",
    "jp": "じゃあ、次行ってみよー。",
-   "en": "",
+   "en": "Okay, let's go on to the neeext!",
    "layout": [
     [
      1,
@@ -7208,7 +7208,7 @@
    "scene": "#SI_PA24",
    "speaker": "パティ",
    "jp": "少年ー知ってる？　お兄様って\nね、小さいころ馬が怖かったんだ\nよ。",
-   "en": "",
+   "en": "Kiiid, did you know? When my brother was little, he was scared of horses!",
    "layout": [
     [
      1,
@@ -7233,7 +7233,7 @@
    "scene": "#SI_PA24",
    "speaker": "パティ",
    "jp": "今でこそあんなに上手に乗りこな\nすけど、昔はもう……",
-   "en": "",
+   "en": "He rides them so well now, but back then he was just...",
    "layout": [
     [
      1,
@@ -7258,7 +7258,7 @@
    "scene": "#SI_PA24",
    "speaker": "パティ",
    "jp": "アハハ、思い出しちゃった。\n戻ろ、戻ろー。",
-   "en": "",
+   "en": "Ahaha, now I'm remembering it. Let's go back, let's gooo.",
    "layout": [
     [
      1,
@@ -7283,7 +7283,7 @@
    "scene": "#SI_PA25",
    "speaker": "パティ",
    "jp": "少年、木登りは得意？　パティは\nねえ、すっごい上手だったんだよ。",
-   "en": "",
+   "en": "Are you good at climbing trees, Kid? Patty was super good at it, you know!",
    "layout": [
     [
      1,
@@ -7308,7 +7308,7 @@
    "scene": "#SI_PA25",
    "speaker": "パティ",
    "jp": "するするする…って、おまえサル\nみたいだってお兄様に言われたこと\nもあるぐらいなんだぞー。",
-   "en": "",
+   "en": "Up, up, up I'd go... I was so good, my brother even said I was like a monkey, you knooow!",
    "layout": [
     [
      1,
@@ -7333,7 +7333,7 @@
    "scene": "#SI_PA25",
    "speaker": "パティ",
    "jp": "今度見せてあげるね。じゃあ戻ろ\nう？",
-   "en": "",
+   "en": "I'll show you sometime. So, shall we go back?",
    "layout": [
     [
      1,
@@ -7358,7 +7358,7 @@
    "scene": "#SI_PA26",
    "speaker": "パティ",
    "jp": "思いっきり壊れちゃってるねー\n『闇の天球』。少年どーする？",
-   "en": "",
+   "en": "That 'Dark Sphere' is totally smashed, isn't iiit? What do we do, Kid?",
    "layout": [
     [
      1,
@@ -7383,7 +7383,7 @@
    "scene": "#SI_PA26",
    "speaker": "パティ",
    "jp": "もう用ないなら、船に戻ろーよ。",
-   "en": "",
+   "en": "If we're done here, let's go back to the shiiip.",
    "layout": [
     [
      1,
@@ -7408,7 +7408,7 @@
    "scene": "#SI_PA27",
    "speaker": "パティ",
    "jp": "うわーい、帰ってきたんだねえ。\nねえねえ、知り合いに会いに行って\nもいいかなあ。",
-   "en": "",
+   "en": "Yaaay, we're home! Hey, hey, can I go see some people I know?",
    "layout": [
     [
      1,
@@ -7433,7 +7433,7 @@
    "scene": "#SI_PA27",
    "speaker": "パティ",
    "jp": "駄目だよねえ、パティたちお尋ね\n者だもんねえ。……戻ろ？",
-   "en": "",
+   "en": "I guess not, huh? Patty's gang is wanted and all... Wanna go back?",
    "layout": [
     [
      1,
@@ -7458,7 +7458,7 @@
    "scene": "#SI_PA28",
    "speaker": "パティ",
    "jp": "しょうねーん、パティここきらい\nだよ。",
-   "en": "",
+   "en": "Kiiid, Patty hates this place.",
    "layout": [
     [
      1,
@@ -7483,7 +7483,7 @@
    "scene": "#SI_PA28",
    "speaker": "パティ",
    "jp": "教会の人間に見つかる前に、他の\nところ行こーよー。",
-   "en": "",
+   "en": "Let's go somewhere else before the church people find uuus!",
    "layout": [
     [
      1,
@@ -7508,7 +7508,7 @@
    "scene": "#SI_PA29",
    "speaker": "パティ",
    "jp": "お兄様に付き添ってもらって、\nパティは何度かここに来た事ある\nなー。",
-   "en": "",
+   "en": "Patty's been here a few times. My brother came along with me.",
    "layout": [
     [
      1,
@@ -7533,7 +7533,7 @@
    "scene": "#SI_PA29",
    "speaker": "パティ",
    "jp": "一人じゃ絶対来ないけど…あっ、\nシルファにはないしょだよー。\n次行こ。つぎー。",
-   "en": "",
+   "en": "I'd never come here alone, though... Oh, don't tell Silfa, okaaay? On to the next. Neeext!",
    "layout": [
     [
      1,
@@ -7558,7 +7558,7 @@
    "scene": "#SI_PA30",
    "speaker": "パティ",
    "jp": "すっかりパティたちも遺跡探検に\n慣れちゃったねー。",
-   "en": "",
+   "en": "Patty's gang has gotten sooo used to exploring ruins, huh?",
    "layout": [
     [
      1,
@@ -7583,7 +7583,7 @@
    "scene": "#SI_PA30",
    "speaker": "パティ",
    "jp": "お姉さんいつもこんなことしてる\nのかー、いいなー。パティもお姉さ\nんに弟子入りしようかな。",
-   "en": "",
+   "en": "So Big Sis does this all the time? Luckyyy! Maybe Patty should be her apprentice.",
    "layout": [
     [
      1,
@@ -7608,7 +7608,7 @@
    "scene": "#SI_PA30",
    "speaker": "パティ",
    "jp": "もちろん少年もいっしょだよ。\n戻って聞いてみよっと。",
-   "en": "",
+   "en": "You're coming too, Kid, of course! Let's go back and ask her.",
    "layout": [
     [
      1,
@@ -7633,7 +7633,7 @@
    "scene": "#SI_PA31",
    "speaker": "パティ",
    "jp": "パティねー、ここに来るといろい\nろ考えることがあるんだー。だから\n戻るの。ごめんね。",
-   "en": "",
+   "en": "When Patty comes here, there's a lot I end up thinking about. So I'm going back. Sorry.",
    "layout": [
     [
      1,
@@ -7658,7 +7658,7 @@
    "scene": "#SI_PA32",
    "speaker": "パティ",
    "jp": "パティはやっぱ駄目だな、ここ。\n相性がよくないのかもしれない。少\n年、早く次行こ。",
-   "en": "",
+   "en": "This place just doesn't work for Patty. Maybe we don't get along. Kid, let's go on, quick.",
    "layout": [
     [
      1,
@@ -7683,7 +7683,7 @@
    "scene": "#SI_PA33",
    "speaker": "パティ",
    "jp": "しょうねんー！　急ごー！　ここ\nつまんないよ。",
-   "en": "",
+   "en": "Kiiid! Hurry uuup! It's boring here!",
    "layout": [
     [
      1,
@@ -7708,7 +7708,7 @@
    "scene": "#SI_PA33",
    "speaker": "パティ",
    "jp": "あんまり長居すると、お姉さんが\nまた座り込んで動かなくなっちゃう\nよー。",
-   "en": "",
+   "en": "If we stay too long, Big Sis is gonna sit herself down again and never budge!",
    "layout": [
     [
      1,
@@ -7733,7 +7733,7 @@
    "scene": "#SI_PA34",
    "speaker": "パティ",
    "jp": "パティには、ただの石の遺跡にし\nか見えないけどなー。少年もそう思\nわない？",
-   "en": "",
+   "en": "It just looks like some old stone ruins to Patty. Don't you think so too, Kid?",
    "layout": [
     [
      1,
@@ -7758,7 +7758,7 @@
    "scene": "#SI_PA34",
    "speaker": "パティ",
    "jp": "うー、パティのこと馬鹿だと思っ\nてるでしょー。ふーんだ、先戻って\nるからね。",
-   "en": "",
+   "en": "Grrr, you think Patty's dumb, don't youuu? Hmph! I'm going back without you!",
    "layout": [
     [
      1,
@@ -7783,7 +7783,7 @@
    "scene": "#SI_PA35",
    "speaker": "パティ",
    "jp": "やっぱりあこがれるよねー、こう\nいうところでの結婚式。",
-   "en": "",
+   "en": "A wedding in a place like this... It really is a dream, isn't iiit?",
    "layout": [
     [
      1,
@@ -7808,7 +7808,7 @@
    "scene": "#SI_PA35",
    "speaker": "パティ",
    "jp": "ねーねー、少年も、そう思うで\nしょ。隣にいるの誰かなー、やっ\nぱセシル？",
-   "en": "",
+   "en": "Hey, hey, you think so too, right, Kid? I wonder who'd be next to you. Cecile, after all?",
    "layout": [
     [
      1,
@@ -7833,7 +7833,7 @@
    "scene": "#SI_PA35",
    "speaker": "パティ",
    "jp": "もし、もしさ……うーんやっぱり\nいいや、戻ろー。",
-   "en": "",
+   "en": "If... you know, if... Mmm, never mind. Let's go baaack.",
    "layout": [
     [
      1,
@@ -7858,7 +7858,7 @@
    "scene": "#SI_PA36",
    "speaker": "パティ",
    "jp": "わーん、髪に砂が入るー。\n少年ー、帰ろうよー。やだよ\nパティ、こんなところー。",
-   "en": "",
+   "en": "Waaah, there's sand getting in my hair! Kiiid, let's go home! Patty hates it here!",
    "layout": [
     [
      1,
@@ -7883,7 +7883,7 @@
    "scene": "#SI_PA37",
    "speaker": "パティ",
    "jp": "熱いー、うだるー。パティ薄着だ\nからいいけど、お兄様とか少年って\nもっとつらそうよねー。",
-   "en": "",
+   "en": "It's hooot! I'm melting! Patty's dressed light, but you and my brother must have it worse, Kid.",
    "layout": [
     [
      1,
@@ -7908,7 +7908,7 @@
    "scene": "#SI_PA37",
    "speaker": "パティ",
    "jp": "大丈夫？　戻る？",
-   "en": "",
+   "en": "Are you okay? Wanna go back?",
    "layout": [
     [
      1,
@@ -7933,7 +7933,7 @@
    "scene": "#SI_PA38",
    "speaker": "パティ",
    "jp": "少年ー、駄目だとは思うけど、\n一応確認するね。泳いでいい？",
-   "en": "",
+   "en": "Kiiid, I bet it's a no, but I'll ask just in case. Can I go swimming?",
    "layout": [
     [
      1,
@@ -7958,7 +7958,7 @@
    "scene": "#SI_PA38",
    "speaker": "パティ",
    "jp": "時間ないのわかるし、ちょっと冷\nたそうだけど……気持ちよさそうな\nんだものー！",
-   "en": "",
+   "en": "I know there's no time, and it looks kinda cold... but it looks so niiice!",
    "layout": [
     [
      1,
@@ -7983,7 +7983,7 @@
    "scene": "#SI_PA38",
    "speaker": "パティ",
    "jp": "…いいよーだ、プール入るから。",
-   "en": "",
+   "en": "...Fiiine, then! I'll just go in the pool.",
    "layout": [
     [
      1,

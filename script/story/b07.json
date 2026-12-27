@@ -8,7 +8,7 @@
    "scene": "#SM_HI02",
    "speaker": "レシオン",
    "jp": "あ、団長。こんなところにいたん\nですか。",
-   "en": "",
+   "en": "Oh, Commander. So this is where you were.",
    "layout": [
     [
      1,
@@ -33,7 +33,7 @@
    "scene": "#SM_HI02",
    "speaker": "ヒースクリフ",
    "jp": "ああ、どうも居場所がなくてな。\n腹も減っていたし、ここならよく、\n他の隊員も見かけるしな。",
-   "en": "",
+   "en": "Yes. I can find no place to settle. I was hungry, too, and I often see the others here.",
    "layout": [
     [
      1,
@@ -58,7 +58,7 @@
    "scene": "#SM_HI02",
    "speaker": "レシオン",
    "jp": "そうですか。私はもう少し見回り\nを続けますので。",
-   "en": "",
+   "en": "I see. I'll go on with my rounds a little longer, then.",
    "layout": [
     [
      1,
@@ -83,7 +83,7 @@
    "scene": "#SM_HI02",
    "speaker": "ヒースクリフ",
    "jp": "うむ、気をつけてな。",
-   "en": "",
+   "en": "Very well. Take care.",
    "layout": [
     [
      1,
@@ -108,7 +108,7 @@
    "scene": "#SI_HE01",
    "speaker": "レシオン",
    "jp": "あ、団長。こんなところにいたん\nですか。私はもう少し見回りを続け\nますので。",
-   "en": "",
+   "en": "Oh, Commander. So this is where you were. I'll go on with my rounds a little longer, then.",
    "layout": [
     [
      1,
@@ -133,7 +133,7 @@
    "scene": "#SI_HE01",
    "speaker": "ヒースクリフ",
    "jp": "うむ、気をつけてな。",
-   "en": "",
+   "en": "Very well. Take care.",
    "layout": [
     [
      1,

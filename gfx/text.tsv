@@ -1,0 +1,105 @@
+id	jp	en
+nar.128	五千年前、セラの地にエルセリオと呼ばれし超文明があった。/エルセリオは魔学を駆使し、巨大な繁栄を/セラの民セラード達にもたらしたが、/あの忌まわしき出来事により繁栄は終わる。//セラには一つの衛星があり、/セラードとは異なる民族が文明を築いていた。/闇の星に住み、闇の神ベルガを信仰する民族、ベルガードは、/魔学によってベルガの軌道を楕円に歪め、次元の歪みから/異形の者を生み出した。//それこそは聖典第３５章に予言され、/やがてその名前を口にすることすら忌むべきこととして、/俗に死と呼ばれるようになった、/ベルガの最も有能な僕、第一破戒神ゼルアザであった。	Five thousand years ago, in the land of Cera, there was/a great civilization known as Elserio./Through magic science, Elserio brought vast prosperity/to the Cerards, the people of Cera./But one abominable event brought that prosperity to an end.//Cera had a single satellite, where a different people/had built a civilization of their own. The Belgards lived on/the dark star and worshipped Belga, the god of darkness./With magic science they bent Belga's orbit into an ellipse,/and out of the distortion between dimensions/they brought forth a monstrous being.//Foretold in chapter 35 of Scripture, it came to be so feared/that even to speak its name was forbidden,/and people called it only 'Death'. It was Belga's/most able servant: Zelaza, the First Fallen God.
+nar.129	時に、公国暦マイナス４５年。/黙示録に予言されし大破局により、/ベルガードもまたセラードと同様、高等文明を失い、/その大部分がセラの大地に取り残された。//死すなわちゼルアザはエルセリオを徹底的に破壊した後、/眠りについたが、その後も一年に一度ベルガがセラに/最接近する闇の日が近づくと、各地に津波や竜巻といった/天変地異、疫病などを引き起こし、/セラに住む人々を脅かし続けた。//それが歴史だった。	It was Principality year -45./In the Great Catastrophe foretold by the Apocalypse,/the Belgards, like the Cerards, lost their high civilization,/and most of them were left stranded on the soil of Cera.//'Death', that is, Zelaza, utterly destroyed Elserio/and then fell asleep. Yet once a year, whenever/the Dark Day drew near, when Belga comes closest to Cera,/it brought tidal waves, tornadoes and plagues/upon every land, and went on menacing/the people who live on Cera.//That was history.
+nar.130	その昔、『その星』に住む人達が信じたのは双子の神でした。/大地に光と恵みをもたらす昼の神と/夜のしじまに安らぎをもたらす夜の神でした。//しかし、いつのころからか、人々は神様を忘れてしまいました。/悲しいことが何度も人々をおそいました。/辛いことがいくつも大地に降りかかりました。//しかし、そのたびに人々は立ち上がりました。/決して絶望することを知りませんでした。/そして、ほんの少しずつでも平和な世界を作りだすために、/いつまでもいつまでも苦しい努力を続けていきました。//それは、神話でした。	Once upon a time, the people of 'that star'/believed in twin gods:/the god of day, who brought light and blessings to the land,/and the god of night, who brought peace to the still of the dark.//But at some point, people forgot about the gods./Time and again, sorrow befell them./Hardship upon hardship rained down on the land.//And yet, each time, the people rose to their feet./They never knew what it was to despair./And so, to build a peaceful world, if only little by little,/they kept up their painful struggle, on and on, forever.//That was a myth.
+nar.131	やがて『地球』と呼ばれることになる『セラ』と、//『月』と呼ばれることになる『ベルガ』の神話。//私たちだけが信じることの出来る、//『最後の翼』//それは神話でした。	The myth of 'Cera', which would one day be called 'Earth',//and of 'Belga', which would come to be called the 'Moon'.//The one that only we can believe in://'The Last Wing'.//That was a myth.
+title.sub	時を越えた聖戦	The Holy War Across Time
+title.kana	ルナ・ウイング	(removed)
+common.0	レシオン	Resion
+common.1	シルファ	Silfa
+common.2	セシル	Cecile
+common.3	パティ	Patty
+common.4	ルル	Lulu
+common.5	アリシア	Alicia
+common.6	チロル	Tirol
+form.0	ステータス	Status
+form.1	サーチ	Search
+form.2	加える	Add
+form.3	外す	Remove
+form.4	情報	Info
+form.5	終了	Finish
+form.6	編成終了	Finish Setup
+form.7	敵を殲滅せよ！	Destroy the enemy!
+units.0	アイテム一覧	Item List
+units.1	ユニット選択	Select Unit
+units.2	終了	Finish
+card.00	マサラク平原/反公国兵士を倒せ！	Masarak Plain/Defeat the/rebel soldiers!
+card.01	カーラント市内/魔物を掃討せよ！	Inside Carlant/Clear out the/monsters!
+card.02	ボドニーの森/魔物の群れを/蹴散らせ！	Bodny Forest/Scatter the/monster horde!
+card.03	テオドール平原/王女シルファーナを/救出せよ！	Theodor Plain/Rescue Princess/Silfana!
+card.04	リュッツオーの森/飛銃士チロルを/守れ！	Lutzow Forest/Protect Tirol,/the sky gunner!
+card.05	アリスト神殿/闇の天球を壊せ！	Arist Temple/Destroy the/Dark Sphere!
+card.07	貿易都市クレイゾン/魔物を壊滅せよ！	Crazon, City of Trade/Crush the/monsters!
+card.08	カターユ監獄/魔戦士アリシアを/奪還せよ！	Cataille Prison/Take back Alicia,/the magic warrior!
+card.09	クラハ教会/教会警護隊を/粉砕せよ！	Kraha Church/Smash the/Church Guard!
+card.10	クラハ教会/大司教マドロヌスの/首級をあげよ！	Kraha Church/Take Archbishop/Madronus's head!
+card.11	ルードガルド遺跡/魔物を撲滅せよ！	Rudgard Ruins/Wipe out the/monsters!
+card.12	ルードガルド遺跡/ガーディアンを/破壊せよ！	Rudgard Ruins/Destroy the/Guardians!
+card.13	ククル神殿/狂信者集団を/一掃せよ！	Kukul Temple/Sweep away/the fanatics!
+card.14	ククル神殿/敵を駆除せよ！	Kukul Temple/Exterminate/the enemy!
+card.15	ゼルトサークル/魔物を撃退せよ！	Zelt Circle/Repel the/monsters!
+card.16	ゼルトサークル/モンスターの群を/地獄へ落とせ！	Zelt Circle/Send the monster/horde to hell!
+card.17	ガネス島地底書庫/魔物を駆逐せよ！	Ganes Buried Library/Drive out the/monsters!
+card.18	ガネス島地底書庫/魔物を根絶せよ！	Ganes Buried Library/Eradicate the/monsters!
+card.19	イーダ聖教会/教会警護隊を/排除せよ！	Ida Cathedral/Eliminate the/Church Guard!
+card.20	イーダ聖教会/枢機卿ウベニケスの/息の根を止めろ！	Ida Cathedral/End the life of/Cardinal Ubenikes!
+card.21	真聖教会礼拝堂/教会警護隊を/捻り潰せ！	True Holy Church Chapel/Crush the/Church Guard!
+card.22	真聖教会礼拝堂/教皇フィレネスに/正義の鉄槌を！	True Holy Church Chapel/Bring justice down/on Pope Philenes!
+card.23	真聖教会礼拝堂/邪神フィレネスに/永遠の眠りを！	True Holy Church Chapel/Eternal sleep to the/Evil God Philenes!
+card.24	機械の塔/破戒神ゼルアザの/復活を阻め！	Machine Tower/Stop the Fallen God/Zelaza's return!
+card.25	神のくさび/聖騎士ヒースクリフの/暴走を止めろ！	God's Wedge/Stop the rampage of/Paladin Heathcliff!
+card.26	永劫の歪み/聖魔神ベルガを倒し/世界を救え！	Eternal Distortion/Defeat Holy Demon God/Belga, save the world!
+menu.0	地域移動	Travel
+menu.1	ミルカの店	Mirka's Shop
+menu.2	セーブ	Save
+place.4.0	マサラク平原	Masarak Plain
+place.4.1	都市カーラント	City of Carlant
+place.4.2	ルセナ村	Lucena Village
+place.4.3	ボドニーの森	Bodny Forest
+place.4.4	砂漠	Desert
+place.4.5	カノセパーロ島	Canosepalo Island
+place.4.6	都市テオドール	City of Theodor
+place.5.0	都市プリラー	City of Priller
+place.5.1	都市ヘムルート	City of Hemlut
+place.5.2	火山	Volcano
+place.5.3	湖	Lake
+place.5.4	都市リュッツオー	City of Lutzow
+place.5.5	温泉	Hot Spring
+place.5.6	アリスト神殿	Arist Temple
+place.6.0	都市クレイゾン	City of Crazon
+place.6.1	王都リセルカーサ	Liselcarsa, the Capital
+place.6.2	カターユ監獄	Cataille Prison
+place.6.3	クラハ教会	Kraha Church
+place.6.4	ルードガルド遺跡	Rudgard Ruins
+place.6.5	ガラリエル	Galariel
+place.6.6	ククル神殿	Kukul Temple
+place.7.0	ガラサバ高地	Galasava Heights
+place.7.1	ゼルトサークル	Zelt Circle
+place.7.2	地底書庫	Buried Library
+place.7.3	イーダ聖教会	Ida Cathedral
+place.7.4	神の楔	God's Wedge
+place.7.5	ベルガの大地	Land of Belga
+days.w	目的地まで　日	Days to arrival
+room.1.0	隊長室	Captain's Room
+room.1.1	操舵室	Bridge
+room.1.2	食堂	Mess Hall
+room.1.3	作戦室	Briefing Room
+room.1.4	機関室	Engine Room
+room.1.5	中央通路	Main Corridor
+room.1.6	資料室	Archives
+room.2.0	プール	Pool
+room.2.1	甲板	Deck
+room.2.2	空き部屋	Empty Room
+room.2.3	ネリーの部屋	Nelly's Room
+room.2.4	シルファの部屋	Silfa's Room
+room.2.5	セシルの部屋	Cecile's Room
+room.2.6	パティの部屋	Patty's Room
+room.3.0	アリシアの部屋	Alicia's Room
+room.3.1	ルルの部屋	Lulu's Room
+room.3.2	チロルの部屋	Tirol's Room
+room.5	空き部屋	Empty Room
+room.6	ヒースクリフの部屋	Heathcliff's Room
+days.s	目的地まで　／　日	Days to arrival
+ship.17	第244部隊所属飛空挺/アリステア・ベイル	Airship of Platoon 244/Alistair Vale
+ship.18	古代文明発掘艇/箱船 エルセリオン	Excavated from an Ancient Civilization/Ark Elserion
+logo.takara	株式会社タカラ	TAKARA/Co., Ltd.

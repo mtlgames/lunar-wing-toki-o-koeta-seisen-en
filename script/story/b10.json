@@ -8,7 +8,7 @@
    "scene": "#SI_RE01",
    "speaker": "レシオン",
    "jp": "（ここに帰ってくると、最初の戦い\nを思い出すなあ）",
-   "en": "",
+   "en": "(Coming back here reminds me of our first battle.)",
    "layout": [
     [
      0,
@@ -33,7 +33,7 @@
    "scene": "#SI_RE01",
    "speaker": "レシオン",
    "jp": "（隊員にボイコットされまくって、\nセシルが来てくれて、団長とパティ\nと会って……）",
-   "en": "",
+   "en": "(My platoon ditched me, then Cecile showed up, and then the Commander came with Patty...)",
    "layout": [
     [
      0,
@@ -58,7 +58,7 @@
    "scene": "#SI_RE01",
    "speaker": "レシオン",
    "jp": "（あの頃に比べると、俺も少しは\n強くなったのかな）",
-   "en": "",
+   "en": "(I wonder if I've gotten a little stronger since those days.)",
    "layout": [
     [
      0,
@@ -83,7 +83,7 @@
    "scene": "#SI_RE01",
    "speaker": "レシオン",
    "jp": "（団長にはかなわないかもしれない\nけれど、だけど、俺がしっかりしな\nいと…みんなを守らないと……）",
-   "en": "",
+   "en": "(I may be no match for the Commander, but it's up to me... I have to protect everyone...)",
    "layout": [
     [
      0,
@@ -108,7 +108,7 @@
    "scene": "#SI_RE01",
    "speaker": "レシオン",
    "jp": "（親父はすごく腕のたつ男だったっ\nて団長やアリシアから聞くけど）",
-   "en": "",
+   "en": "(The Commander and Alicia both tell me my old man was incredibly skilled.)",
    "layout": [
     [
      0,
@@ -133,7 +133,7 @@
    "scene": "#SI_RE01",
    "speaker": "レシオン",
    "jp": "（俺は追いつけているのかな……\n親父にそんなの聞くわけにいかな\nいか……）",
-   "en": "",
+   "en": "(Am I catching up to him...? Well, it's not like I can ask my old man that...)",
    "layout": [
     [
      0,
@@ -158,7 +158,7 @@
    "scene": "#SI_RE01",
    "speaker": "レシオン",
    "jp": "（でも、負けたくない……負ける\nわけにはいかないんだ）",
-   "en": "",
+   "en": "(But I don't want to lose... I can't afford to lose.)",
    "layout": [
     [
      0,
@@ -183,7 +183,7 @@
    "scene": "#SI_RE01",
    "speaker": "レシオン",
    "jp": "ふう……\nあれ？　なんだこの光は……",
-   "en": "",
+   "en": "Phew... Huh? What's this light...?",
    "layout": [
     [
      1,
@@ -208,7 +208,7 @@
    "scene": "#SI_RE01",
    "speaker": "レシオン",
    "jp": "うわ…集まってきた……オーブ？\nこれはオーブじゃないか！　親父な\nのか、これは……",
-   "en": "",
+   "en": "Whoa... it's gathering... An Orb? This is an Orb! Is this you, Dad...?",
    "layout": [
     [
      1,
@@ -233,7 +233,7 @@
    "scene": "#SI_RE01",
    "speaker": "セシル",
    "jp": "ねぇねぇ、もう行くよー。",
-   "en": "",
+   "en": "Hey, hey, we're leaving!",
    "layout": [
     [
      1,
@@ -258,7 +258,7 @@
    "scene": "#SI_RE01",
    "speaker": "レシオン",
    "jp": "ああ、今行く。",
-   "en": "",
+   "en": "Yeah, I'm coming.",
    "layout": [
     [
      1,
@@ -283,7 +283,7 @@
    "scene": "#SI_RE02",
    "speaker": "レシオン",
    "jp": "ここは…温泉が湧いているのか…",
-   "en": "",
+   "en": "There's... a hot spring here...",
    "layout": [
     [
      1,
@@ -308,7 +308,7 @@
    "scene": "#SI_RE02",
    "speaker": "パティ",
    "jp": "わーい温泉だ、温泉だー！！\n少年、入ろ！！",
-   "en": "",
+   "en": "Yaaay, a hot spring! A hot spring! Kid, let's get in!",
    "layout": [
     [
      1,
@@ -333,7 +333,7 @@
    "scene": "#SI_RE02",
    "speaker": "レシオン",
    "jp": "残念だけどそんな暇はないよ。",
-   "en": "",
+   "en": "Sorry, but we don't have time for that.",
    "layout": [
     [
      1,
@@ -358,7 +358,7 @@
    "scene": "#SI_RE02",
    "speaker": "パティ",
    "jp": "えー。せっかくの温泉なのに……",
-   "en": "",
+   "en": "Awww. But it's a hot spriiing...",
    "layout": [
     [
      1,
@@ -383,7 +383,7 @@
    "scene": "#SI_RE02",
    "speaker": "レシオン",
    "jp": "ほら、行くぞ。",
-   "en": "",
+   "en": "Come on, let's go.",
    "layout": [
     [
      1,
@@ -408,7 +408,7 @@
    "scene": "#SI_RE03",
    "speaker": "レシオン",
    "jp": "やっぱ……",
-   "en": "",
+   "en": "You know, maybe...",
    "layout": [
     [
      1,
@@ -433,7 +433,7 @@
    "scene": "#SI_RE03",
    "speaker": "パティ",
    "jp": "ねぇ、実は少年が一番入りたいん\nじゃないのー？",
-   "en": "",
+   "en": "Hey, aren't you really the one who wants to get in the most, Kiiid?",
    "layout": [
     [
      1,
@@ -458,7 +458,7 @@
    "scene": "#SI_RE03",
    "speaker": "レシオン",
    "jp": "え、そ……そんな事は……",
-   "en": "",
+   "en": "Huh? N... no, that's not...",
    "layout": [
     [
      1,
@@ -483,7 +483,7 @@
    "scene": "#SI_RE03",
    "speaker": "パティ",
    "jp": "！　少年、だれか入ってるよ。\n……こっちにくる！",
-   "en": "",
+   "en": "Ah! Kid, somebody's in there. ...They're coming this way!",
    "layout": [
     [
      1,
@@ -508,7 +508,7 @@
    "scene": "#SI_RE03",
    "speaker": "レシオン",
    "jp": "だ、だれだ！？",
-   "en": "",
+   "en": "Wh-who's there!?",
    "layout": [
     [
      1,
@@ -533,7 +533,7 @@
    "scene": "#SI_RE03",
    "speaker": "ヒースクリフ",
    "jp": "よう、先に入っていたぞ。いい湯\nだった。ハハハハハ！！",
-   "en": "",
+   "en": "Ah, there you are. I went in ahead of you. The water was excellent. Ha ha ha ha ha!",
    "layout": [
     [
      1,
@@ -558,7 +558,7 @@
    "scene": "#SI_RE03",
    "speaker": "ルシオン",
    "jp": "団長……？",
-   "en": "",
+   "en": "Commander...?",
    "layout": [
     [
      1,
@@ -583,7 +583,7 @@
    "scene": "#SI_RE03",
    "speaker": "パティ",
    "jp": "お、お兄様……",
-   "en": "",
+   "en": "B-Big Brother...",
    "layout": [
     [
      1,
@@ -608,7 +608,7 @@
    "scene": "#SI_RE03",
    "speaker": "ヒースクリフ",
    "jp": "戻っているぞ、ごゆっくり。",
-   "en": "",
+   "en": "I shall be on the ship. Take your time.",
    "layout": [
     [
      1,
@@ -633,7 +633,7 @@
    "scene": "#SI_RE03",
    "speaker": "パティ",
    "jp": "えーと……入ってく？",
-   "en": "",
+   "en": "Ummm... wanna get in?",
    "layout": [
     [
      1,
@@ -658,7 +658,7 @@
    "scene": "#SI_RE03",
    "speaker": "レシオン",
    "jp": "いい……なんかそんな気無くなっ\nた。",
-   "en": "",
+   "en": "No... Somehow I'm not in the mood anymore.",
    "layout": [
     [
      1,
@@ -683,7 +683,7 @@
    "scene": "#SI_RE03",
    "speaker": "レシオン",
    "jp": "（だ、団長って一体……）",
-   "en": "",
+   "en": "(Wh-what kind of man is the Commander...?)",
    "layout": [
     [
      0,
@@ -708,7 +708,7 @@
    "scene": "#SI_RE04",
    "speaker": "レシオン",
    "jp": "やっぱり、温泉に入るのもいいか\nもな、息抜きに。",
-   "en": "",
+   "en": "You know, maybe a dip in the hot spring wouldn't be so bad. Just to unwind.",
    "layout": [
     [
      1,
@@ -733,7 +733,7 @@
    "scene": "#SI_RE04",
    "speaker": "パティ",
    "jp": "やった、少年いいぞー。そうこな\nくっちゃ、ひゅーひゅー！",
-   "en": "",
+   "en": "Yesss! Way to go, Kid! Now you're talking! Woo-hoo!",
    "layout": [
     [
      1,
@@ -758,7 +758,7 @@
    "scene": "#SI_RE04",
    "speaker": "レシオン",
    "jp": "て……やっぱり何かいるぞ！",
-   "en": "",
+   "en": "Wait... there is something in there!",
    "layout": [
     [
      1,
@@ -783,7 +783,7 @@
    "scene": "#SI_RE04",
    "speaker": "パティ",
    "jp": "むー。やっぱり温泉はお預けなの\nね。",
-   "en": "",
+   "en": "Hmph. So the hot spring's gonna have to wait after all.",
    "layout": [
     [
      1,
@@ -808,7 +808,7 @@
    "scene": "#SI_RE05",
    "speaker": "レシオン",
    "jp": "異常はないようだな……",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems...",
    "layout": [
     [
      1,
@@ -833,7 +833,7 @@
    "scene": "#SI_RE16",
    "speaker": "レシオン",
    "jp": "（一通り船内を見て回ったし、今日\nは休むとするか）",
-   "en": "",
+   "en": "(I've had a look around the whole ship. Maybe I should call it a day.)",
    "layout": [
     [
      0,
@@ -858,7 +858,7 @@
    "scene": "#SI_RE16",
    "speaker": null,
    "jp": "眠る\n眠らない",
-   "en": "",
+   "en": "Go to sleep\\nStay up",
    "layout": [
     [
      4,
@@ -878,7 +878,7 @@
    "scene": "#SI_RE16",
    "speaker": "レシオン",
    "jp": "ふう、寝るとするか……おーい、\nネリー！　俺は一休みするからな、\n後は頼むぞー！",
-   "en": "",
+   "en": "Phew, time for bed... Heeey, Nelly! I'm going to get some rest. You take over from here!",
    "layout": [
     [
      1,
@@ -903,7 +903,7 @@
    "scene": "#SI_RE16",
    "speaker": "ネリー",
    "jp": "はいはーい、まっかせておいてく\nださーい。目的地に着いたらお知ら\nせしますねー。",
-   "en": "",
+   "en": "Okaaay! Leave it to Nelly-san! She'll let you know when we reach our destinaaation!",
    "layout": [
     [
      1,
@@ -928,7 +928,7 @@
    "scene": "#SI_RE16",
    "speaker": "ネリー",
    "jp": "もう少し見て回るか……",
-   "en": "",
+   "en": "Guess I'll look around a little more...",
    "layout": [
     [
      1,
@@ -953,7 +953,7 @@
    "scene": "#SI_RE17",
    "speaker": "レシオン",
    "jp": "異常はないようだな……",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems...",
    "layout": [
     [
      1,
@@ -978,7 +978,7 @@
    "scene": "#SI_RE18",
    "speaker": "レシオン",
    "jp": "異常はないようだな……",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems...",
    "layout": [
     [
      1,
@@ -1003,7 +1003,7 @@
    "scene": "#SI_RE19",
    "speaker": "レシオン",
    "jp": "異常はないようだな……",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems...",
    "layout": [
     [
      1,
@@ -1028,7 +1028,7 @@
    "scene": "#SI_RE20",
    "speaker": "レシオン",
    "jp": "異常はないようだな……",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems...",
    "layout": [
     [
      1,
@@ -1053,7 +1053,7 @@
    "scene": "#SI_RE21",
    "speaker": "レシオン",
    "jp": "異常はないようだな……",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems...",
    "layout": [
     [
      1,
@@ -1078,7 +1078,7 @@
    "scene": "#SI_RE22",
    "speaker": "レシオン",
    "jp": "異常はないようだな……",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems...",
    "layout": [
     [
      1,
@@ -1103,7 +1103,7 @@
    "scene": "#SI_RE23",
    "speaker": "レシオン",
    "jp": "異常はないようだな……",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems...",
    "layout": [
     [
      1,
@@ -1128,7 +1128,7 @@
    "scene": "#SI_RE24",
    "speaker": "レシオン",
    "jp": "異常はないようだな……",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems...",
    "layout": [
     [
      1,
@@ -1153,7 +1153,7 @@
    "scene": "#SI_RE25",
    "speaker": "レシオン",
    "jp": "異常はないようだな……",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems...",
    "layout": [
     [
      1,
@@ -1178,7 +1178,7 @@
    "scene": "#SI_RE26",
    "speaker": "レシオン",
    "jp": "異常はないようだな……",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems...",
    "layout": [
     [
      1,
@@ -1203,7 +1203,7 @@
    "scene": "#SI_RE27",
    "speaker": "レシオン",
    "jp": "異常はないようだな……",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems...",
    "layout": [
     [
      1,
@@ -1228,7 +1228,7 @@
    "scene": "#SI_RE28",
    "speaker": "レシオン",
    "jp": "異常はないようだな……",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems...",
    "layout": [
     [
      1,
@@ -1253,7 +1253,7 @@
    "scene": "#SI_RE29",
    "speaker": "レシオン",
    "jp": "異常はないようだな……",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems...",
    "layout": [
     [
      1,
@@ -1278,7 +1278,7 @@
    "scene": "#SI_RE30",
    "speaker": "レシオン",
    "jp": "異常はないようだな……",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems...",
    "layout": [
     [
      1,
@@ -1303,7 +1303,7 @@
    "scene": "#SI_RE31",
    "speaker": "レシオン",
    "jp": "異常はないようだな……",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems...",
    "layout": [
     [
      1,
@@ -1328,7 +1328,7 @@
    "scene": "#SI_RE32",
    "speaker": "レシオン",
    "jp": "異常はないようだな……",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems...",
    "layout": [
     [
      1,
@@ -1353,7 +1353,7 @@
    "scene": "#SI_RE33",
    "speaker": "レシオン",
    "jp": "異常はないようだな……",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems...",
    "layout": [
     [
      1,
@@ -1378,7 +1378,7 @@
    "scene": "#SI_RE34",
    "speaker": "レシオン",
    "jp": "ここにはすでに用事はない。\n危険を冒す必要もないので戻る\nとしよう。",
-   "en": "",
+   "en": "We have no more business here. There's no need to take any risks, so let's head back.",
    "layout": [
     [
      1,
@@ -1403,7 +1403,7 @@
    "scene": "#SI_RE35",
    "speaker": "レシオン",
    "jp": "特に異常は無いようだ。補給を済\nませて移動するとしよう。",
-   "en": "",
+   "en": "Nothing out of the ordinary, it seems. Let's resupply and move on.",
    "layout": [
     [
      1,

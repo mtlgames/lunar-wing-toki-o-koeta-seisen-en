@@ -8,7 +8,7 @@
    "scene": "#SI_NE01",
    "speaker": "ネリー",
    "jp": "ここで質問でーす！　リーダーが\n心に秘めた女性って、どなたなんで\nすかー？　凄く知りたいでーす。",
-   "en": "",
+   "en": "Question tiiime! Who is the lady in your heart, Leader? Nelly-san really wants to know!",
    "layout": [
     [
      1,
@@ -33,7 +33,7 @@
    "scene": "#SI_NE01",
    "speaker": "レシオン",
    "jp": "わあ！　びっくりするじゃないか\nネリー。",
-   "en": "",
+   "en": "Whoa! Don't scare me like that, Nelly.",
    "layout": [
     [
      1,
@@ -58,7 +58,7 @@
    "scene": "#SI_NE01",
    "speaker": "ネリー",
    "jp": "ぶしつけだとは思いますけどー…\nで、誰なんですかー？",
-   "en": "",
+   "en": "Nelly-san knows it's a forward question, buuut... who is it?",
    "layout": [
     [
      1,
@@ -83,7 +83,7 @@
    "scene": "#SI_NE01",
    "speaker": "レシオン",
    "jp": "う、ううん……そうだな……",
-   "en": "",
+   "en": "U-uhh... Let me think...",
    "layout": [
     [
      1,
@@ -108,7 +108,7 @@
    "scene": "#SI_NE01",
    "speaker": null,
    "jp": "シルファ\nセシル\nパティ\nルル\nチロル\nアリシア\nよくわからない",
-   "en": "",
+   "en": "Silfa\\nCecile\\nPatty\\nLulu\\nTirol\\nAlicia\\nI'm not sure",
    "layout": [
     [
      3,
@@ -148,7 +148,7 @@
    "scene": "#SI_NE01",
    "speaker": "ネリー",
    "jp": "あ……そうなんですかー。いいこ\nと聞いちゃいましたー。",
-   "en": "",
+   "en": "Oh... is that sooo? Nelly-san just heard something goood!",
    "layout": [
     [
      1,
@@ -173,7 +173,7 @@
    "scene": "#SI_NE01",
    "speaker": "ネリー",
    "jp": "あ……そうなんですかー。いいこ\nと聞いちゃいましたー。",
-   "en": "",
+   "en": "Oh... is that sooo? Nelly-san just heard something goood!",
    "layout": [
     [
      1,
@@ -198,7 +198,7 @@
    "scene": "#SI_NE01",
    "speaker": "ネリー",
    "jp": "あ……そうなんですかー。いいこ\nと聞いちゃいましたー。",
-   "en": "",
+   "en": "Oh... is that sooo? Nelly-san just heard something goood!",
    "layout": [
     [
      1,
@@ -223,7 +223,7 @@
    "scene": "#SI_NE01",
    "speaker": "ネリー",
    "jp": "あ……そうなんですかー。いいこ\nと聞いちゃいましたー。",
-   "en": "",
+   "en": "Oh... is that sooo? Nelly-san just heard something goood!",
    "layout": [
     [
      1,
@@ -248,7 +248,7 @@
    "scene": "#SI_NE01",
    "speaker": "ネリー",
    "jp": "あ……そうなんですかー。いいこ\nと聞いちゃいましたー。",
-   "en": "",
+   "en": "Oh... is that sooo? Nelly-san just heard something goood!",
    "layout": [
     [
      1,
@@ -273,7 +273,7 @@
    "scene": "#SI_NE01",
    "speaker": "ネリー",
    "jp": "あ……そうなんですかー。いいこ\nと聞いちゃいましたー。",
-   "en": "",
+   "en": "Oh... is that sooo? Nelly-san just heard something goood!",
    "layout": [
     [
      1,
@@ -298,7 +298,7 @@
    "scene": "#SI_NE01",
    "speaker": "ネリー",
    "jp": "あ……そうなんですかー。いいこ\nと聞いちゃいましたー。",
-   "en": "",
+   "en": "Oh... is that sooo? Nelly-san just heard something goood!",
    "layout": [
     [
      1,
@@ -323,7 +323,7 @@
    "scene": "#SI_NE02",
    "speaker": "レシオン",
    "jp": "（お、プールに誰かいるぞ、これ\nはひょっとして……）",
-   "en": "",
+   "en": "(Oh, there's someone in the pool. Could this be...)",
    "layout": [
     [
      1,
@@ -348,7 +348,7 @@
    "scene": "#SI_NE02",
    "speaker": "ネリー",
    "jp": "あー！　リーダー、こんな所で\n会うなんて奇遇ですねー。",
-   "en": "",
+   "en": "Aaah! Leader! What a coincidence, meeting you in a place like this!",
    "layout": [
     [
      1,
@@ -373,7 +373,7 @@
    "scene": "#SI_NE02",
    "speaker": "レシオン",
    "jp": "ネ、ネ、ネリー？　お前……？",
-   "en": "",
+   "en": "N-N-Nelly? Is that you...?",
    "layout": [
     [
      1,
@@ -398,7 +398,7 @@
    "scene": "#SI_NE02",
    "speaker": "ネリー",
    "jp": "他の方でなくて申し訳ありませー\nん。",
-   "en": "",
+   "en": "Nelly-san is sooorry for not being somebody else.",
    "layout": [
     [
      1,
@@ -423,7 +423,7 @@
    "scene": "#SI_NE02",
    "speaker": "ネリー",
    "jp": "プールにいるからにはネリーさん\nもこういう恰好したほうがいいと思\nいましたー。",
-   "en": "",
+   "en": "Since this is the pool, Nelly-san thought she'd better dress the part, tooo!",
    "layout": [
     [
      1,
@@ -448,7 +448,7 @@
    "scene": "#SI_NE02",
    "speaker": "レシオン",
    "jp": "お、お前って、水着にもなれるの\nか！？",
-   "en": "",
+   "en": "Y-you can even change into a swimsuit!?",
    "layout": [
     [
      1,
@@ -473,7 +473,7 @@
    "scene": "#SI_NE02",
    "speaker": "ネリー",
    "jp": "あ、ひょっとして、リーダー今ム\nムムな気持ちになってませんかー？",
-   "en": "",
+   "en": "Oh, Leader, are you maybe having 'hmmm' sorts of feelings right nowww?",
    "layout": [
     [
      1,
@@ -498,7 +498,7 @@
    "scene": "#SI_NE02",
    "speaker": "レシオン",
    "jp": "い…いやびっくりしただけだよ…",
-   "en": "",
+   "en": "N-no... You just surprised me, that's all...",
    "layout": [
     [
      1,
@@ -523,7 +523,7 @@
    "scene": "#SI_NE02",
    "speaker": "ネリー",
    "jp": "あ、そうだ。ネリーさん泳ぐこと\nも出来るんですよー。水しぶきは立\nちませんけどー。",
-   "en": "",
+   "en": "Oh, that's right! Nelly-san can swim, tooo! There's no splash, though.",
    "layout": [
     [
      1,
@@ -548,7 +548,7 @@
    "scene": "#SI_NE02",
    "speaker": "ネリー",
    "jp": "ほらーすごいでしょー。",
-   "en": "",
+   "en": "Seee? Isn't it amazing?",
    "layout": [
     [
      1,
@@ -573,7 +573,7 @@
    "scene": "#SI_NE02",
    "speaker": "レシオン",
    "jp": "（本当だ、恰好だけは泳いでる。\n……なんか不思議な光景）",
-   "en": "",
+   "en": "(She's right. She certainly looks like she's swimming... What a weird sight.)",
    "layout": [
     [
      0,
@@ -598,7 +598,7 @@
    "scene": "#SI_NE02",
    "speaker": "ネリー",
    "jp": "ちゃんと見てますかーリーダー！\nネリーさんの水着はめったに拝めま\nせんよー！",
-   "en": "",
+   "en": "Are you watching properly, Leaderrr? You hardly ever get to see Nelly-san in a swimsuit!",
    "layout": [
     [
      1,
@@ -623,7 +623,7 @@
    "scene": "#SI_NE02",
    "speaker": "レシオン",
    "jp": "（ムムム……）",
-   "en": "",
+   "en": "(Hmmm...)",
    "layout": [
     [
      0,
@@ -648,7 +648,7 @@
    "scene": "#SI_NE03",
    "speaker": "ネリー",
    "jp": "あ、リーダーだ。ネリーさんに何\nかごようですかー。",
-   "en": "",
+   "en": "Oh, it's Leader! Do you need Nelly-san for somethiiing?",
    "layout": [
     [
      1,
@@ -673,7 +673,7 @@
    "scene": "#SI_NE03",
    "speaker": "プルプル",
    "jp": "プル？",
-   "en": "",
+   "en": "Wob?",
    "layout": [
     [
      1,
@@ -698,7 +698,7 @@
    "scene": "#SI_NE03",
    "speaker": "レシオン",
    "jp": "いや、見回りなんだけど……",
-   "en": "",
+   "en": "No, I'm just making my rounds...",
    "layout": [
     [
      1,
@@ -723,7 +723,7 @@
    "scene": "#SI_NE03",
    "speaker": "ネリー",
    "jp": "航海はいつもどおり順調でーす。\nじゅんぷうまんぱんってやつでー\nす。",
-   "en": "",
+   "en": "The voyage is going well, same as always! It's smooth saaailing, as they say!",
    "layout": [
     [
      1,
@@ -748,7 +748,7 @@
    "scene": "#SI_NE03",
    "speaker": "レシオン",
    "jp": "そうか、しっかりな。",
-   "en": "",
+   "en": "Good. Keep it up.",
    "layout": [
     [
      1,
@@ -773,7 +773,7 @@
    "scene": "#SI_NE03",
    "speaker": "ネリー",
    "jp": "がってんだぁー。",
-   "en": "",
+   "en": "You got iiit!",
    "layout": [
     [
      1,
@@ -798,7 +798,7 @@
    "scene": "#SI_NE03",
    "speaker": "プルプル",
    "jp": "プルプルー！",
-   "en": "",
+   "en": "Wobble-wobble!",
    "layout": [
     [
      1,
@@ -823,7 +823,7 @@
    "scene": "#SI_NE04",
    "speaker": "ネリー",
    "jp": "リーダー、目的地に着きました\nよー。リーダー？",
-   "en": "",
+   "en": "Leader, we've reached our destinaaation! Leader?",
    "layout": [
     [
      1,
@@ -848,7 +848,7 @@
    "scene": "#SM_NE01",
    "speaker": "ネリー",
    "jp": "あー、リーダーすみませーん。\nネリーさんは最適化の時間なので、\n遊べないんですー。",
-   "en": "",
+   "en": "Aaah, sorry, Leader! It's Nelly-san's optimization time, so she can't plaaay.",
    "layout": [
     [
      1,
@@ -873,7 +873,7 @@
    "scene": "#SM_NE02",
    "speaker": "ネリー",
    "jp": "あ、リーダーだ。ネリーさんに何\nかごようですかー。",
-   "en": "",
+   "en": "Oh, it's Leader! Do you need Nelly-san for somethiiing?",
    "layout": [
     [
      1,
@@ -898,7 +898,7 @@
    "scene": "#SM_NE02",
    "speaker": "プルプル",
    "jp": "プル？",
-   "en": "",
+   "en": "Wob?",
    "layout": [
     [
      1,
@@ -923,7 +923,7 @@
    "scene": "#SM_NE02",
    "speaker": "レシオン",
    "jp": "いや、見回りなんだけど……",
-   "en": "",
+   "en": "No, I'm just making my rounds...",
    "layout": [
     [
      1,
@@ -948,7 +948,7 @@
    "scene": "#SM_NE02",
    "speaker": "ネリー",
    "jp": "航海はいつもどおり順調でーす。\nじゅんぷうまんぱんってやつでー\nす。",
-   "en": "",
+   "en": "The voyage is going well, same as always! It's smooth saaailing, as they say!",
    "layout": [
     [
      1,
@@ -973,7 +973,7 @@
    "scene": "#SM_NE02",
    "speaker": "レシオン",
    "jp": "そうか、しっかりな。",
-   "en": "",
+   "en": "Good. Keep it up.",
    "layout": [
     [
      1,
@@ -998,7 +998,7 @@
    "scene": "#SM_NE02",
    "speaker": "ネリー",
    "jp": "がってんだぁー。",
-   "en": "",
+   "en": "You got iiit!",
    "layout": [
     [
      1,
@@ -1023,7 +1023,7 @@
    "scene": "#SM_NE02",
    "speaker": "プルプル",
    "jp": "プルプルー！",
-   "en": "",
+   "en": "Wobble-wobble!",
    "layout": [
     [
      1,
@@ -1048,7 +1048,7 @@
    "scene": "#SM_NE03",
    "speaker": "ネリー",
    "jp": "あ、リーダーだ。ネリーさんに何\nかごようですかー。",
-   "en": "",
+   "en": "Oh, it's Leader! Do you need Nelly-san for somethiiing?",
    "layout": [
     [
      1,
@@ -1073,7 +1073,7 @@
    "scene": "#SM_NE03",
    "speaker": "プルプル",
    "jp": "プル？",
-   "en": "",
+   "en": "Wob?",
    "layout": [
     [
      1,
@@ -1098,7 +1098,7 @@
    "scene": "#SM_NE03",
    "speaker": "レシオン",
    "jp": "いや、見回りなんだけど……",
-   "en": "",
+   "en": "No, I'm just making my rounds...",
    "layout": [
     [
      1,
@@ -1123,7 +1123,7 @@
    "scene": "#SM_NE03",
    "speaker": "ネリー",
    "jp": "航海はいつもどおり順調でーす。\nじゅんぷうまんぱんってやつでー\nす。",
-   "en": "",
+   "en": "The voyage is going well, same as always! It's smooth saaailing, as they say!",
    "layout": [
     [
      1,
@@ -1148,7 +1148,7 @@
    "scene": "#SM_NE03",
    "speaker": "レシオン",
    "jp": "そうか、しっかりな。",
-   "en": "",
+   "en": "Good. Keep it up.",
    "layout": [
     [
      1,
@@ -1173,7 +1173,7 @@
    "scene": "#SM_NE03",
    "speaker": "ネリー",
    "jp": "がってんだぁー。",
-   "en": "",
+   "en": "You got iiit!",
    "layout": [
     [
      1,
@@ -1198,7 +1198,7 @@
    "scene": "#SM_NE03",
    "speaker": "プルプル",
    "jp": "プルプルー！",
-   "en": "",
+   "en": "Wobble-wobble!",
    "layout": [
     [
      1,

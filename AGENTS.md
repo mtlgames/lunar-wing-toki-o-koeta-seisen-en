@@ -6,6 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Once per clone: `git config core.hooksPath tools/hooks`
 - Build:    `python -X utf8 tools/build.py`        -> build/lunar_wing_en.cue + .bin (checks the dump against `rom.sha1` first; `--identity` must reproduce the dump)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Text and graphics: `python -X utf8 tools/check_translation.py` (phase 6 check); redraw with `tools/gfx.py`, `tools/staffroll.py` (texts in `gfx/*.tsv`); text fixes `tools/batches.py fix FILE`, reviews `tools/review.py`
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase 0 check, boots the original disc)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/lunar_wing_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/lunar_wing_en.cue --out work/qa/warp --debugger --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 1500 --sheet` (names: `tools/debug/scenes.tsv`; never ask the user to play to a scene)

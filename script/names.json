@@ -5,7 +5,7 @@
    "id": "name:00:00020",
    "box": "name",
    "jp": "レシオン",
-   "en": "",
+   "en": "Resion",
    "prefix": "#N",
    "at": [
     32,
@@ -1345,7 +1345,7 @@
    "id": "place:00:0002c",
    "box": "place",
    "jp": "隊長室",
-   "en": "",
+   "en": "Captain's Room",
    "prefix": "#L",
    "at": [
     44,
@@ -1405,7 +1405,7 @@
    "id": "place:00:0055c",
    "box": "place",
    "jp": "操舵室",
-   "en": "",
+   "en": "Bridge",
    "prefix": "#L",
    "at": [
     1372,
@@ -1459,7 +1459,7 @@
    "id": "place:00:00748",
    "box": "place",
    "jp": "食堂",
-   "en": "",
+   "en": "Mess Hall",
    "prefix": "#L",
    "at": [
     1864,
@@ -1478,7 +1478,7 @@
    "id": "place:00:00932",
    "box": "place",
    "jp": "作戦室",
-   "en": "",
+   "en": "Briefing Room",
    "prefix": "#L",
    "at": [
     2354,
@@ -1499,7 +1499,7 @@
    "id": "place:00:00aae",
    "box": "place",
    "jp": "機関室",
-   "en": "",
+   "en": "Engine Room",
    "prefix": "#L",
    "at": [
     2734,
@@ -1514,7 +1514,7 @@
    "id": "place:00:00c2a",
    "box": "place",
    "jp": "中央通路",
-   "en": "",
+   "en": "Main Corridor",
    "prefix": "#L",
    "at": [
     3114,
@@ -1532,7 +1532,7 @@
    "id": "place:00:00d38",
    "box": "place",
    "jp": "資料室",
-   "en": "",
+   "en": "Archives",
    "prefix": "#L",
    "at": [
     3384,
@@ -1551,7 +1551,7 @@
    "id": "place:00:00eb4",
    "box": "place",
    "jp": "プール",
-   "en": "",
+   "en": "Pool",
    "prefix": "#L",
    "at": [
     3764,
@@ -1569,7 +1569,7 @@
    "id": "place:00:010b8",
    "box": "place",
    "jp": "船室",
-   "en": "",
+   "en": "Cabin",
    "prefix": "#L",
    "at": [
     4280
@@ -1579,7 +1579,7 @@
    "id": "place:00:01232",
    "box": "place",
    "jp": "甲板",
-   "en": "",
+   "en": "Deck",
    "prefix": "#L",
    "at": [
     4658,
@@ -1608,7 +1608,7 @@
    "id": "name:00:01458",
    "box": "name",
    "jp": "ネリー",
-   "en": "",
+   "en": "Nelly",
    "prefix": "#N",
    "at": [
     5208,
@@ -1742,7 +1742,7 @@
    "id": "name:00:016c0",
    "box": "name",
    "jp": "プルプル",
-   "en": "",
+   "en": "Wobbles",
    "prefix": "#N",
    "at": [
     5824,
@@ -1777,7 +1777,7 @@
    "id": "place:00:0201a",
    "box": "place",
    "jp": "マサラク",
-   "en": "",
+   "en": "Masarak",
    "prefix": "#L",
    "at": [
     8218,
@@ -1795,7 +1795,7 @@
    "id": "name:00:02186",
    "box": "name",
    "jp": "騎士マグテツ",
-   "en": "",
+   "en": "Sir Magtetsu",
    "prefix": "#N",
    "at": [
     8582,
@@ -1812,7 +1812,7 @@
    "id": "name:00:0231a",
    "box": "name",
    "jp": "騎士ヤコブ",
-   "en": "",
+   "en": "Sir Jacob",
    "prefix": "#N",
    "at": [
     8986,
@@ -1825,7 +1825,7 @@
    "id": "name:00:0315a",
    "box": "name",
    "jp": "セシル",
-   "en": "",
+   "en": "Cecile",
    "prefix": "#N",
    "at": [
     12634,
@@ -2196,7 +2196,7 @@
    "id": "place:00:040fc",
    "box": "place",
    "jp": "カーラント",
-   "en": "",
+   "en": "Carlant",
    "prefix": "#L",
    "at": [
     16636,
@@ -2207,7 +2207,7 @@
    "id": "place:00:04b4c",
    "box": "place",
    "jp": "ルセナ",
-   "en": "",
+   "en": "Lucena",
    "prefix": "#L",
    "at": [
     19276,
@@ -2223,7 +2223,7 @@
    "id": "name:00:04cd6",
    "box": "name",
    "jp": "パティ",
-   "en": "",
+   "en": "Patty",
    "prefix": "#N",
    "at": [
     19670,
@@ -2545,7 +2545,7 @@
    "id": "name:00:04d58",
    "box": "name",
    "jp": "ヒースクリフ",
-   "en": "",
+   "en": "Heathcliff",
    "prefix": "#N",
    "at": [
     19800,
@@ -2640,7 +2640,7 @@
    "id": "name:00:05f2e",
    "box": "name",
    "jp": "部下",
-   "en": "",
+   "en": "Subordinate",
    "prefix": "#N",
    "at": [
     24366,
@@ -2651,7 +2651,7 @@
    "id": "name:00:0613e",
    "box": "name",
    "jp": "一同",
-   "en": "",
+   "en": "Everyone",
    "prefix": "#N",
    "at": [
     24894,
@@ -2669,7 +2669,7 @@
    "id": "place:00:0677a",
    "box": "place",
    "jp": "ボドニー",
-   "en": "",
+   "en": "Bodny",
    "prefix": "#L",
    "at": [
     26490,
@@ -2685,7 +2685,7 @@
    "id": "place:00:06d9e",
    "box": "place",
    "jp": "カノセパーロ",
-   "en": "",
+   "en": "Canosepalo",
    "prefix": "#L",
    "at": [
     28062,
@@ -2702,7 +2702,7 @@
    "id": "name:00:073b8",
    "box": "name",
    "jp": "ルル",
-   "en": "",
+   "en": "Lulu",
    "prefix": "#N",
    "at": [
     29624,
@@ -2994,7 +2994,7 @@
    "id": "place:00:081a2",
    "box": "place",
    "jp": "テオドール",
-   "en": "",
+   "en": "Theodor",
    "prefix": "#L",
    "at": [
     33186
@@ -3004,7 +3004,7 @@
    "id": "name:00:08230",
    "box": "name",
    "jp": "ベルガード兵１",
-   "en": "",
+   "en": "Belgard Man 1",
    "prefix": "#N",
    "at": [
     33328,
@@ -3015,7 +3015,7 @@
    "id": "place:00:08242",
    "box": "place",
    "jp": "テオドール平原",
-   "en": "",
+   "en": "Theodor Plain",
    "prefix": "#L",
    "at": [
     33346,
@@ -3032,7 +3032,7 @@
    "id": "name:00:082cc",
    "box": "name",
    "jp": "ベルガード兵２",
-   "en": "",
+   "en": "Belgard Man 2",
    "prefix": "#N",
    "at": [
     33484
@@ -3042,7 +3042,7 @@
    "id": "name:00:084e4",
    "box": "name",
    "jp": "アリシア",
-   "en": "",
+   "en": "Alicia",
    "prefix": "#N",
    "at": [
     34020,
@@ -3318,7 +3318,7 @@
    "id": "name:00:0a845",
    "box": "name",
    "jp": "シルファーナ",
-   "en": "",
+   "en": "Silfana",
    "prefix": "#N",
    "at": [
     43077,
@@ -3587,7 +3587,7 @@
    "id": "name:01:00136",
    "box": "name",
    "jp": "兵士ロルター",
-   "en": "",
+   "en": "Soldier Rolter",
    "prefix": "#N",
    "at": [
     102710,
@@ -3604,7 +3604,7 @@
    "id": "place:01:053cc",
    "box": "place",
    "jp": "リュッツオー",
-   "en": "",
+   "en": "Lutzow",
    "prefix": "#L",
    "at": [
     123852,
@@ -3621,7 +3621,7 @@
    "id": "name:01:05bcc",
    "box": "name",
    "jp": "チロル",
-   "en": "",
+   "en": "Tirol",
    "prefix": "#N",
    "at": [
     125900,
@@ -3968,7 +3968,7 @@
    "id": "place:01:0634c",
    "box": "place",
    "jp": "山道",
-   "en": "",
+   "en": "Mountain Path",
    "prefix": "#L",
    "at": [
     127820,
@@ -3982,7 +3982,7 @@
    "id": "place:01:092dc",
    "box": "place",
    "jp": "アリスト",
-   "en": "",
+   "en": "Arist",
    "prefix": "#L",
    "at": [
     139996,
@@ -4000,7 +4000,7 @@
    "id": "place:01:0bf04",
    "box": "place",
    "jp": "クレイゾン",
-   "en": "",
+   "en": "Crazon",
    "prefix": "#L",
    "at": [
     151300,
@@ -4011,7 +4011,7 @@
    "id": "name:01:0dadc",
    "box": "name",
    "jp": "ベルガードの男",
-   "en": "",
+   "en": "Belgard Man",
    "prefix": "#N",
    "at": [
     158428,
@@ -4022,7 +4022,7 @@
    "id": "name:01:0e9c4",
    "box": "name",
    "jp": "看守",
-   "en": "",
+   "en": "Jailer",
    "prefix": "#N",
    "at": [
     162244,
@@ -4036,7 +4036,7 @@
    "id": "place:01:0e9cc",
    "box": "place",
    "jp": "カターユ",
-   "en": "",
+   "en": "Cataille",
    "prefix": "#L",
    "at": [
     162252,
@@ -4053,7 +4053,7 @@
    "id": "place:01:0fcea",
    "box": "place",
    "jp": "クラハ",
-   "en": "",
+   "en": "Kraha",
    "prefix": "#L",
    "at": [
     167146,
@@ -4070,7 +4070,7 @@
    "id": "name:01:0fd6c",
    "box": "name",
    "jp": "警護隊",
-   "en": "",
+   "en": "Church Guard",
    "prefix": "#N",
    "at": [
     167276
@@ -4080,7 +4080,7 @@
    "id": "name:01:0fdee",
    "box": "name",
    "jp": "マドロヌス",
-   "en": "",
+   "en": "Madronus",
    "prefix": "#N",
    "at": [
     167406,
@@ -4091,7 +4091,7 @@
    "id": "place:02:01ae0",
    "box": "place",
    "jp": "ルードガルド",
-   "en": "",
+   "en": "Rudgard",
    "prefix": "#L",
    "at": [
     211680,
@@ -4109,7 +4109,7 @@
    "id": "place:02:029ec",
    "box": "place",
    "jp": "管制室",
-   "en": "",
+   "en": "Control Room",
    "prefix": "#L",
    "at": [
     215532
@@ -4119,7 +4119,7 @@
    "id": "name:02:02e76",
    "box": "name",
    "jp": "謎少女",
-   "en": "",
+   "en": "Mystery Girl",
    "prefix": "#N",
    "at": [
     216694,
@@ -4131,7 +4131,7 @@
    "id": "name:02:03d1e",
    "box": "name",
    "jp": "ルルル",
-   "en": "",
+   "en": "Lululu",
    "prefix": "#N",
    "at": [
     220446,
@@ -4163,7 +4163,7 @@
    "id": "place:02:05204",
    "box": "place",
    "jp": "ガラリエル",
-   "en": "",
+   "en": "Galariel",
    "prefix": "#L",
    "at": [
     225796,
@@ -4180,7 +4180,7 @@
    "id": "place:02:056b6",
    "box": "place",
    "jp": "ガラサバ",
-   "en": "",
+   "en": "Galasava",
    "prefix": "#L",
    "at": [
     226998,
@@ -4199,7 +4199,7 @@
    "id": "place:02:09166",
    "box": "place",
    "jp": "ククル",
-   "en": "",
+   "en": "Kukul",
    "prefix": "#L",
    "at": [
     242022,
@@ -4218,7 +4218,7 @@
    "id": "name:02:09258",
    "box": "name",
    "jp": "信者１",
-   "en": "",
+   "en": "Believer 1",
    "prefix": "#N",
    "at": [
     242264,
@@ -4230,7 +4230,7 @@
    "id": "name:02:0934a",
    "box": "name",
    "jp": "信者２",
-   "en": "",
+   "en": "Believer 2",
    "prefix": "#N",
    "at": [
     242506
@@ -4240,7 +4240,7 @@
    "id": "place:02:0b9de",
    "box": "place",
    "jp": "ルルの部屋",
-   "en": "",
+   "en": "Lulu's Room",
    "prefix": "#L",
    "at": [
     252382,
@@ -4268,7 +4268,7 @@
    "id": "place:02:144ac",
    "box": "place",
    "jp": "ゼルトサークル",
-   "en": "",
+   "en": "Zelt Circle",
    "prefix": "#L",
    "at": [
     287916,
@@ -4285,7 +4285,7 @@
    "id": "place:03:0002c",
    "box": "place",
    "jp": "地底書庫",
-   "en": "",
+   "en": "Buried Library",
    "prefix": "#L",
    "at": [
     307244,
@@ -4297,7 +4297,7 @@
    "id": "place:03:0570c",
    "box": "place",
    "jp": "イーダ聖教会",
-   "en": "",
+   "en": "Ida Cathedral",
    "prefix": "#L",
    "at": [
     329484,
@@ -4309,7 +4309,7 @@
    "id": "name:03:05794",
    "box": "name",
    "jp": "ウベニケス",
-   "en": "",
+   "en": "Ubenikes",
    "prefix": "#N",
    "at": [
     329620,
@@ -4325,7 +4325,7 @@
    "id": "name:03:05d82",
    "box": "name",
    "jp": "聖騎士",
-   "en": "",
+   "en": "Paladin",
    "prefix": "#N",
    "at": [
     331138,
@@ -4336,7 +4336,7 @@
    "id": "place:03:0918a",
    "box": "place",
    "jp": "リセルカーサ",
-   "en": "",
+   "en": "Liselcarsa",
    "prefix": "#L",
    "at": [
     344458,
@@ -4355,7 +4355,7 @@
    "id": "name:03:0940a",
    "box": "name",
    "jp": "フィレネス",
-   "en": "",
+   "en": "Philenes",
    "prefix": "#N",
    "at": [
     345098,
@@ -4374,7 +4374,7 @@
    "id": "place:04:000ce",
    "box": "place",
    "jp": "ベルガ",
-   "en": "",
+   "en": "Belga",
    "prefix": "#L",
    "at": [
     409806,
@@ -4398,7 +4398,7 @@
    "id": "place:04:00930",
    "box": "place",
    "jp": "倉庫",
-   "en": "",
+   "en": "Storeroom",
    "prefix": "#L",
    "at": [
     411952,
@@ -4410,7 +4410,7 @@
    "id": "place:04:0238c",
    "box": "place",
    "jp": "神のくさび",
-   "en": "",
+   "en": "God's Wedge",
    "prefix": "#L",
    "at": [
     418700,
@@ -4424,7 +4424,7 @@
    "id": "name:04:02726",
    "box": "name",
    "jp": "ゼルアザ",
-   "en": "",
+   "en": "Zelaza",
    "prefix": "#N",
    "at": [
     419622,
@@ -4440,7 +4440,7 @@
    "id": "place:04:05aa2",
    "box": "place",
    "jp": "亜空間",
-   "en": "",
+   "en": "Subspace",
    "prefix": "#L",
    "at": [
     432802
@@ -4450,7 +4450,7 @@
    "id": "name:05:00348",
    "box": "name",
    "jp": "？",
-   "en": "",
+   "en": "?",
    "prefix": "#N",
    "at": [
     512840,
@@ -4467,7 +4467,7 @@
    "id": "name:05:0d768",
    "box": "name",
    "jp": "ミルカ",
-   "en": "",
+   "en": "Mirka",
    "prefix": "#N",
    "at": [
     567144,
@@ -4494,7 +4494,7 @@
    "id": "place:05:0eb44",
    "box": "place",
    "jp": "セシルの部屋",
-   "en": "",
+   "en": "Cecile's Room",
    "prefix": "#L",
    "at": [
     572228,
@@ -4519,7 +4519,7 @@
    "id": "place:05:0f7dd",
    "box": "place",
    "jp": "パティの部屋",
-   "en": "",
+   "en": "Patty's Room",
    "prefix": "#L",
    "at": [
     575453,
@@ -4543,7 +4543,7 @@
    "id": "place:05:10474",
    "box": "place",
    "jp": "シルファの部屋",
-   "en": "",
+   "en": "Silfa's Room",
    "prefix": "#L",
    "at": [
     578676,
@@ -4566,7 +4566,7 @@
    "id": "place:05:111f9",
    "box": "place",
    "jp": "アリシアの部屋",
-   "en": "",
+   "en": "Alicia's Room",
    "prefix": "#L",
    "at": [
     582137,
@@ -4593,7 +4593,7 @@
    "id": "name:05:12307",
    "box": "name",
    "jp": "アラン",
-   "en": "",
+   "en": "Alan",
    "prefix": "#N",
    "at": [
     586503
@@ -4603,7 +4603,7 @@
    "id": "place:06:08f98",
    "box": "place",
    "jp": "ヘムルート",
-   "en": "",
+   "en": "Hemlut",
    "prefix": "#L",
    "at": [
     651160
@@ -4613,7 +4613,7 @@
    "id": "place:06:09ffa",
    "box": "place",
    "jp": "イーダ",
-   "en": "",
+   "en": "Ida",
    "prefix": "#L",
    "at": [
     655354,
@@ -4628,7 +4628,7 @@
    "id": "place:06:0a192",
    "box": "place",
    "jp": "砂漠",
-   "en": "",
+   "en": "Desert",
    "prefix": "#L",
    "at": [
     655762,
@@ -4643,7 +4643,7 @@
    "id": "place:06:0a328",
    "box": "place",
    "jp": "火山",
-   "en": "",
+   "en": "Volcano",
    "prefix": "#L",
    "at": [
     656168,
@@ -4658,7 +4658,7 @@
    "id": "place:06:0a44e",
    "box": "place",
    "jp": "湖",
-   "en": "",
+   "en": "Lake",
    "prefix": "#L",
    "at": [
     656462,
@@ -4674,7 +4674,7 @@
    "id": "place:07:0027a",
    "box": "place",
    "jp": "空き部屋",
-   "en": "",
+   "en": "Empty Room",
    "prefix": "#L",
    "at": [
     717434
@@ -4684,7 +4684,7 @@
    "id": "place:08:0002c",
    "box": "place",
    "jp": "ネリーの部屋",
-   "en": "",
+   "en": "Nelly's Room",
    "prefix": "#L",
    "at": [
     819244,
@@ -4701,7 +4701,7 @@
    "id": "place:08:00df2",
    "box": "place",
    "jp": "空き船室",
-   "en": "",
+   "en": "Vacant Cabin",
    "prefix": "#L",
    "at": [
     822770,
@@ -4714,7 +4714,7 @@
    "id": "place:09:09329",
    "box": "place",
    "jp": "ヘムルート平原",
-   "en": "",
+   "en": "Hemlut Plain",
    "prefix": "#L",
    "at": [
     959273,
@@ -4728,7 +4728,7 @@
    "id": "place:10:0059e",
    "box": "place",
    "jp": "温泉",
-   "en": "",
+   "en": "Hot Spring",
    "prefix": "#L",
    "at": [
     1025438,
@@ -4740,7 +4740,7 @@
    "id": "name:10:00b7c",
    "box": "name",
    "jp": "ルシオン",
-   "en": "",
+   "en": "Resion",
    "prefix": "#N",
    "at": [
     1026940
@@ -4750,7 +4750,7 @@
    "id": "place:10:01f1c",
    "box": "place",
    "jp": "チロルの部屋",
-   "en": "",
+   "en": "Tirol's Room",
    "prefix": "#L",
    "at": [
     1031964,
@@ -4771,7 +4771,7 @@
    "id": "place:10:02148",
    "box": "place",
    "jp": "都市の郊外",
-   "en": "",
+   "en": "City Outskirts",
    "prefix": "#L",
    "at": [
     1032520
@@ -4781,7 +4781,7 @@
    "id": "name:14:00022",
    "box": "name",
    "jp": "村人",
-   "en": "",
+   "en": "Villager",
    "prefix": "#N",
    "at": [
     1433634,
@@ -4795,7 +4795,7 @@
    "id": "place:14:0086e",
    "box": "place",
    "jp": "ミルカのお店",
-   "en": "",
+   "en": "Mirka's Shop",
    "prefix": "#L",
    "at": [
     1435758,
@@ -4814,7 +4814,7 @@
    "id": "place:14:03e7c",
    "box": "place",
    "jp": "恋愛値＆ＰＢ値",
-   "en": "",
+   "en": "Love & PB",
    "prefix": "#L",
    "at": [
     1449596,

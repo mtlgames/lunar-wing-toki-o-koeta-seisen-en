@@ -76,6 +76,20 @@ word wrapping. Preserve all page, speaker and choice commands. Keep all program 
   or less. Yes and No start eight VRAM words apart. More than four letters of Yes run into No.
   Keep the two option lengths and the 22-letter selector budget separate from the centred prompts.
 
+## Extra pages in a story message (verified in game, shots in `work/qa/pages/`)
+
+A message may take more boxes than the Japanese: after its `#K` + CRLF insert `#T0000` + CRLF, the new rows and another
+`#K`. The speaker, face and window stay. `script/` marks the break as `[p]`; `tools/fitter.py` allows up to three pages.
+
+## To do in phase 7, taken for granted by the English in `script/`
+
+- Wrap story text with `tools/fitter.py` and turn `[p]` into extra pages; other story commands stay as they are.
+- Program strings over their `cap` have to move (`fitter.needs_move`). Candidate free RAM 8001D000 to 80020000: not proven
+  unused yet. Item descriptions are reached by the item's own pointer at its name + 0x38.
+- The element tag has to grow to 9 cells (full words such as Thunder).
+- In 16-letter fields narrow letters share a cell (`fitter.SHARED`): draw those pairs in ASCII slots English never uses.
+- Add `gfx.edits()` and `staffroll.edits()` to `build.edits()`. The first staff roll build takes about 45 s, then it is cached.
+
 Physical space can be tighter than the display budget. The phase 5 encoder works in place for program strings.
 Flag short literals and names for engine work before shortening any English. The final build still needs its
 own English insertion, lint and QA.

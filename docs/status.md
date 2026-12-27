@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation and graphics redraws next. Phases 0-5 passed 2026-12-28.
+- **Phase:** 7. Insert, fit, check: next. Phases 0-6 passed 2026-12-28.
 - **Extract:** `tools/textmap.py extract` wrote `script/` (6,292 entries, about 139,000 characters; format in
   `docs/re/text.md`); `tests/test_text.py` checks the byte roundtrip and that no kana is left outside it.
 - **Done:** setup; recon in `docs/re/` (`tests/test_recon.py`); `tools/tim.py sweep` makes the image sheets.
@@ -14,10 +14,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Marker:** `python -X utf8 tools/marker.py check` built and booted the marker disc, toured 36 layouts and passed
   boxes.py. See [engine notes](re/markers.md), [limits](boxes.tsv), and proof in `work/marker/`. Current
   `tools/build.py` makes the same diagnostic image. Replace its edits() for English insertion in phase 7.
-- **Next (phase 6):** prepare the batch tools, briefs, glossary and scope of the independent reviews. Apply
-  the measured limits and byte caps, including the exceptions in the engine notes. Translate the script,
-  keep speaker comparisons synchronized and redraw the graphics in `docs/re/graphics.md`. No translation
-  or graphics review has run yet.
+- **Translation (phase 6):** all 6,292 entries have English in `script/`, reviewed in 47 batches and as 18 chapters by
+  codex (`tools/review.py`; story verdicts in `work/qa/story/`, which is not in git). `tools/check_translation.py` is
+  the check (about 55 s). After any text fix: `batches.py chapters`, `qa_gate.py init`, `tools/review.py story`.
+- **Graphics (phase 6):** G1-G11 are drawn by `tools/gfx.py` and `tools/staffroll.py`; sheets in `build/gfx/`. Seen on
+  the sheets only: none of it, and none of the English text, has been in the game yet.
+- **Next (phase 7):** the list in `docs/re/markers.md` ("To do in phase 7"): story text with extra pages, moving long
+  program strings, wider element tag, shared letter cells, `gfx.edits()` and `staffroll.edits()` in `build.edits()`.
+  First prove which RAM is free, the moved strings depend on it. Then rule or apply the 18 open Minor notes in
+  `docs/polish.md` and review those chapters again.
 - **Debug tool, not covered yet:** `view.py` draws story messages only (16x3 box). `BATTLE`/`MCARD`/`VISUAL` menu
   and affection strings are reached by scene, not by id. Battle submenus are opened for one battle
   (step 0x0E). Lose-battle flow is not forced (battle steps
@@ -26,3 +31,4 @@ Updated at the end of every session. Keep it to what the next session needs; his
   around: `docs/skill-gotchas.md`).
 - **Waiting on the user:** nothing blocking. Keyboard input in the emulator window was not tried by hand
   (unattended run). The opening song has no subtitles planned; say if you want its lyrics translated.
+  Some staff names have several possible readings and no source: the guesses are in `docs/decisions.md` D11.
