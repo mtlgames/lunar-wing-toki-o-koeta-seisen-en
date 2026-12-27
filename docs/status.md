@@ -16,15 +16,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `tools/build.py` makes the same diagnostic image. Replace its edits() for English insertion in phase 7.
 - **Translation (phase 6):** of the 6,292 entries, 6,242 have English in `script/`; the other 50 stay as they are: 47
   debug strings (`script/keep_jp.txt`) and three empty messages of `#SS_92` (`05:12a71`, `05:12af9`, `05:12b99`), whose
-  voice cues nobody has listened to. The 6,242 were reviewed in 47 batches and as 18 chapters by codex (`tools/review.py`; story verdicts in `work/qa/story/`, which is not in git). `tools/check_translation.py` is
-  the check (about a minute, 90 s when the staff roll has to be drawn again). After any text fix: `batches.py chapters`, `qa_gate.py init`, `tools/review.py story`.
-- **Phase 6 review (2026-12-28):** failed first; its three Important and four Minor findings are fixed (opening movie title
-  G12, two staff credits, mission cards, "Details", batch b001, the counts above).
+  voice cues nobody has listened to. `tools/check_translation.py` is the check (about a minute, 90 s when the staff roll
+  has to be drawn again). After any text fix: `batches.py chapters`, `qa_gate.py init`, `tools/review.py story`.
+- **Reviews (codex, `tools/review.py`; reports and verdicts in `work/`, which is not in git), two separate passes:**
+  - Accuracy, line by line against the Japanese: 52 batches. 5,779 entries were read; the other 463 have the same Japanese,
+    box, speaker and English as one that was. `batches.py coverage` counts this and is part of the phase check. b048-b052
+    are the 809 names, items, objectives and card messages first translated outside the batches.
+  - Story, in order: 18 chapters, all with a current verdict; chapter 18 (all table text) was read again after the
+    fixes to b048-b052.
+- **Phase 6 review (2026-12-28):** failed twice. Round 1: three Important and four Minor findings, fixed. Round 2: the 809
+  rows without an accuracy review, now done, and three Minors: the shop prompt and equipment label are reworded, two of the five notes wrongly ticked in
+  `docs/polish.md` are applied and the three story ones are open again. Rulings from it: `docs/decisions.md` D16.
 - **Graphics (phase 6):** G1-G12 are drawn by `tools/gfx.py`, `tools/staffroll.py` and `tools/opening.py`; sheets in `build/gfx/`. Seen on
   the sheets only: none of it, and none of the English text, has been in the game yet.
 - **Next (phase 7):** the list in `docs/re/markers.md` ("To do in phase 7"): story text with extra pages, moving long
   program strings, wider element tag, shared letter cells, `gfx.edits()`, `staffroll.edits()` and `opening.edits()` in `build.edits()`.
-  First prove which RAM is free, the moved strings depend on it. Then rule or apply the 18 open Minor notes in
+  First prove which RAM is free, the moved strings depend on it. Then rule or apply the 25 open Minor notes in
   `docs/polish.md` and review those chapters again.
 - **Debug tool, not covered yet:** `view.py` draws story messages only (16x3 box). `BATTLE`/`MCARD`/`VISUAL` menu
   and affection strings are reached by scene, not by id. Battle submenus are opened for one battle

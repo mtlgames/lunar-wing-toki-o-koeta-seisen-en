@@ -186,7 +186,7 @@
    "box": "mcard",
    "off": 2552,
    "jp": "%1を抜き差し",
-   "en": "Don't touch the %1",
+   "en": "Don't insert a %1",
    "layout": [
     [
      0,
@@ -201,7 +201,7 @@
    "box": "mcard",
    "off": 2568,
    "jp": "しないでください。",
-   "en": "until this is done.",
+   "en": "or remove one during the check.",
    "layout": [
     [
      0,
@@ -486,7 +486,7 @@
    "box": "mcard",
    "off": 3420,
    "jp": "%1から",
-   "en": "Read the %1",
+   "en": "From the %1:",
    "layout": [
     [
      0,
@@ -501,7 +501,7 @@
    "box": "mcard",
    "off": 3428,
    "jp": "ロードしますか？",
-   "en": "and load this data?",
+   "en": "Load this data?",
    "layout": [
     [
      0,

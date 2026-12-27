@@ -3004,7 +3004,7 @@
    "id": "name:00:08230",
    "box": "name",
    "jp": "ベルガード兵１",
-   "en": "Belgard Man 1",
+   "en": "Belgard Unit 1",
    "prefix": "#N",
    "at": [
     33328,
@@ -3032,7 +3032,7 @@
    "id": "name:00:082cc",
    "box": "name",
    "jp": "ベルガード兵２",
-   "en": "Belgard Man 2",
+   "en": "Belgard Unit 2",
    "prefix": "#N",
    "at": [
     33484

@@ -7,6 +7,9 @@ The check tool already enforced ids, codes, width, page count and glossary spell
 ## Inputs (below, in this prompt)
 - The pairs: every translated entry as `>> id | JP` / `EN` with context lines around it. Read ALL of it to the last
   line, `## END - N entries`; state N in your report. `[p]` is a page break inside one box, `\n` separates choices.
+- Text outside the story (names, items, menus, battle and memory card messages) reads `>> id | use WxR | JP`: what the
+  string is, and its room, W letters by R rows. A suggestion must fit that room and keep every `%d`, `%s`, `%1`, `~c`
+  code. Each row stands on its own: compare it with its Japanese, names and readings included.
 - The style reference (voices, fixed renderings), the glossary and the synopsis. They are binding: don't propose a
   change that contradicts them.
 
@@ -14,6 +17,14 @@ The check tool already enforced ids, codes, width, page count and glossary spell
 - A box holds 3 rows of 32 letters (about 80-90 in all); a suggestion must fit, or use `[p]`.
 - Near-literal phrasing where the line is a planned callback or hint (synopsis: "Lines that must stay open").
 - Two name plates in the original name the wrong speaker (09:02afb, 10:01388, 02:14e6c, 02:14edc): translated by sense.
+- アクアプレス is the original's typo for ブレス: its description is a sea dragon's breath, and the four skills like it are
+  ブレス. "Aqua Breath" is right. "Mikazuchi" and "Gold Bullion" are ruled too (`docs/decisions.md` D13, D16).
+- Unit names have 16 letters for rank and name. The name stays whole and the rank gives way: "Junior" for 下級騎士,
+  "Elite" for 上級騎士, "Captain" for 小隊長 and 分隊長, "Raid Lead" for 特攻隊長.
+- Enemy names are mostly parasites, poisons and poisonous fungi. Where the source is certain its own spelling wins over the
+  kana ("Claviceps" for クラヴィプス, the ergot fungus). "Rhodofilus" is Rhodophyllus, two letters too long for the field.
+- Unit and item names of 17 or 18 letters that passed the check do fit: the build draws ll, li, il, ni, ri and "l " in one
+  cell ("Talisman of Earth"). Your own suggestions should still stay within 16.
 - `desc` entries are item and skill texts of 3 rows x 28 letters: compact catalogue style is wanted there.
 
 ## Judge

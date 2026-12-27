@@ -2,8 +2,9 @@
 
     python -X utf8 tools/check_translation.py
 
-Five parts, run side by side (the two movies one after the other: each uses six processes, both at once ran out of memory):
+Six parts, run side by side (the two movies one after the other: each uses six processes, both at once ran out of memory):
 - script:    every entry has English that passes the lint (batches.py lint)
+- accuracy:  the batch reviewer compared every entry with its Japanese (batches.py coverage)
 - story:     the chapter files hold the current script, and each has a current ok/fixed verdict (qa_gate.py check)
 - graphics:  gfx.py draws G1-G10 with no problem
 - movies:    staffroll.py draws G11 and opening.py G12, changing only the frames that hold text; the finished opening
@@ -58,6 +59,7 @@ def survey():
 def main():
     parts = {
         "script": lambda: run("tools/batches.py", "lint"),
+        "accuracy": lambda: run("tools/batches.py", "coverage"),
         "story": story,
         "graphics": lambda: run("tools/gfx.py", "--check"),
         "movies": movies,

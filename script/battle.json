@@ -6,7 +6,7 @@
    "box": "menu",
    "off": 3040,
    "jp": "装備説明",
-   "en": "Gear Info",
+   "en": "Gear Notes",
    "layout": [
     [
      0,
@@ -351,7 +351,7 @@
    "box": "class",
    "off": 7812,
    "jp": "球状兵器",
-   "en": "Weapon Orb",
+   "en": "War Sphere",
    "layout": [
     [
      0,
@@ -606,7 +606,7 @@
    "box": "objective",
    "off": 9776,
    "jp": "カターユ監獄駐屯騎士分隊の全滅",
-   "en": "Defeat Cataille's Knight Squad",
+   "en": "Defeat Cataille Prison's Knights",
    "layout": [
     [
      0,
@@ -1131,7 +1131,7 @@
    "box": "objective",
    "off": 10404,
    "jp": "教会警護隊の全滅",
-   "en": "Defeat the Church Guards",
+   "en": "Defeat the Church Guard",
    "layout": [
     [
      0,
@@ -1161,7 +1161,7 @@
    "box": "objective",
    "off": 10436,
    "jp": "魔戦士アリシアの奪還　敵の全滅",
-   "en": "Retake Alicia; Defeat All Foes",
+   "en": "Rescue Alicia; Defeat All Foes",
    "layout": [
     [
      0,
@@ -1915,7 +1915,7 @@
    "box": "desc",
    "off": 12764,
    "jp": "みかづち。深い信仰心を持つ\n者の祈りに神が答え、敵全体を\n雷撃が攻撃する。",
-   "en": "Mikazuchi. God answers a devout prayer by striking all foes with lightning.",
+   "en": "Mikazuchi, divine thunder. God answers a devout prayer and lightning hits all foes.",
    "layout": [
     [
      1,
@@ -4813,7 +4813,7 @@
    "box": "desc",
    "off": 23852,
    "jp": "魔法金属バリアンを使用し、\n弾丸ではなくソリトン波の発射\nを可能にした特殊拳銃。",
-   "en": "Special pistol that uses the magic metal Varian to fire soliton waves, not bullets.",
+   "en": "Special gun that uses the magic metal Varian to fire soliton waves, not bullets.",
    "layout": [
     [
      1,
@@ -6528,7 +6528,7 @@
    "box": "shop",
    "off": 30400,
    "jp": "~c%s金塊を売却する",
-   "en": "~c%sSell Gold Bars",
+   "en": "~c%sSell Bullion",
    "layout": [
     [
      0,
@@ -6573,7 +6573,7 @@
    "box": "shop",
    "off": 31000,
    "jp": "金塊が%d個あります。\n売却しますか？",
-   "en": "You have %d gold bars.\\nSell them?",
+   "en": "Gold Bullion: %d\\nSell now?",
    "layout": [
     [
      0,
@@ -6622,7 +6622,7 @@
    "box": "shop",
    "off": 31076,
    "jp": "金塊がありません",
-   "en": "You have no gold bars.",
+   "en": "You have no Gold Bullion.",
    "layout": [
     [
      0,
@@ -6637,7 +6637,7 @@
    "box": "unit",
    "off": 310416,
    "jp": "下級騎士ヤコブ",
-   "en": "Squire Jacob",
+   "en": "Junior Jacob",
    "layout": [
     [
      0,
@@ -6652,7 +6652,7 @@
    "box": "unit",
    "off": 310464,
    "jp": "下級騎士マグテツ",
-   "en": "Squire Magtetsu",
+   "en": "Junior Magtetsu",
    "layout": [
     [
      0,
@@ -6967,7 +6967,7 @@
    "box": "unit",
    "off": 311560,
    "jp": "兵士パラゴニス",
-   "en": "Soldier Paragon",
+   "en": "Soldier Paragonis",
    "layout": [
     [
      0,
@@ -7462,7 +7462,7 @@
    "box": "unit",
    "off": 313344,
    "jp": "騎士トリコロマ",
-   "en": "Knight Tricoloma",
+   "en": "Knight Tricholoma",
    "layout": [
     [
      0,
@@ -7492,7 +7492,7 @@
    "box": "unit",
    "off": 313440,
    "jp": "騎士ホスホノフ",
-   "en": "Knight Phosnov",
+   "en": "Knight Phoshonov",
    "layout": [
     [
      0,
@@ -7507,7 +7507,7 @@
    "box": "unit",
    "off": 313488,
    "jp": "騎士ムスカゾン",
-   "en": "Knight Muscazon",
+   "en": "Knight Muscazone",
    "layout": [
     [
      0,
@@ -7552,7 +7552,7 @@
    "box": "unit",
    "off": 313676,
    "jp": "騎士キュレイタ",
-   "en": "Knight Culeita",
+   "en": "Knight Kyureita",
    "layout": [
     [
      0,
@@ -7597,7 +7597,7 @@
    "box": "unit",
    "off": 313820,
    "jp": "弓術士パンテリナ",
-   "en": "Archer Panterina",
+   "en": "Archer Pantherina",
    "layout": [
     [
      0,
@@ -7657,7 +7657,7 @@
    "box": "unit",
    "off": 314056,
    "jp": "騎士アドベルノシ",
-   "en": "Knight Advernos",
+   "en": "Knight Advernosi",
    "layout": [
     [
      0,
@@ -7702,7 +7702,7 @@
    "box": "unit",
    "off": 314200,
    "jp": "騎士ヒドラジン",
-   "en": "Knight Hydrazin",
+   "en": "Knight Hydrazine",
    "layout": [
     [
      0,
@@ -7987,7 +7987,7 @@
    "box": "unit",
    "off": 315268,
    "jp": "重戦士ゲレリナ",
-   "en": "Heavy Gelerina",
+   "en": "Heavy Galerina",
    "layout": [
     [
      0,
@@ -8032,7 +8032,7 @@
    "box": "unit",
    "off": 315412,
    "jp": "司祭ファシクロル",
-   "en": "Priest Fascicol",
+   "en": "Priest Fasciclor",
    "layout": [
     [
      0,
@@ -8707,7 +8707,7 @@
    "box": "unit",
    "off": 317804,
    "jp": "司祭ロドフィルス",
-   "en": "Priest Rhodofil",
+   "en": "Priest Rhodofilus",
    "layout": [
     [
      0,
@@ -9592,7 +9592,7 @@
    "box": "unit",
    "off": 321084,
    "jp": "預言者ゼセチ",
-   "en": "Prophet Zesech",
+   "en": "Prophet Zesechi",
    "layout": [
     [
      0,
@@ -9802,7 +9802,7 @@
    "box": "unit",
    "off": 321868,
    "jp": "特攻隊長サムソン",
-   "en": "Raider Samson",
+   "en": "Raid Lead Samson",
    "layout": [
     [
      0,
@@ -9967,7 +9967,7 @@
    "box": "unit",
    "off": 322452,
    "jp": "魔女マーリン",
-   "en": "Witch Marlin",
+   "en": "Witch Merlin",
    "layout": [
     [
      0,
@@ -10042,7 +10042,7 @@
    "box": "unit",
    "off": 322748,
    "jp": "小隊長ヒイロ",
-   "en": "Captain Hiiro",
+   "en": "Captain Scarlet",
    "layout": [
     [
      0,
@@ -13777,7 +13777,7 @@
    "box": "item",
    "off": 337436,
    "jp": "使徒召喚",
-   "en": "Summon Apostle",
+   "en": "Call Apostle",
    "layout": [
     [
      0,
@@ -13792,7 +13792,7 @@
    "box": "item",
    "off": 337496,
    "jp": "魔獣召喚",
-   "en": "Summon Beast",
+   "en": "Call Demon Beast",
    "layout": [
     [
      0,
@@ -13807,7 +13807,7 @@
    "box": "item",
    "off": 337556,
    "jp": "大使徒召喚",
-   "en": "Summon Archangel",
+   "en": "Call Archapostle",
    "layout": [
     [
      0,
@@ -14527,7 +14527,7 @@
    "box": "item",
    "off": 340436,
    "jp": "モーニングコール",
-   "en": "Morning Call",
+   "en": "Wake-Up Call",
    "layout": [
     [
      0,

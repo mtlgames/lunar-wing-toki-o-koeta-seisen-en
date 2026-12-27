@@ -1,6 +1,10 @@
 """Translation batches (docs/translator-brief.md): split untranslated text, check translator output, merge it back.
 
     python -X utf8 tools/batches.py split [--size 3500]   work/tl/bNNN.tsv and build/terms_bNNN.txt for untranslated JP
+    python -X utf8 tools/batches.py split --translated    batches (with their output) for English written outside the
+                                                          batches, as the name and item tables were, to be reviewed
+    python -X utf8 tools/batches.py coverage              every English entry, or its twin with the same English, was in a
+                                                          pairs file that has a report (work/review/bNNN.txt and .md)
     python -X utf8 tools/batches.py check [bNNN ...] [--overflow-out FILE]   a batch's output; with no batch, all
                                                           shipped English; FILE: only the lines over their box, for
                                                           a fit agent to shorten and `fix` to apply
@@ -348,8 +352,9 @@ def existing():
     return sorted(TL.glob("b[0-9][0-9][0-9].tsv"))
 
 
-def split(size):
-    """Numbers on from the last batch and leaves out ids already batched, so a repeat run can't duplicate work."""
+def split(size, translated=False):
+    """Numbers on from the last batch and leaves out ids already batched, so a repeat run can't duplicate work.
+    translated: batch the entries that have English instead, and write it as the batch's output."""
     index()  # reject ambiguous ids before writing any batches
     TL.mkdir(parents=True, exist_ok=True)
     (ROOT / "build").mkdir(exist_ok=True)
@@ -358,7 +363,8 @@ def split(size):
     groups, seen = {}, {twin(e) for _, _, entries in docs() for e in entries if entry_key(e) in taken}
     for _, _, entries in docs():
         for e in entries:
-            if needs_english(e) and e["box"] != "debug" and entry_key(e) not in taken and twin(e) not in seen:
+            wanted = e.get("en") if translated else needs_english(e)
+            if wanted and e["box"] != "debug" and entry_key(e) not in taken and twin(e) not in seen:
                 seen.add(twin(e))
                 groups.setdefault(group_of(e), []).append(e)
     batches, cur, chars = [], [], 0
@@ -381,7 +387,10 @@ def split(size):
             sys.exit(f"{path} already exists")
         rows = [f"{entry_key(e)}\t{label(e)}\t{e.get('box', '')}\t{limit_label(e)}\t{e['jp']}" for e in batch]
         path.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
-        jps = " ".join(TOKEN.sub("", e["jp"]) + " " + (e.get("speaker") or "") for e in batch)
+        if translated:
+            (TL / f"{name}.out.tsv").write_text("".join(f"{entry_key(e)}\t{e['en']}\n" for e in batch),
+                                                encoding="utf-8", newline="\n")
+        jps =" ".join(TOKEN.sub("", e["jp"]) + " " + (e.get("speaker") or "") for e in batch)
         used = [(j, " / ".join(ens)) for jpl, ens, _ in terms for j in jpl if has_term(jps, j)]
         # the user's phrasing rulings (glossary Phrasing table): every batch, checked by check
         never = [f"never write\t{a}" + (f"  (write: {ens[0]})" if ens else "") for jpl, ens, av in terms if not jpl
@@ -515,7 +524,8 @@ def pairs(names, out, lang2=None):
             if j and n != show[j - 1] + 1:
                 text.append("   ...")
             e, k = entries[n], keys[n]
-            text.append(f"{'>>' if k in want else '  '} {k} | {e['jp']}")
+            where = "" if "scene" in e else f"{e['box']} {limit_label(e)} | "  # a table row's use and room
+            text.append(f"{'>>' if k in want else '  '} {k} | {where}{e['jp']}")
             text.append(f"   {english[k]}")
             if lang2:
                 text.append(f"   [{lang2}] {e.get(lang2, '')}")
@@ -528,6 +538,23 @@ def pairs(names, out, lang2=None):
                                                    encoding="utf-8", newline="\n")
     print(f"{len(want)} entries to {out}")
     return 0
+
+
+def coverage():
+    """Exit 1 for English no batch review has seen. An entry counts when a reviewer got it (`>>` in a pairs file that
+    has a report), or its twin with the same English. Fixes made after a review don't undo it."""
+    entries, seen = index(), set()
+    for path in (ROOT / "work/review").glob("b*.txt"):
+        if path.with_suffix(".md").exists():
+            seen |= set(re.findall(r"^>> (\S+) \|", path.read_text(encoding="utf-8"), re.M))
+    english = {k: e for k, e in entries.items() if e.get("en")}
+    twins = {(twin(e), e["en"]) for k, e in english.items() if k in seen}
+    direct = sum(k in seen for k in english)
+    left = [k for k, e in english.items() if k not in seen and (twin(e), e["en"]) not in twins]
+    print("\n".join(f"  {k}: {english[k]['en']!r}" for k in left[:30]))
+    print(f"{len(english)} English entries: {direct} reviewed in batches, {len(english) - direct - len(left)} the same as "
+          f"a reviewed twin, {len(left)} not reviewed")
+    return 1 if left or not english else 0
 
 
 def chapters(synopsis, out):
@@ -607,7 +634,9 @@ def main(argv):
         sys.exit(__doc__)
     cmd, args = argv[0], list(argv[1:])
     if cmd == "split":
-        return split(int(args[args.index("--size") + 1]) if "--size" in args else 3500)
+        return split(int(args[args.index("--size") + 1]) if "--size" in args else 3500, "--translated" in args)
+    if cmd == "coverage":
+        return coverage()
     if cmd == "terms":
         return terms()
     if cmd == "fit":

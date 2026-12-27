@@ -13,7 +13,7 @@ MAX_PAGES = 3
 AFFECTION = {0x1C04: 26, 0x1C28: 20, 0x1C4C: 20, 0x1C70: 18, 0x1C94: 22, 0x1CB8: 20}
 # 16-byte fields with fixed records: narrow letters may share a cell. The phase 7 build draws these pairs in the six
 # ASCII slots English never uses, only in strings that need them.
-SHARED = ("ll", "li", "il", "ti", "l ", "ri")
+SHARED = ("ll", "li", "il", "ni", "l ", "ri")
 WIDTH = {"dlg": 32, "choice": 20, "name": 14, "place": 14, "affection": 32, "charname": 16, "unit": 16,
          "objective": 32, "class": 10, "item": 16, "desc": 28, "shop": 16, "msg": 34, "mctitle": 15}
 SINGLE = {  # strings whose window differs from their group's: battle.json, mcard.json and visual.json ids
