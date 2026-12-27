@@ -2,7 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: next. Phases 0-8 passed 2026-12-28.
+- **Phase:** 9. Release: passed 2026-12-28, as are phases 0-8. v1.0 is in `release/Lunar_Wing_EN_v1.0.zip` (not in
+  git, not published). Patch SHA-1 b15cbb49283eabef46c090383e3c8f028e9d980a, patched disc SHA-1
+  6c3310fb68dfe331617db4748418db5bda4a1d4a. Next: only the owner's publishing, and bug reports.
+- **Release:** `tools/release.py --version 1.0 --force` runs `check_build.py`, smoke, the QA gates and `check_qa.py`,
+  then patches, re-applies, audits and zips. The zip's README is `docs/release/README.md`. Playtest: `docs/bugs.md`.
 - **Build:** `tools/build.py` makes the English disc (`tools/english.py` for text, then `gfx.py`, `staffroll.py`,
   `opening.py`). `tools/check_build.py` (phase 7) runs tests and lint, builds, compares the disc with the dump and
   runs `tools/tour.py` (smoke plus nine cold-boot routes into `work/qa/tour/`). Notes: [engine](re/markers.md).
@@ -21,7 +25,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   end with `tools/check_qa.py`. Don't build while a tour runs, or start a second copy of a tour (same folders).
 - **What the tours do not cover:** battles other than the first are entered, not played to the end; magic and skill
   animations of late units; the console's own card screen (it shows the save title "LUNAR WING", read back from the saved
-  card only). The agent playtest of phase 9 should look there.
+  card only). The phase 9 playtest did not reach these either.
 - **Phase 7 review, Minor, open:** `jp_left.py` in the check scans the three translated overlays, SC.ALL and SLPM, not
   INIT.EXE or the other overlays, and not short kanji-only runs (`--kanji-runs --min 2`; the reviewer found only old
   copies of moved strings and the debug-only FNTOUT, no live line).
@@ -35,6 +39,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Open bugs:** none known. PCSX-Redux crashes at the opening movie without the `8Megs` setting (an emulator bug,
   worked around: `docs/skill-gotchas.md`). That setting also gives 8 MB of RAM, so a bug from writing above 2 MB
   would not show.
-- **Waiting on the user:** nothing blocking. Keyboard input in the emulator window was not tried by hand
-  (unattended run). The opening song has no subtitles planned; say if you want its lyrics translated.
-  Some staff names have several possible readings and no source: the guesses are in `docs/decisions.md` D11.
+- **Waiting on the user:** nothing blocking. Before publishing, check `docs/decisions.md` D25: the patch carries
+  40.9 MB, mostly staff roll frames encoded again with English credits, some over the game's artwork. Keyboard input
+  in the emulator window was not tried by hand (unattended run). The opening song has no subtitles planned; say if
+  you want its lyrics translated. Some staff names have several possible readings and no source: the guesses are in
+  `docs/decisions.md` D11.

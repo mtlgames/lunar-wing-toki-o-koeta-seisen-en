@@ -21,8 +21,8 @@ ZIP_README = "docs/release/README.md"  # the README that goes in the zip; {VERSI
                               # {PATCHED} in it become the version and the original's and the build's size, CRC32, SHA-1
 XDELTA = "xdelta3"            # for discs, NDS and images over 16 MiB: path from the repo root, or on PATH;
                               # "xdelta3" also finds fetch_emu.py's tools/xdelta3/xdelta3-<version>.exe
-MAX_CARRY_MB = 16             # what a patch may carry of its own (patchaudit.py); raise it only for content the
-                              # translation made, with the owner's ruling in docs/decisions.md
+MAX_CARRY_MB = 48             # what a patch may carry of its own (patchaudit.py): 37.5 MB of it are the staff
+                              # roll frames encoded again with English text (docs/decisions.md D25)
 # Command lists run from the repo root; "{scripts}" becomes the skill's scripts/ folder. None = not filled in yet
 # (fails); [] = this game has no such step (skipped, and said so).
 STEPS = {

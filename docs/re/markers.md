@@ -46,6 +46,9 @@ this disc. The programs themselves stay at their original sizes. See `tools/asm/
 - MCARD calls the same bitmap compositor at 800230C4 and 800232F4. The title at file 0830 goes to the
   console save header rather than the game renderer. Use full-width Latin in cp932, at most 15 characters
   in place. The check reads it back from card offset 2004.
+- MCARD's renderer at 800232A4 emboldens (verified on the built disc): it draws each glyph again one pixel to the
+  right, which filled the gaps of m and M. The build jumps over that pass (80023430) and moves the two shadow passes
+  from two pixels to one (80023348, 80023404). The other renderer (80023074) never emboldened.
 - BATTLE selects its own 12×12 cache at 80029A38. The lookup at 80045A74 takes a little-endian pair and
   returns eleven rows with bit 0 leftmost. The twelfth row accommodates the game's shadow. Both draw
   (800460B8) and measure (800464FC) now accept the expanded lead range. The unused 16-pixel path still

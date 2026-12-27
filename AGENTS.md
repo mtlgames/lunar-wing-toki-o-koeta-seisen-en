@@ -14,7 +14,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/lunar_wing_en.cue --out work/qa/warp --debugger --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 1500 --sheet` (names: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
 - All scenes: `python -X utf8 tools/debug/regen.py [--rom build/lunar_wing_en.cue]` (phase 2 check; `gen_scenes.py` rewrites the list)
 - Show text:  `python -X utf8 tools/debug/view.py "#SS_01:0" ...` (any story message in the game's box)
-- Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; written in phase 9; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y [--force]` -> release/ (gates, patch, verify, zip; never publish without the user)
 - Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths

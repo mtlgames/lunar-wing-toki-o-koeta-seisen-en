@@ -27,3 +27,4 @@ One line each: the reference file it belongs in, then the fact.
 - references/emulator-qa.md §Tours: the hash that skips unchanged runs should leave out strings a run never shows. Hashing the whole program replayed 573 scenes for two words.
 - references/platform-ps1.md: a viewer that puts one string after another into a window fills the game's glyph cache and shows wrong letters that play never does; empty the cache between strings.
 - scripts/inkbox.py: a drop shadow counts as part of a centred label but not as ink; take its width off the rect's right side.
+- references/emulator-qa.md §Agent playtest: a check that compares letters with the screen passed a Memory Card font that drew m as a solid block; only a playtester reading the screen found it.
