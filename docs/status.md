@@ -2,9 +2,13 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: passed 2026-12-28, as are phases 0-8. v1.0 is in `release/Lunar_Wing_EN_v1.0.zip` (not in
-  git, not published). Patch SHA-1 b15cbb49283eabef46c090383e3c8f028e9d980a, patched disc SHA-1
-  6c3310fb68dfe331617db4748418db5bda4a1d4a. Next: only the owner's publishing, and bug reports.
+- **Phase:** 9. Release: passed 2026-12-28, as are phases 0-8. v1.0 published 2026-12-28 and the repo made public (D26):
+  https://github.com/mtlgames/lunar-wing-toki-o-koeta-seisen-en/releases/tag/v1.0 (the zip is also in `release/`, not
+  in git). Patch SHA-1 b15cbb49283eabef46c090383e3c8f028e9d980a, patched disc SHA-1
+  6c3310fb68dfe331617db4748418db5bda4a1d4a. Next: bug reports (`gh issue list --label bug`).
+- **Disk cleaned after v1.0:** `build/`, `work/disc/`, the tour frames and the pcsx, armips and xdelta3 downloads are
+  deleted. Before new work, restore the tools (`AGENTS.md`, Paths) and run `tools/build.py`; the next QA tours replay
+  every scene once.
 - **Release:** `tools/release.py --version 1.0 --force` runs `check_build.py`, smoke, the QA gates and `check_qa.py`,
   then patches, re-applies, audits and zips. The zip's README is `docs/release/README.md`. Playtest: `docs/bugs.md`.
 - **Build:** `tools/build.py` makes the English disc (`tools/english.py` for text, then `gfx.py`, `staffroll.py`,
@@ -39,7 +43,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Open bugs:** none known. PCSX-Redux crashes at the opening movie without the `8Megs` setting (an emulator bug,
   worked around: `docs/skill-gotchas.md`). That setting also gives 8 MB of RAM, so a bug from writing above 2 MB
   would not show.
-- **Waiting on the user:** nothing blocking. Before publishing, check `docs/decisions.md` D25: the patch carries
+- **Waiting on the user:** nothing blocking. The published patch carries (`docs/decisions.md` D25)
   40.9 MB, mostly staff roll frames encoded again with English credits, some over the game's artwork. Keyboard input
   in the emulator window was not tried by hand (unattended run). The opening song has no subtitles planned; say if
   you want its lyrics translated. Some staff names have several possible readings and no source: the guesses are in
